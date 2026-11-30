@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "verdict": "approved",
+  "reviewer": "Codex current session, separate semantic check",
+  "checked_at": "2026-11-30T03:08:25Z",
+  "input_hashes": {
+    "capture.json": "7fe36714ccdad8884e79d76c3ad3438f3990ec7bd4d7577f4eb6df26e0df20b3",
+    "history.json": "f43422734bc50cc50e790f0b2dab6cfe2ed7044e71889844a3d3b7b2d65de396",
+    "review.json": "b20001042addae38ae5594abe6705bee4ee338da55bc528ddb3588e63228b800",
+    "edition.json": "6031725fb33fa1b6c2fd06c3842a3e24e78414b3c53d4c84985e86d982a4c80e",
+    "market.json": "7a283ca565e1a9850fee94310c514f47d97c7a0569269d7eb9f949dc55343013"
+  },
+  "template_sha256": "add74f5617f8b3439693d7a97eb91366ad46f9c2a3b32129c701c7715a5200f4",
+  "candidate_coverage": "Reviewed all 235 records from 14 successful feeds in six context slices through next_offset null and compared 221 accepted history entries. The final review has six selections, one evidence-backed update, 86 eligible alternatives, 120 rejects and 22 linked duplicates. Alternatives assessed included a court denial of interim relief for Tata Trusts, the SBI rate forecast, CII’s electronics ownership report, NTPC’s plans and Astrobase’s Series A. The only Daybreak episode presents an ongoing succession pipeline trend without a dated new programme decision.",
+  "hero": "The seven clauses cover the selected slate in lane order. They preserve the November crude shift, the study’s incidence question, IKEA’s ambition, Cabinet clearance, the court’s limited order, Ripik’s raise and Rocket.new’s future closure.",
+  "catalysts": "December 1 is explicit in the Business Standard Tata Steel headline, and the excerpt identifies stakeholder feedback, governance, valuation and minority interests. The November 23 ledger entry is the original transaction and the scheduled review is a separate pending next step. The Zee tender is routine, the threatened tax-union action has only headline evidence and Parliament has no confirmed December 1 vote timetable in the capture. RBI and Jeddah are dated December 2.",
+  "cards": [
+    {
+      "id": "76334a1985bf7f78b63e06de",
+      "factual_support": "Both November and October Russian figures match Kpler’s values in the RSS, and the same excerpt identifies Saudi Arabia and Iraq and gives the two combined monthly volumes. Approximation is retained.",
+      "analysis": "The delivered-cost inference follows the reported supply recovery, narrowing discounts and freight costs. The next arrivals print tests whether supplier diversification persists.",
+      "novelty": "The accepted September sourcing item reported Russian imports near 1.8 million barrels a day and a wider West Asia total. This update gives fresh October and November comparisons and a Saudi–Iraqi subtotal."
+    },
+    {
+      "id": "c2f25cbce6c723750491f3d7",
+      "factual_support": "The brief attributes the full FY26 range and possible incidence to two researchers. The RBI role is the authors’ recommendation, with no regulator action or direct transfer claimed.",
+      "analysis": "Common retail pricing gives a plausible route for indirect incidence. Watch asks for a regulator or network review and introduces no timetable or decision.",
+      "novelty": "No prior ledger item records this FY26 UPI and credit-card cross-subsidy estimate. The study concerns merchant-cost incidence, distinct from earlier licensing and settlement cards."
+    },
+    {
+      "id": "6c7c0e9cd0218f960c4b8e48",
+      "factual_support": "Waidzunas describes a five-year ambition, specifies wooden furniture and gives approximately 70 partners and €400 million annual sourcing. YourStory repeats the same target and is linked to this representative.",
+      "analysis": "The mechanism connects the existing export sourcing base to a possible product-mix change. The watch looks for new supplier orders without claiming any commitment.",
+      "novelty": "Accepted history contains other manufacturing and sourcing plans, but no IKEA India production target or sourcing baseline for this event."
+    },
+    {
+      "id": "78c436a67e8a30b385309bdf",
+      "factual_support": "The NDTV excerpt verifies Friday Cabinet clearance and the path to special-session introduction. The brief does not assert introduction or parliamentary passage, and the other clearance account is linked as a duplicate.",
+      "analysis": "The mechanism identifies the pending decision on representation. The division and any amendments are observable signals, independent of rival pre-vote tallies.",
+      "novelty": "The ledger’s earlier electoral roll, voter restoration and assembly cases concern different decisions. This card covers clearance of the bills taken up in the November 30 session."
+    },
+    {
+      "id": "704b6c533b14446bff2fab4d",
+      "factual_support": "The RSS names the Delhi High Court, Bajaj Finance and two affiliates and expressly permits KYC use while barring use or sharing for other purposes. The brief preserves this scope.",
+      "analysis": "The analysis connects purpose limitation to where the firms can use the data. Changes to controls or notices are watch items and no completed company implementation is asserted.",
+      "novelty": "Earlier KYC caller identification and Aadhaar choice cards did not address Bajaj’s court-ordered restrictions on reuse of facial recognition data."
+    },
+    {
+      "id": "2c0be4b379549b2cab6aadb3",
+      "factual_support": "The title establishes the $14 million raise and intended move into robotics. The summary supplies the Series B, Gaja Capital and six-of-ten steel usage for its vision agents, all preserved with attribution.",
+      "analysis": "Existing vision customers are a potential test setting for robotics. The watch requires named production-line adoption and does not treat vision use as robot deployment.",
+      "novelty": "History has other industrial AI and financing stories, but no Ripik raise or prior version of this transition to robotics."
+    },
+    {
+      "id": "41b9612bf82a7708cc2069f0",
+      "factual_support": "The YourStory title supplies December 31 and its summary separately supplies the Surat base, December 5 building cutoff and export availability before closure.",
+      "analysis": "Migration exposure follows from the hosted builder’s closure. The export watch does not assert that all project components are portable.",
+      "novelty": "No Rocket.new shutdown or customer migration notice occurs in the accepted history. This is a separate startup operating event from Ripik’s raise."
+    }
+  ]
+}

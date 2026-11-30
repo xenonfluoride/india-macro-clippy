@@ -1,0 +1,175 @@
+{
+  "schema_version": 2,
+  "run_id": "20261130T025942Z-a4933b5a",
+  "date": "2026-11-30",
+  "issue": 42,
+  "created_at": "2026-11-30T03:07:41Z",
+  "hero": "Indian refiners bought less Russian crude in November as Saudi and Iraqi volumes rebounded. A payments study asks who bears the cost of credit-card acceptance, and IKEA wants to double India production. The Cabinet cleared two bills for Parliament, Delhi's High Court limited how Bajaj firms can use facial recognition data, and two Indian tech firms face different next steps as Ripik.ai raises capital for robotics and Rocket.new sets a shutdown date.",
+  "hero_card_ids": [
+    "76334a1985bf7f78b63e06de",
+    "c2f25cbce6c723750491f3d7",
+    "6c7c0e9cd0218f960c4b8e48",
+    "78c436a67e8a30b385309bdf",
+    "704b6c533b14446bff2fab4d",
+    "2c0be4b379549b2cab6aadb3",
+    "41b9612bf82a7708cc2069f0"
+  ],
+  "cards": [
+    {
+      "id": "76334a1985bf7f78b63e06de",
+      "lane": "macro",
+      "headline": "India cuts Russian oil imports as refiners diversify crude oil sourcing",
+      "brief": "Kpler data showed that India's Russian crude imports fell to about 1.65 million barrels per day in November from 2.05 million in October. Purchases from Saudi Arabia and Iraq together rose to about 1.61 million barrels per day from 1.03 million in October.",
+      "mechanism": "Alternative barrels give refiners room to diversify when the discount on Russian crude narrows and freight costs rise.",
+      "watch": "Watch whether the Saudi and Iraqi volumes hold up in the next monthly arrivals data.",
+      "claims": [
+        {
+          "statement": "Kpler data showed that India's Russian crude imports fell to about 1.65 million barrels per day in November from 2.05 million in October.",
+          "evidence": [
+            "Russian crude imports fell to around 1.65 million barrels per day (mbd) in November from a peak of approximately 2.8 mbd in July, after declining to 1.87 mbd in September and recovering marginally to 2.05 mbd in October, data from the commodity market intelligence firm Kpler showed."
+          ]
+        },
+        {
+          "statement": "Purchases from Saudi Arabia and Iraq together rose to about 1.61 million barrels per day from 1.03 million in October.",
+          "evidence": [
+            "particularly Saudi Arabia and Iraq",
+            "Combined imports from the two countries rose to around 1.61 mbd in November from about 1.03 mbd in October."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2f25cbce6c723750491f3d7",
+      "lane": "macro",
+      "headline": "UPI users subsidising credit card customers by up to Rs 29,400 crore: Study",
+      "brief": "Two researchers estimate that UPI users and other customers who did not use credit cards may have subsidised credit-card users by ₹23,100–29,400 crore in FY26 through costs embedded in merchant prices. The study argues that the RBI should regulate merchant-facing charges.",
+      "mechanism": "When merchants include card-acceptance costs in the same prices for everyone, customers who use cheaper payment methods can bear part of the cost.",
+      "watch": "Watch whether the RBI or NPCI opens a review of merchant charges.",
+      "claims": [
+        {
+          "statement": "Two researchers estimate that UPI users and other customers who did not use credit cards may have subsidised credit-card users by ₹23,100–29,400 crore in FY26 through costs embedded in merchant prices.",
+          "evidence": [
+            "It estimates that UPI and other non-credit-card users may have subsidised credit card customers by Rs 23,100-29,400 crore in FY26 through embedded merchant costs."
+          ]
+        },
+        {
+          "statement": "The study argues that the RBI should regulate merchant-facing charges.",
+          "evidence": [
+            "A study by two researchers has questioned NPCI's authority to set merchant discount rates on UPI transactions, arguing that the RBI should regulate merchant-facing charges."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6c7c0e9cd0218f960c4b8e48",
+      "lane": "macro",
+      "headline": "Ikea aims to double production in India in 5 years, increase manufacturing",
+      "brief": "IKEA aims to double its India production over five years and expand furniture manufacturing, particularly wooden furniture. Global supply manager Susanne Waidzunas said IKEA works with around 70 production partners in India and sources about €400 million in products annually.",
+      "mechanism": "IKEA's existing supplier network gives it a route to expand export production and add more wooden furniture to its sourcing mix.",
+      "watch": "Watch for new orders or supplier commitments in wooden furniture.",
+      "claims": [
+        {
+          "statement": "IKEA aims to double its India production over five years and expand furniture manufacturing, particularly wooden furniture.",
+          "evidence": [
+            "We have an ambition to double the production here in India in the coming five years",
+            "is now looking to expand into furniture manufacturing, particularly wooden furniture"
+          ]
+        },
+        {
+          "statement": "Global supply manager Susanne Waidzunas said IKEA works with around 70 production partners in India and sources about €400 million in products annually.",
+          "evidence": [
+            "said its Global Supply Manager Susanne Waidzunas",
+            "IKEA, which works with around 70 production partners in India, currently sources products worth about 400 million euros annually from the country"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "78c436a67e8a30b385309bdf",
+      "lane": "national",
+      "headline": "Delimitation Bill LIVE Updates: MPs To Vote In Favour, Against Of Centre's Delimitation Bill In Lok Sabha Today",
+      "brief": "NDTV reported that the Union Cabinet approved the Constitution Amendment Bill and related delimitation legislation on Friday, clearing the way for introduction during the special session.",
+      "mechanism": "Cabinet clearance brings a decision about Lok Sabha representation to Parliament, where lawmakers still have to consider and vote on the proposals.",
+      "watch": "Watch for the recorded Lok Sabha division and any amendments to the bills.",
+      "claims": [
+        {
+          "statement": "NDTV reported that the Union Cabinet approved the Constitution Amendment Bill and related delimitation legislation on Friday, clearing the way for introduction during the special session.",
+          "evidence": [
+            "The Constitution Amendment Bill and the related delimitation legislation were approved by the Union Cabinet on Friday, clearing the way for their introduction during the special session."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "704b6c533b14446bff2fab4d",
+      "lane": "national",
+      "headline": "Delhi HC bars Bajaj firms from using AI facial recognition data beyond customer verification",
+      "brief": "The Delhi High Court said Bajaj Finance and two other group companies could use AI facial recognition cameras for know-your-customer checks and barred them from using or sharing the data for other purposes.",
+      "mechanism": "Limiting the data to identity checks means the firms need to keep it out of unrelated systems and processes.",
+      "watch": "Watch for changes to the firms' access controls and customer notices.",
+      "claims": [
+        {
+          "statement": "The Delhi High Court said Bajaj Finance and two other group companies could use AI facial recognition cameras for know-your-customer checks and barred them from using or sharing the data for other purposes.",
+          "evidence": [
+            "The Delhi High Court said Bajaj Finance and two other group companies can use AI facial recognition cameras for KYC but cannot use or share the data for other purposes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2c0be4b379549b2cab6aadb3",
+      "lane": "tech",
+      "headline": "Ripik.ai raises $14 mn to take its factory vision AI into robotics",
+      "brief": "Indian industrial AI company Ripik.ai raised $14 million in a Series B round led by Gaja Capital to expand from factory vision software into robotics. Business Standard reported that six of the world's ten largest steel companies use its vision agents.",
+      "mechanism": "Factory customers that already use Ripik's vision tools give it a place to test whether those tools can guide robotic work.",
+      "watch": "Watch for a named customer to move a robotics pilot onto a production line.",
+      "claims": [
+        {
+          "statement": "Indian industrial AI company Ripik.ai raised $14 million in a Series B round led by Gaja Capital to expand from factory vision software into robotics.",
+          "evidence": [
+            "Ripik.ai raises $14 mn to take its factory vision AI into robotics",
+            "Gaja Capital leads the Series B round in the Indian physical AI company"
+          ]
+        },
+        {
+          "statement": "Business Standard reported that six of the world's ten largest steel companies use its vision agents.",
+          "evidence": [
+            "whose vision agents are used by six of the world's ten largest steel companies"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41b9612bf82a7708cc2069f0",
+      "lane": "tech",
+      "headline": "AI app builder Rocket.new to shut down on December 31",
+      "brief": "Surat-based AI app builder Rocket.new will shut down on December 31. Users can continue building apps through December 5 and export their projects before the platform closes.",
+      "mechanism": "Users with projects hosted on the platform face a migration deadline and need to check what their exports preserve.",
+      "watch": "Watch for guidance on which project components users can export and run elsewhere.",
+      "claims": [
+        {
+          "statement": "Surat-based AI app builder Rocket.new will shut down on December 31.",
+          "evidence": [
+            "AI app builder Rocket.new to shut down on December 31",
+            "The Surat-based startup"
+          ]
+        },
+        {
+          "statement": "Users can continue building apps through December 5 and export their projects before the platform closes.",
+          "evidence": [
+            "Rocket.new users can keep building apps through December 5 and export their projects before the platform closes."
+          ]
+        }
+      ]
+    }
+  ],
+  "catalysts": [
+    {
+      "id": "7b2d3f3063d861ed12fe49e6",
+      "date": "2026-12-01",
+      "text": "Tata Steel’s board meets to consider stakeholder feedback on the APL Apollo deal, including concerns about valuation, governance and minority shareholders.",
+      "evidence": "Tata Steel board to meet on December 1 amid concerns over APL Apollo deal\nTata Steel's board will consider stakeholder feedback and evaluate measures to address concerns over corporate governance, valuations and the interests of minority shareholders"
+    }
+  ],
+  "catalyst_review": "Tata Steel has an explicit December 1 board review on the APL Apollo deal and a defined decision to watch on stakeholder concerns. The two tax staff unions threaten a boycott from December 1, but their item is headline-only and gives no confirmation, scope of participation or scheduled decision. Zee's December 1 opening is an issuer tender, and the Parliament preview gives a November 30 start without a December 1 vote timetable. The RBI meeting and Jeddah resumption start December 2, and the MSCI rebalance and Tata Sons meeting fall on November 30."
+}
