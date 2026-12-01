@@ -318,6 +318,8 @@ def validate_verification(run, data):
 
 def render(data, template_path=None):
     capture, _, review, edition, market = data
+    template = Path(template_path or TEMPLATE).read_text(encoding='utf-8')
+    story_lists = '<!-- story-format: bullet-lists -->' in template
     records = {x['id']: x for x in capture['candidates']}
     escape = html.escape
     lanes = {lane: [] for lane in LANES}
@@ -327,7 +329,26 @@ def render(data, template_path=None):
             n += 1
             source = records[card['id']]
             published = stamp(source['published_at']).strftime('%d %b · %H:%M UTC')
-            lanes[lane].append(f'<article class="story" data-candidate="{card["id"]}"><div class="story-no">{n:02d}</div><div><h3>{escape(card["headline"])}</h3><p>{escape(card["brief"])}</p><p class="why"><span>Why it matters</span><br />{escape(card["mechanism"])} {escape(card["watch"])}</p><p class="source">RSS · <a href="{escape(source["link"], quote=True)}">{escape(source["source"])}, {published}</a></p></div></article>')
+            mechanism = escape(card['mechanism'])
+            watch = escape(card['watch'])
+            if story_lists:
+                statements = ''.join(f'<li>{escape(claim["statement"])}</li>' for claim in card['claims'])
+                copy = (
+                    f'<ul class="story-points brief">{statements}</ul>'
+                    f'<div class="why"><p class="why-label">Why it matters</p>'
+                    f'<ul class="story-points"><li>{mechanism}</li><li>{watch}</li></ul></div>'
+                )
+            else:
+                copy = (
+                    f'<p>{escape(card["brief"])}</p>'
+                    f'<p class="why"><span>Why it matters</span><br />{mechanism} {watch}</p>'
+                )
+            lanes[lane].append(
+                f'<article class="story" data-candidate="{card["id"]}"><div class="story-no">{n:02d}</div>'
+                f'<div><h3>{escape(card["headline"])}</h3>{copy}'
+                f'<p class="source">RSS · <a href="{escape(source["link"], quote=True)}">'
+                f'{escape(source["source"])}, {published}</a></p></div></article>'
+            )
     market_cards = []
     alternate_tape = market['provider'] == alternate.PROVIDER
     for name in SYMBOLS:
@@ -355,7 +376,6 @@ def render(data, template_path=None):
         'RUN_LABEL': escape('RSS edition · ' + capture['run_id']), 'HERO': escape(edition['hero']),
         'MARKET': tape, 'CATALYSTS': catalysts}
     values.update({lane.upper(): '\n'.join(lanes[lane]) or '<p>No qualifying story selected for this section.</p>' for lane in LANES})
-    template = Path(template_path or TEMPLATE).read_text(encoding='utf-8')
     return re.sub(r'\{\{([A-Z_]+)\}\}', lambda m: values[m[1]], template)
 
 

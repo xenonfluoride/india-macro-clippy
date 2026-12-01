@@ -46,7 +46,7 @@ Get hashes with `python3 -B work/newsletter.py verification-context --run RUN`. 
 - `python3 -B -m unittest work/test_build_newsletter.py`
 - `python3 -B skill/india-macro-rss-newsletter/scripts/evaluate_newsletter.py --run RUN`
 
-Fix source artifacts, not HTML. Layout stays Market Tape, Macro, National & Strategy, India Tech, then exactly one Tomorrow’s catalysts module. Hero and visible issue date are refreshed. Market Tape labels Yahoo daily-bar snapshots with observation times. The alternate set labels each observation date and source: NSE and Upstox closes, ECB reference cross, and BeCoin Brent futures. All price data stays separate from RSS.
+Fix source artifacts, not HTML. The Newsprint template presents the first two stories in rendered order as leads, keeps the remaining stories numbered in Other stories, includes the separate Market Tape, and ends with exactly one Tomorrow’s catalysts module. The edition overview remains in the reviewed data. The page shows the issue date and presents the existing factual statements, mechanism and next signal as bullets. Market Tape labels Yahoo daily-bar snapshots with observation times. The alternate set labels each observation date and source: NSE and Upstox closes, ECB reference cross, and BeCoin Brent futures. All price data stays separate from RSS.
 
 Only when publishing is authorized and all checks pass, run `python3 -B work/newsletter.py promote --run RUN`. Stage the returned `outputs/editions/RUN_ID/` and `outputs/current.json`, plus only intentional pipeline/documentation changes. Commit `chore: refresh newsletter`, then push. Verify Pages completion and the deployed run ID. A successful push alone is not deployment confirmation.
 
