@@ -1,0 +1,170 @@
+{
+  "schema_version": 2,
+  "run_id": "20261201T030135Z-748e7746",
+  "issue": 43,
+  "created_at": "2026-12-01T08:40:37.605067+05:30",
+  "date": "2026-12-01",
+  "hero": "India’s September-quarter GDP grew 7.9%, with manufacturing outpacing agriculture. The Centre cut export levies on diesel and aviation fuel, and NHAI will scrutinise steeply discounted highway bids. Kerala moved to ease night-shift restrictions for women, Tata Sons’ board backed a listing plan, OpenAI challenged a copyright finding, and Astrobase raised capital for launch development.",
+  "hero_card_ids": [
+    "277157bac6842912598ea9b1",
+    "37bdc80b56b5b16a685df7aa",
+    "ca3c6f4ff2c1c126df21a01e",
+    "995c9b10e333282e9bab3dfe",
+    "d047e687fba74c046e180e29",
+    "592a1274fb7f4043de7d00a5",
+    "e7f89b4658e06efec5a07995"
+  ],
+  "cards": [
+    {
+      "id": "277157bac6842912598ea9b1",
+      "lane": "macro",
+      "headline": "Industry, exports power 7.9% GDP growth in Q2, beating expectations again",
+      "brief": "India’s GDP grew 7.9% in the September quarter, Business Standard reported. Manufacturing growth accelerated to 9.3%, while agricultural output growth slowed to 2.1% amid a deficient monsoon.",
+      "mechanism": "The gap between factory and farm growth points to different demand conditions for industrial suppliers and businesses reliant on rural incomes.",
+      "watch": "Watch whether the next quarter’s farm reading narrows the gap with manufacturing.",
+      "claims": [
+        {
+          "statement": "India’s GDP grew 7.9% in the September quarter, Business Standard reported.",
+          "evidence": [
+            "Industry, exports power 7.9% GDP growth in Q2, beating expectations again"
+          ]
+        },
+        {
+          "statement": "Manufacturing growth accelerated to 9.3%, while agricultural output growth slowed to 2.1% amid a deficient monsoon.",
+          "evidence": [
+            "Manufacturing growth accelerated to 9.3 per cent in the September quarter, while agricultural output growth slowed to 2.1 per cent amid a deficient monsoon"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "37bdc80b56b5b16a685df7aa",
+      "lane": "macro",
+      "headline": "Govt cuts windfall tax on diesel, ATF exports effective from December 1",
+      "brief": "Effective December 1, the Centre cut the diesel export levy from ₹14 to ₹8 per litre and the aviation turbine fuel export levy from ₹12.50 to ₹7.50 per litre for the next fortnight.",
+      "mechanism": "Lower levies let refiners keep more of the sale price on exported fuel, all else equal.",
+      "watch": "Watch whether the next fortnightly reset keeps the lower rates in place.",
+      "claims": [
+        {
+          "statement": "Effective December 1, the Centre cut the diesel export levy from ₹14 to ₹8 per litre and the aviation turbine fuel export levy from ₹12.50 to ₹7.50 per litre for the next fortnight.",
+          "evidence": [
+            "Govt cuts windfall tax on diesel, ATF exports effective from December 1",
+            "The government has reduced the windfall tax on diesel exports from ₹14 to ₹8 per litre and on aviation turbine fuel exports from ₹12.5 to ₹7.5 per litre for the next fortnight"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ca3c6f4ff2c1c126df21a01e",
+      "lane": "macro",
+      "headline": "Highway bids over 30% below estimated cost to face mandatory NHAI scrutiny",
+      "brief": "Highway bids more than 30% below estimated cost will face mandatory NHAI scrutiny, Business Standard reported. Designated committees will test whether bidders can deliver at the quoted price, with rejection tied to execution capability.",
+      "mechanism": "The review gives NHAI a way to screen bids that are too low to deliver while allowing capable low-cost contractors to compete.",
+      "watch": "Watch whether the first reviewed awards go to bidders below the threshold.",
+      "claims": [
+        {
+          "statement": "Highway bids more than 30% below estimated cost will face mandatory NHAI scrutiny, Business Standard reported.",
+          "evidence": [
+            "Highway bids over 30% below estimated cost to face mandatory NHAI scrutiny"
+          ]
+        },
+        {
+          "statement": "Designated committees will test whether bidders can deliver at the quoted price, with rejection tied to execution capability.",
+          "evidence": [
+            "Designated NHAI committees will assess bidders' ability to execute highway projects at quoted prices, with rejection based on execution capability rather than price alone"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "995c9b10e333282e9bab3dfe",
+      "lane": "national",
+      "headline": "Casting vote makes a comeback, Tata Sons votes for IPO plan",
+      "brief": "Five of six Tata Sons directors backed a listing plan and rejected Tata Trusts’ alternative restructuring proposal, Mint reported. The Trusts hold about 66% and may be able to block a listing at a shareholder meeting, with some trusts’ voting rights still uncertain.",
+      "mechanism": "A listing could give shareholders a route to liquidity, although the shareholder vote can still determine whether that route opens.",
+      "watch": "Watch for an extraordinary general meeting and clarity on which trusts can vote.",
+      "claims": [
+        {
+          "statement": "Five of six Tata Sons directors backed a listing plan and rejected Tata Trusts’ alternative restructuring proposal, Mint reported.",
+          "evidence": [
+            "Five of six Tata Sons directors backed a plan to list the company and rejected Tata Trusts’ alternative restructuring proposal."
+          ]
+        },
+        {
+          "statement": "The Trusts hold about 66% and may be able to block a listing at a shareholder meeting, with some trusts’ voting rights still uncertain.",
+          "evidence": [
+            "The Trusts, which hold about 66% of the company, may be able to block the listing at an extraordinary general meeting, though voting rights for some trusts are uncertain."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d047e687fba74c046e180e29",
+      "lane": "national",
+      "headline": "Keralam moves Bill to ease night-shift work for women, mandates transport, security",
+      "brief": "Kerala moved a bill to ease night-shift work for women and require transport and security, Hindustan Times reported. The government said the legislation aims to increase women’s workforce participation and improve workplace safety.",
+      "mechanism": "Easing shift restrictions could widen job options for women while requiring employers to organise safe travel and security.",
+      "watch": "Watch whether the transport and security requirements survive in the final bill.",
+      "claims": [
+        {
+          "statement": "Kerala moved a bill to ease night-shift work for women and require transport and security, Hindustan Times reported.",
+          "evidence": [
+            "Keralam moves Bill to ease night-shift work for women, mandates transport, security"
+          ]
+        },
+        {
+          "statement": "The government said the legislation aims to increase women’s workforce participation and improve workplace safety.",
+          "evidence": [
+            "The government has reasoned that the legislation is part of its efforts to increase women workforce participation and improve workplace safety"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "592a1274fb7f4043de7d00a5",
+      "lane": "tech",
+      "headline": "Can Indian publishers sue OpenAI over ChatGPT training? Here’s why the company is challenging the law",
+      "brief": "OpenAI has challenged a Delhi High Court finding that Indian copyright law can apply to AI training using material accessed in India, Mint reported. ANI filed the case.",
+      "mechanism": "The outcome could affect how Indian publishers enforce rights over material used to train AI models.",
+      "watch": "Watch for the court’s next ruling on the reach of Indian copyright law in the case.",
+      "claims": [
+        {
+          "statement": "OpenAI has challenged a Delhi High Court finding that Indian copyright law can apply to AI training using material accessed in India, Mint reported.",
+          "evidence": [
+            "OpenAI has challenged a Delhi High Court finding that Indian copyright law can apply to AI training using content accessed in India."
+          ]
+        },
+        {
+          "statement": "ANI filed the case.",
+          "evidence": [
+            "The case, filed by ANI"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e7f89b4658e06efec5a07995",
+      "lane": "tech",
+      "headline": "Astrobase Space Technologies raises $75M in Series A led by Peak XV",
+      "brief": "Astrobase Space Technologies raised $75 million in a Series A led by Peak XV, YourStory reported. It plans to develop its first flight vehicle, test its EVEREST engine and build manufacturing and testing facilities.",
+      "mechanism": "The financing gives Astrobase a way to fund hardware tests and facilities ahead of its first flight.",
+      "watch": "Watch for a disclosed EVEREST engine test result.",
+      "claims": [
+        {
+          "statement": "Astrobase Space Technologies raised $75 million in a Series A led by Peak XV, YourStory reported.",
+          "evidence": [
+            "Astrobase Space Technologies raises $75M in Series A led by Peak XV"
+          ]
+        },
+        {
+          "statement": "It plans to develop its first flight vehicle, test its EVEREST engine and build manufacturing and testing facilities.",
+          "evidence": [
+            "Astrobase will use the funds to develop its first flight vehicle, test its EVEREST rocket engine and build manufacturing and testing facilities."
+          ]
+        }
+      ]
+    }
+  ],
+  "catalysts": [],
+  "catalyst_review": "Amit Shah said the government was ready to discuss the electoral process on December 2 and 3, but the RSS does not establish a confirmed House agenda. The delimitation vote and Tata Steel board review are dated December 1. The US trade round may extend into December 2 but has no confirmed decision or release for that date. The weekly PMI and RBI previews omit exact dates, and the Encube IPO is expected on Thursday, December 3."
+}

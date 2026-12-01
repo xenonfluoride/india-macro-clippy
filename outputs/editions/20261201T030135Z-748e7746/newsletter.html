@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>India Macro Clippy: 1 December 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --ink: #19231f;
+        --paper: #f4f1e9;
+        --paper-deep: #e9e4d8;
+        --card: #fbfaf6;
+        --muted: #68716c;
+        --rule: #d5d0c3;
+        --green: #006c56;
+        --green-pale: #ddf1e9;
+        --red: #b43b2e;
+        --red-pale: #fae6e1;
+        --yellow: #f4c957;
+        --max: 760px;
+        --serif: "Fraunces", Georgia, serif;
+        --sans: "Manrope", Arial, sans-serif;
+        --mono: "DM Mono", monospace;
+      }
+
+      * { box-sizing: border-box; }
+      html { background: var(--paper); }
+      body {
+        margin: 0;
+        color: var(--ink);
+        background: var(--paper);
+        font-family: var(--sans);
+        font-size: 16px;
+        line-height: 1.55;
+      }
+      a { color: inherit; text-decoration-color: var(--green); text-underline-offset: 3px; }
+      a:hover { color: var(--green); }
+      a:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
+      .shell { width: min(calc(100% - 40px), var(--max)); margin: 0 auto; }
+      .eyebrow, .kicker, .meta, .badge, .tape-label, .source, .footer-note {
+        font-family: var(--mono);
+        font-size: 11px;
+        letter-spacing: .07em;
+        text-transform: uppercase;
+      }
+      .masthead { border-top: 8px solid var(--ink); padding: 30px 0 24px; }
+      .masthead-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; }
+      .eyebrow { color: var(--green); font-weight: 500; margin: 0 0 8px; }
+      h1, h2, h3, p { margin-top: 0; }
+      h1 { font-family: var(--serif); font-size: clamp(40px, 9vw, 68px); line-height: .92; letter-spacing: -.055em; margin: 0; }
+      .issue { max-width: 160px; padding-top: 3px; color: var(--muted); text-align: right; }
+      .issue strong { color: var(--ink); font-weight: 500; }
+      .lede { border-top: 1px solid var(--rule); padding: 22px 0 32px; }
+      .lede p { font-family: var(--serif); font-size: clamp(24px, 5vw, 35px); line-height: 1.15; letter-spacing: -.035em; margin: 0; }
+      .lede mark { background: linear-gradient(transparent 58%, var(--yellow) 58%); color: inherit; padding: 0 .05em; }
+      .tape { background: var(--ink); color: #f5f3eb; padding: 18px 0 20px; }
+      .tape-grid { display: grid; grid-template-columns: 1.25fr repeat(4, 1fr); gap: 14px; align-items: end; }
+      .tape-label { color: #b9c5be; align-self: center; }
+      .quote { font-family: var(--mono); font-size: 13px; line-height: 1.25; }
+      .quote strong { display: block; font-family: var(--sans); font-size: 17px; letter-spacing: -.02em; }
+      .up { color: #74d8a5; } .down { color: #ff9d8e; } .flat { color: #f5d271; }
+      .catalyst-section { margin: 8px 0 42px; }
+      .catalysts { background: var(--card); border-top: 4px solid var(--green); padding: 0 18px; }
+      .catalyst-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 20px; }
+      .catalyst { display: grid; grid-template-columns: 78px 1fr; gap: 12px; padding: 12px 0; border-top: 1px solid var(--rule); }
+      .catalyst:first-child { border-top: 0; }
+      .catalyst-date { color: var(--green); font-family: var(--mono); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; }
+      .catalyst p { margin: 0; font-size: 14px; line-height: 1.45; }
+      .catalyst strong { display: block; color: var(--ink); }
+      main { padding: 44px 0 24px; }
+      .section-head { display: flex; justify-content: space-between; gap: 16px; align-items: baseline; border-bottom: 2px solid var(--ink); padding-bottom: 8px; margin: 0 0 22px; }
+      h2 { font-family: var(--serif); font-size: 30px; line-height: 1; letter-spacing: -.04em; margin: 0; }
+      .section-head p { color: var(--muted); margin: 0; text-align: right; }
+      .story { display: grid; grid-template-columns: 42px 1fr; gap: 16px; padding: 0 0 26px; margin-bottom: 26px; border-bottom: 1px solid var(--rule); }
+      .story:last-child { margin-bottom: 43px; }
+      .story-no { color: var(--green); font-family: var(--serif); font-size: 27px; line-height: 1; }
+      h3 { font-family: var(--serif); font-size: clamp(22px, 4vw, 29px); letter-spacing: -.035em; line-height: 1.08; margin: 0 0 8px; }
+      .story p { margin: 0 0 12px; }
+      .why { font-weight: 600; }
+      .why span { color: var(--green); font-family: var(--mono); font-size: 11px; letter-spacing: .05em; text-transform: uppercase; }
+      .source { color: var(--muted); }
+      footer { background: var(--paper-deep); border-top: 1px solid var(--rule); padding: 29px 0 34px; }
+      footer p { margin: 0; }
+      .footer-grid { display: grid; grid-template-columns: 1fr auto; gap: 16px; }
+      .footer-note { color: var(--muted); line-height: 1.55; }
+      .disclaimer { margin-top: 20px; font-size: 12px; color: var(--muted); }
+
+      @media (max-width: 640px) {
+        .shell { width: min(calc(100% - 28px), var(--max)); }
+        .masthead { padding-top: 23px; }
+        .masthead-row, .section-head, .footer-grid { display: block; }
+        .issue, .section-head p { text-align: left; margin-top: 14px; }
+        .tape-grid { grid-template-columns: repeat(2, 1fr); gap: 17px; }
+        .tape-label { grid-column: 1 / -1; }
+        .catalyst-list { grid-template-columns: 1fr; gap: 20px; }
+        main { padding-top: 34px; }
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root { --ink: #edf0eb; --paper: #18211d; --paper-deep: #222d27; --card: #1d2822; --muted: #b6c0b9; --rule: #415048; --green: #77d8af; --green-pale: #253d32; --red: #ff9a8c; --yellow: #efc95c; }
+        .tape { background: #0c120e; }
+      }
+      @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; } }
+    </style>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="shell masthead-row">
+        <div>
+          <p class="eyebrow">India Macro + Technology · last 36 hours only</p>
+          <h1>India Macro<br />Clippy</h1>
+        </div>
+        <p class="issue meta"><strong>Issue 043</strong><br />1 December 2026<br /><span id="rss-status">RSS edition · 20261201T030135Z-748e7746</span></p>
+      </div>
+    </header>
+
+    <section class="lede" aria-label="Executive take">
+      <div class="shell">
+        <p data-pretext contenteditable="true">India’s September-quarter GDP grew 7.9%, with manufacturing outpacing agriculture. The Centre cut export levies on diesel and aviation fuel, and NHAI will scrutinise steeply discounted highway bids. Kerala moved to ease night-shift restrictions for women, Tata Sons’ board backed a listing plan, OpenAI challenged a copyright finding, and Astrobase raised capital for launch development.</p>
+      </div>
+    </section>
+
+    <section class="tape" aria-label="Market tape">
+      <div class="shell tape-grid"><p class="tape-label">Market tape<br /><span class="flat">Yahoo Finance price data · daily bar snapshots</span></p><div class="quote"><strong>26,150.55</strong><span class="up">Nifty 50 · +2.12%</span><span class="flat">30 Nov 03:45 UTC</span></div><div class="quote"><strong>85,021.02</strong><span class="up">Sensex · +2.02%</span><span class="flat">30 Nov 03:45 UTC</span></div><div class="quote"><strong>₹92.290</strong><span class="up">USD/INR · -0.75%</span><span class="flat">01 Dec 00:00 UTC</span></div><div class="quote"><strong>$88.57</strong><span class="down">Brent · -7.41%</span><span class="flat">01 Dec 02:49 UTC</span></div></div>
+    </section>
+
+    <main class="shell">
+      <section aria-labelledby="macro-title">
+        <div class="section-head">
+          <h2 id="macro-title">Macro</h2>
+          <p class="meta">Policy, prices, external balance</p>
+        </div>
+
+        <article class="story" data-candidate="277157bac6842912598ea9b1"><div class="story-no">01</div><div><h3>Industry, exports power 7.9% GDP growth in Q2, beating expectations again</h3><p>India’s GDP grew 7.9% in the September quarter, Business Standard reported. Manufacturing growth accelerated to 9.3%, while agricultural output growth slowed to 2.1% amid a deficient monsoon.</p><p class="why"><span>Why it matters</span><br />The gap between factory and farm growth points to different demand conditions for industrial suppliers and businesses reliant on rural incomes. Watch whether the next quarter’s farm reading narrows the gap with manufacturing.</p><p class="source">RSS · <a href="https://www.business-standard.com/economy/news/india-gdp-gross-domestic-product-q2-fy27-rate-economy-growth-west-asia-crisis-126113000710_1.html">Business Standard Economy &amp; Policy, 30 Nov · 10:35 UTC</a></p></div></article>
+<article class="story" data-candidate="37bdc80b56b5b16a685df7aa"><div class="story-no">02</div><div><h3>Govt cuts windfall tax on diesel, ATF exports effective from December 1</h3><p>Effective December 1, the Centre cut the diesel export levy from ₹14 to ₹8 per litre and the aviation turbine fuel export levy from ₹12.50 to ₹7.50 per litre for the next fortnight.</p><p class="why"><span>Why it matters</span><br />Lower levies let refiners keep more of the sale price on exported fuel, all else equal. Watch whether the next fortnightly reset keeps the lower rates in place.</p><p class="source">RSS · <a href="https://www.business-standard.com/economy/news/govt-cuts-windfall-tax-on-diesel-atf-exports-effective-from-december-1-126113001476_1.html">Business Standard Economy &amp; Policy, 30 Nov · 17:20 UTC</a></p></div></article>
+<article class="story" data-candidate="ca3c6f4ff2c1c126df21a01e"><div class="story-no">03</div><div><h3>Highway bids over 30% below estimated cost to face mandatory NHAI scrutiny</h3><p>Highway bids more than 30% below estimated cost will face mandatory NHAI scrutiny, Business Standard reported. Designated committees will test whether bidders can deliver at the quoted price, with rejection tied to execution capability.</p><p class="why"><span>Why it matters</span><br />The review gives NHAI a way to screen bids that are too low to deliver while allowing capable low-cost contractors to compete. Watch whether the first reviewed awards go to bidders below the threshold.</p><p class="source">RSS · <a href="https://www.business-standard.com/economy/news/highway-bids-over-30-below-estimated-cost-to-face-mandatory-nhai-scrutiny-126113001263_1.html">Business Standard Economy &amp; Policy, 30 Nov · 14:50 UTC</a></p></div></article>
+      </section>
+
+      <section aria-labelledby="national-title">
+        <div class="section-head">
+          <h2 id="national-title">National &amp; Strategy</h2>
+          <p class="meta">Statecraft, law, security, foreign affairs</p>
+        </div>
+
+        <article class="story" data-candidate="995c9b10e333282e9bab3dfe"><div class="story-no">04</div><div><h3>Casting vote makes a comeback, Tata Sons votes for IPO plan</h3><p>Five of six Tata Sons directors backed a listing plan and rejected Tata Trusts’ alternative restructuring proposal, Mint reported. The Trusts hold about 66% and may be able to block a listing at a shareholder meeting, with some trusts’ voting rights still uncertain.</p><p class="why"><span>Why it matters</span><br />A listing could give shareholders a route to liquidity, although the shareholder vote can still determine whether that route opens. Watch for an extraordinary general meeting and clarity on which trusts can vote.</p><p class="source">RSS · <a href="https://www.livemint.com/companies/casting-vote-makes-a-comeback-tata-sons-votes-for-ipo-plan-plan-11796046821848.html">Mint Companies, 30 Nov · 14:21 UTC</a></p></div></article>
+<article class="story" data-candidate="d047e687fba74c046e180e29"><div class="story-no">05</div><div><h3>Keralam moves Bill to ease night-shift work for women, mandates transport, security</h3><p>Kerala moved a bill to ease night-shift work for women and require transport and security, Hindustan Times reported. The government said the legislation aims to increase women’s workforce participation and improve workplace safety.</p><p class="why"><span>Why it matters</span><br />Easing shift restrictions could widen job options for women while requiring employers to organise safe travel and security. Watch whether the transport and security requirements survive in the final bill.</p><p class="source">RSS · <a href="https://www.hindustantimes.com/india-news/keralam-moves-bill-to-ease-night-shift-work-for-women-mandates-transport-security-101796047522447.html">Hindustan Times India, 30 Nov · 14:05 UTC</a></p></div></article>
+      </section>
+
+      <section aria-labelledby="tech-title">
+          <div class="section-head">
+            <h2 id="tech-title">India Tech</h2>
+            <p class="meta">Adoption, infrastructure, builders</p>
+          </div>
+
+          <article class="story" data-candidate="592a1274fb7f4043de7d00a5"><div class="story-no">06</div><div><h3>Can Indian publishers sue OpenAI over ChatGPT training? Here’s why the company is challenging the law</h3><p>OpenAI has challenged a Delhi High Court finding that Indian copyright law can apply to AI training using material accessed in India, Mint reported. ANI filed the case.</p><p class="why"><span>Why it matters</span><br />The outcome could affect how Indian publishers enforce rights over material used to train AI models. Watch for the court’s next ruling on the reach of Indian copyright law in the case.</p><p class="source">RSS · <a href="https://www.livemint.com/companies/news/can-indian-publishers-sue-openai-over-chatgpt-training-here-s-why-the-company-is-challenging-the-law-11796050880257.html">Mint Companies, 30 Nov · 15:41 UTC</a></p></div></article>
+<article class="story" data-candidate="e7f89b4658e06efec5a07995"><div class="story-no">07</div><div><h3>Astrobase Space Technologies raises $75M in Series A led by Peak XV</h3><p>Astrobase Space Technologies raised $75 million in a Series A led by Peak XV, YourStory reported. It plans to develop its first flight vehicle, test its EVEREST engine and build manufacturing and testing facilities.</p><p class="why"><span>Why it matters</span><br />The financing gives Astrobase a way to fund hardware tests and facilities ahead of its first flight. Watch for a disclosed EVEREST engine test result.</p><p class="source">RSS · <a href="https://yourstory.com/2026/11/astrobase-space-technologies-raises-75m-series-a-led-by-peak-xv">YourStory, 30 Nov · 05:06 UTC</a></p></div></article>
+        </section>
+
+      <section class="catalyst-section" aria-labelledby="catalyst-title"><div class="section-head"><h2 id="catalyst-title">Tomorrow’s catalysts</h2><p class="meta">Wednesday, 2 December</p></div><div class="catalysts"><p>No separate date-specific catalyst qualified in this RSS audit.</p></div></section>
+    </main>
+
+    <footer>
+      <div class="shell footer-grid">
+        <p class="footer-note">India Macro Clippy<br />A short, source-linked briefing for macro, national strategy, market tape, and India tech.</p>
+        <p class="footer-note">Read time · 4 min<br />Sources are linked inline.</p>
+      </div>
+      <div class="shell"><p class="disclaimer">Information, not investment advice. Market prices are shown at each instrument’s stated observation time and may not be live when read.</p></div>
+    </footer>
+
+    <!-- FALLBACK: vendor/pretext.js missing, using a CDN import. CSS remains the layout fallback if offline. -->
+    <script type="module">
+      import { prepare, layout } from "https://esm.sh/@chenglou/pretext";
+      await document.fonts.ready;
+      const elements = [...document.querySelectorAll("[data-pretext]")];
+      const prepared = new Map();
+      function refresh(el) {
+        prepared.set(el, prepare(el.textContent, getComputedStyle(el).font));
+      }
+      function relayout() {
+        for (const [el, handle] of prepared) {
+          const { height } = layout(handle, el.clientWidth, parseFloat(getComputedStyle(el).lineHeight));
+          el.style.minHeight = `${height}px`;
+        }
+      }
+      elements.forEach((el) => {
+        refresh(el);
+        new MutationObserver(() => { refresh(el); relayout(); }).observe(el, { childList: true, characterData: true, subtree: true });
+      });
+      new ResizeObserver(relayout).observe(document.body);
+      relayout();
+    </script>
+  </body>
+</html>

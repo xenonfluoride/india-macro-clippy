@@ -1,0 +1,61 @@
+{
+  "verdict": "approved",
+  "reviewer": "Codex editorial model session, separate evidence pass",
+  "candidate_coverage": "Read all 307 original title and summary pairs at offsets 0, 40, 80, 120, 160, 200, 240 and 280 through the null cursor, and checked all 228 history event keys and titles. Each record has a specific decision and duplicate reports link directly to a representative. Considered the deficit outturn, IIP print, GST process change, Delhi air readings, India-US talks, court refund directive, medtech plant and AI product releases as alternatives. Both Daybreak episodes are retrospective and their show notes do not establish a new dated event.",
+  "hero": "The hero follows all seven selected topics, preserves the GDP and sector comparisons, describes the export-duty cut and future highway scrutiny, keeps Kerala’s measure at bill stage and Tata at board-plan stage, and reports the copyright challenge and Astrobase raise without outcomes beyond the cards.",
+  "catalysts": "The sole explicit December 2 mention is Amit Shah stating willingness to discuss the electoral process, without a confirmed agenda. December 1 Lok Sabha voting and the Tata Steel board review are today, the US trade round provides a range without a fixed Wednesday result, and the Encube opening is expected December 3. The market calendar gives no exact Wednesday dates. The empty catalyst array renders one closing module.",
+  "cards": [
+    {
+      "factual_support": "The Business Standard headline gives 7.9% GDP growth in Q2 and its summary anchors the numbers to the September quarter and gives manufacturing at 9.3% and agriculture at 2.1% amid a deficient monsoon.",
+      "analysis": "The mechanism draws a bounded inference about different demand exposures from the sector growth gap. The next quarterly comparison is observable and makes no forecast.",
+      "novelty": "The reported quarterly outturn and its sector readings supersede the prior finance ministry estimate of 7.35%. Same-quarter commentary, competing previews and breakdowns are clustered.",
+      "id": "277157bac6842912598ea9b1"
+    },
+    {
+      "factual_support": "The headline establishes the effective date. The summary gives the previous and revised per-litre rates for both fuels and the fortnightly duration. The copy confines the change to exports.",
+      "analysis": "The netback inference follows directly from a lower per-litre export levy, with the effect conditional on other prices. The next revision can confirm whether the cut persists.",
+      "novelty": "The prior November issue reported diesel duty of ₹14 and ATF at ₹12.50. This action takes them down to ₹8 and ₹7.50 on December 1.",
+      "id": "37bdc80b56b5b16a685df7aa"
+    },
+    {
+      "factual_support": "The headline sets the mandatory scrutiny trigger at more than 30% below estimated cost. The summary identifies designated NHAI committees and confirms execution capability as the rejection test.",
+      "analysis": "The copy explains the distinction between a review trigger and the capability test. Award results can show if heavily discounted but capable bids still win.",
+      "novelty": "No earlier accepted entry covers this NHAI bid threshold or execution review. Prior infrastructure coverage concerned investment, manufacturing or different controls.",
+      "id": "ca3c6f4ff2c1c126df21a01e"
+    },
+    {
+      "factual_support": "Mint states five of six directors backed a listing and rejected the alternative plan, with roughly 66% trust ownership and uncertain votes. The brief avoids asserting how a casting vote operated.",
+      "analysis": "Liquidity remains conditional on the plan advancing. The next signal is a meeting or clarification of voting rights, with a listing still prospective.",
+      "novelty": "The history records the reappointment suits. This slate covers a new board resolution about listing and restructuring, with other reports of that resolution linked as duplicates.",
+      "id": "995c9b10e333282e9bab3dfe"
+    },
+    {
+      "factual_support": "The headline establishes a bill to ease women’s night shifts with transport and security requirements. The summary attributes workforce participation and safety aims to the state government.",
+      "analysis": "Potential gains in shift access and the associated employer responsibilities follow from the proposal. Final bill text is an observable signal and enactment remains pending.",
+      "novelty": "The previous entry on labour-code rollout in three states did not report this Kerala bill, its night-shift rules or its transport and security conditions.",
+      "id": "d047e687fba74c046e180e29"
+    },
+    {
+      "factual_support": "Mint identifies OpenAI’s challenge, the Delhi High Court’s finding that Indian law can apply to training using content accessed in India, and ANI as the filer of the underlying case.",
+      "analysis": "Rights enforcement is described as conditional on how jurisdiction is resolved. The watch sentence looks for the next ruling without implying that infringement has been adjudicated.",
+      "novelty": "Previous OpenAI coverage concerned domestic inference residency. This is a distinct legal filing mirrored in the Inc42 duplicate, with no previous accepted entry on this challenge.",
+      "id": "592a1274fb7f4043de7d00a5"
+    },
+    {
+      "factual_support": "YourStory’s headline supports the $75 million Series A and Peak XV lead. Its summary supports the three planned uses, keeping engine testing, vehicle development and facilities prospective.",
+      "analysis": "Project funding can pay for testing and facilities ahead of flight. An engine test result is observable and the card does not imply a successful test or launch.",
+      "novelty": "Earlier space cards dealt with Skyroot, Cosmoserve or satellite mapping. Astrobase’s financing is a distinct round, with three additional accounts grouped under it.",
+      "id": "e7f89b4658e06efec5a07995"
+    }
+  ],
+  "schema_version": 2,
+  "checked_at": "2026-12-01T03:11:09.845614+00:00",
+  "input_hashes": {
+    "capture.json": "b12662f35711b6e904569054f6f5b70911fc9ec0632b7a1045126cc69a6d9523",
+    "history.json": "878a1463af27a907923ab7117655b9d53931b05699d9051fc2020c4f5705820b",
+    "review.json": "c4dbe6d50e473d4d7f246db865ca0651ec4d9713d71af3a1b6d07db9448c4bb3",
+    "edition.json": "8ba8cf399fee90b586d129007ccb7aaadd945ecd6536f28c54e783ec1f5fa10d",
+    "market.json": "37ad2b5884ad514d9f8c7cce6491198c3da0c1687ad88d5e03a6adfab142914a"
+  },
+  "template_sha256": "add74f5617f8b3439693d7a97eb91366ad46f9c2a3b32129c701c7715a5200f4"
+}
