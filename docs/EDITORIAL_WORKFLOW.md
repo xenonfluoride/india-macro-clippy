@@ -103,7 +103,7 @@ python3 -B -m unittest work/test_build_newsletter.py
 python3 -B skill/india-macro-rss-newsletter/scripts/evaluate_newsletter.py --run RUN
 ```
 
-Correct JSON and redo verification if necessary. Do not edit HTML. The Tiger Newsprint template presents the first two stories in rendered order as leads, then lists the other stories with continuous numbering. Story bullets use the existing approved statements, mechanism and next signal. Rendering escapes editorial data, keeps Market Tape separate and closes with the existing tomorrow-only catalyst module. Earlier bundles continue to render from their saved templates.
+Correct JSON and redo verification if necessary. Do not edit generated HTML. The Tiger Newsprint template stacks the first two stories in rendered order as leads, then shows the Market Tape and the remaining stories with continuous numbering. Story bullets use the approved statements, mechanism and next signal. The Market Tape uses four columns on desktop and two on narrow screens. Rendering escapes editorial data and ends with the tomorrow-only catalyst module. Earlier bundles continue to render from their saved templates.
 
 For an authorized live publication, run `python3 -B work/newsletter.py promote --run RUN`. It checks current evidence freshness, all hashes, history and prices; stages and validates an immutable bundle; then atomically replaces the accepted pointer. An interrupt before the pointer swap leaves the existing edition authoritative. A process crash can leave a lock or an unreferenced bundle: inspect it before recovery and never delete the current accepted directory.
 

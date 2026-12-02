@@ -21,7 +21,7 @@ Use the v2 workflow in `skill/india-macro-rss-newsletter/SKILL.md`, its evaluati
 
 Capture, Market Tape and rendering only write run directories. They must never edit the legacy output files. Failed evidence is retained.
 
-The Tiger Newsprint template renders verified claim statements and analysis as bullets. Its story-format marker controls the bullet layout so earlier bundles still reproduce from their saved templates.
+Tiger Newsprint stacks leads and briefs in a single reading column and places the Market Tape between them. The template renders verified claim statements and analysis as bullets. Earlier bundles still render with their saved templates.
 
 Market Tape tries Yahoo Finance first. A failed Yahoo set can use the complete NSE, Upstox, ECB and BeCoin set. Preserve the provider documents, dates and attribution. Both paths require four fresh, reproducible observations.
 

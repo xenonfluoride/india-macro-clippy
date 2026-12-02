@@ -144,3 +144,7 @@ The Hindu Economy and Technology endpoints each returned HTTP 403 after all thre
 ## 2026-12-01 Tiger Newsprint layout
 
 Present the first two stories in rendered order as leads, followed by the numbered briefs. Render the reviewed factual statements, mechanism and next signal as bullets. Use each edition’s saved template for reproducible historical rendering.
+
+## 2026-12-02 Single-column reading order
+
+Stack the two leads and keep their facts and analysis in the same reading column. Place the compact Market Tape between the leads and the numbered briefs. The quotes fit four across on desktop and two across on narrow screens. Keep the masthead and the closing catalyst.
