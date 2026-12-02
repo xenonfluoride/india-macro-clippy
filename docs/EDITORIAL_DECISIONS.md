@@ -140,3 +140,7 @@ Daybreak from The Ken adds one week of business reporting leads across Clippy's 
 ## 2026-11-27: Retire The Hindu feeds after recurring access failures
 
 The Hindu Economy and Technology endpoints each returned HTTP 403 after all three attempts in eight of the nine published captures from 17 through 27 November. Retired both from captures starting at 08:46 IST on 27 November. Retained the older roster for reproducible validation of prior editions. Review recurring 403s across runs when deciding whether to retire other endpoints.
+
+## 2026-12-01 Tiger Newsprint layout
+
+Present the first two stories in rendered order as leads, followed by the numbered briefs. Render the reviewed factual statements, mechanism and next signal as bullets. Use each edition’s saved template for reproducible historical rendering.

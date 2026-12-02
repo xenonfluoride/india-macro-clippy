@@ -1,0 +1,177 @@
+{
+  "schema_version": 2,
+  "run_id": "20261202T030450Z-635e7d61",
+  "created_at": "2026-12-02T08:43:24.474807+05:30",
+  "date": "2026-12-02",
+  "issue": 44,
+  "hero": "November GST receipts and the factory survey both rose. The Lok Sabha passed the delimitation package, and Tata Steel scrapped the asset transfer at the centre of its APL Apollo deal. Green ammonia field trials, Google’s Andhra Pradesh hardware plans and state-backed funding for Soket AI show three different routes to building capacity in India.",
+  "hero_card_ids": [
+    "373e45e8d7276f075ddf5926",
+    "101642fe83d6b8aad568cd98",
+    "79b0eee27788866651432e57",
+    "99377efa14a9fb0322f3126d",
+    "802114c9df8aab7b54f16d05",
+    "9cc38359c5fd88b500584403",
+    "1071e7add49ad7eef9e85cab"
+  ],
+  "cards": [
+    {
+      "id": "373e45e8d7276f075ddf5926",
+      "lane": "macro",
+      "headline": "Gross GST collections rise 27% to ₹2.16 lakh cr in Nov: Govt data",
+      "brief": "Government data put November gross GST collections at ₹2,16,548 crore, up 27% from ₹1,70,276 crore a year earlier.",
+      "mechanism": "Higher gross receipts support fiscal revenue, though their growth can reflect prices and compliance as well as spending.",
+      "watch": "Watch the net collections after refunds and the state breakdown to see how broadly the gains were shared.",
+      "claims": [
+        {
+          "statement": "Government data put November gross GST collections at ₹2,16,548 crore, up 27% from ₹1,70,276 crore a year earlier.",
+          "evidence": [
+            "Gross GST collections rise 27% to ₹2.16 lakh cr in Nov: Govt data",
+            "The gross GST collection in November 2026 was ₹2,16,548 crore as against ₹ 1,70,276 crore in November 2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "101642fe83d6b8aad568cd98",
+      "lane": "macro",
+      "headline": "Manufacturing PMI rises to 9-month high of 55.7 in Nov on strong orders",
+      "brief": "India’s manufacturing PMI rose to a nine-month high of 55.7 in November from 54.7 in October. The survey showed stronger new orders, faster output growth and stronger hiring.",
+      "mechanism": "Stronger order books can lead factories to add shifts or staff if demand holds up.",
+      "watch": "Compare the survey with the next official manufacturing output figures to see whether production confirms the pickup.",
+      "claims": [
+        {
+          "statement": "India’s manufacturing PMI rose to a nine-month high of 55.7 in November from 54.7 in October.",
+          "evidence": [
+            "Manufacturing PMI rises to 9-month high of 55.7 in Nov on strong orders",
+            "India's manufacturing PMI rose to 55.7 in November from 54.7 in October"
+          ]
+        },
+        {
+          "statement": "The survey showed stronger new orders, faster output growth and stronger hiring.",
+          "evidence": [
+            "new orders surged, output growth accelerated and hiring strengthened"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "79b0eee27788866651432e57",
+      "lane": "macro",
+      "headline": "Tata Steel drops sale of biz to APL Apollo Tubes, trims stake buy",
+      "brief": "Tata Steel has scrapped its proposed ₹28,000 crore downstream asset transfer to APL Apollo Tubes. It still plans to raise its stake in APL Apollo to 16.47% through purchases from promoters and retain the open offer.",
+      "mechanism": "If the share purchase goes through, Tata Steel would keep its downstream operations and increase its equity interest in APL Apollo.",
+      "watch": "Watch for the revised offer filings and the eventual stake after the open offer.",
+      "claims": [
+        {
+          "statement": "Tata Steel has scrapped its proposed ₹28,000 crore downstream asset transfer to APL Apollo Tubes.",
+          "evidence": [
+            "Tata Steel drops sale of biz to APL Apollo Tubes, trims stake buy",
+            "Tata Steel has scrapped the ₹28,000 crore downstream asset transfer"
+          ]
+        },
+        {
+          "statement": "It still plans to raise its stake in APL Apollo to 16.47% through purchases from promoters and retain the open offer.",
+          "evidence": [
+            "will raise its stake in APL Apollo to 16.47 per cent through promoter purchases, retaining the open offer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99377efa14a9fb0322f3126d",
+      "lane": "macro",
+      "headline": "Government explores direct soil application of green ammonia to cut urea imports",
+      "brief": "The renewable energy ministry and agricultural researchers are testing green ammonia as a potential alternative to imported urea. Experiments are underway in several states, with the trial programme planned to cover more than 10,000 acres across different crops.",
+      "mechanism": "If the trials show comparable yields at a viable cost, domestic green ammonia could replace some imported urea.",
+      "watch": "Look for published yield and cost comparisons with conventional fertilizer across the trial crops.",
+      "claims": [
+        {
+          "statement": "The renewable energy ministry and agricultural researchers are testing green ammonia as a potential alternative to imported urea.",
+          "evidence": [
+            "The New and Renewable Energy Ministry collaborates with the agricultural research department to promote the use of green ammonia.",
+            "This initiative aims to reduce India's dependence on urea imports",
+            "Experiments on the direct injection of green ammonia into soils are being conducted across multiple states."
+          ]
+        },
+        {
+          "statement": "Experiments are underway in several states, with the trial programme planned to cover more than 10,000 acres across different crops.",
+          "evidence": [
+            "Experiments on the direct injection of green ammonia into soils are being conducted across multiple states.",
+            "These trials will be implemented on over 10,000 acres of land for various crops."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "802114c9df8aab7b54f16d05",
+      "lane": "national",
+      "headline": "Lok Sabha Clears Delimitation, Path Laid For New Electoral Map, Women's Quota",
+      "brief": "The Lok Sabha passed the package linking constituency delimitation to women’s reservation. The package would raise the Lok Sabha seat ceiling to 850 and pave the way for the 2023 women’s quota to take effect from the 2029 elections.",
+      "mechanism": "Tying the quota to redrawn constituencies makes the timing of the new maps consequential for women’s representation.",
+      "watch": "Watch whether the Rajya Sabha passes the package and what timetable follows for drawing the new boundaries.",
+      "claims": [
+        {
+          "statement": "The Lok Sabha passed the package linking constituency delimitation to women’s reservation.",
+          "evidence": [
+            "Lok Sabha Clears Delimitation, Path Laid For New Electoral Map, Women's Quota"
+          ]
+        },
+        {
+          "statement": "The package would raise the Lok Sabha seat ceiling to 850 and pave the way for the 2023 women’s quota to take effect from the 2029 elections.",
+          "evidence": [
+            "The legislative package raises the ceiling on Lok Sabha seats to 850, and Assembly seats can go up to 650, paving the way for the 2023 women's quota to take effect from the 2029 elections."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9cc38359c5fd88b500584403",
+      "lane": "tech",
+      "headline": "Google to build AI hardware integration facility, logistics hub in Andhra Pradesh",
+      "brief": "Google plans to build an AI hardware integration facility and logistics hub in Andhra Pradesh. The facility would integrate complete AI computing systems, including processors, cooling and networking equipment.",
+      "mechanism": "Integrating systems locally could give cooling and networking suppliers a route into AI infrastructure projects.",
+      "watch": "Watch for a construction schedule and supplier announcements that show how much of the work will be done locally.",
+      "claims": [
+        {
+          "statement": "Google plans to build an AI hardware integration facility and logistics hub in Andhra Pradesh.",
+          "evidence": [
+            "Google to build AI hardware integration facility, logistics hub in Andhra Pradesh"
+          ]
+        },
+        {
+          "statement": "The facility would integrate complete AI computing systems, including processors, cooling and networking equipment.",
+          "evidence": [
+            "The hardware facility will specialise in integrating complete AI computing systems, including advanced processors, cooling and networking technologies."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1071e7add49ad7eef9e85cab",
+      "lane": "tech",
+      "headline": "Centre leads Soket AI’s $27 million seed round amid sovereign AI push",
+      "brief": "IndiaAI Mission is leading Soket AI’s $27 million seed round with a $21 million government commitment.",
+      "mechanism": "The government commitment gives Soket capital to develop its foundation models while it pursues a larger round.",
+      "watch": "Watch for new model releases and independent benchmarks that show what the financing delivers.",
+      "claims": [
+        {
+          "statement": "IndiaAI Mission is leading Soket AI’s $27 million seed round with a $21 million government commitment.",
+          "evidence": [
+            "Centre leads Soket AI’s $27 million seed round amid sovereign AI push",
+            "The government has committed $21 million in Soket AI through IndiaAI Mission"
+          ]
+        }
+      ]
+    }
+  ],
+  "catalysts": [
+    {
+      "id": "996921bdfece0c827fd8dc30",
+      "date": "2026-12-03",
+      "text": "Bank employee and officer associations are due to strike nationwide over the Fairfax–IDBI Bank deal, with possible disruption across several public-sector banks.",
+      "evidence": "Fairfax deal: IDBI Bank staff to go on nationwide strike on December 3"
+    }
+  ],
+  "catalyst_review": "The December 3 bank strike over the Fairfax–IDBI deal is explicitly dated and could disrupt public-sector banking. The Rajya Sabha coverage does not explicitly put the vote on December 3, the RBI decision is described as Friday, and Dabur’s new international chief starts and Travelstack’s offer opens on December 4. Netflix’s three-working-day response window lacks a fixed December 3 date."
+}

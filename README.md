@@ -14,6 +14,8 @@ The 12 October audit found false exclusions, canned historical facts and ineffec
 6. Render and validate: `python3 -B work/newsletter.py render --run RUN`; `python3 -B skill/india-macro-rss-newsletter/scripts/evaluate_newsletter.py --run RUN`.
 7. Run `python3 -B -m unittest work/test_build_newsletter.py`. Only an explicitly verified live run can be promoted: `python3 -B work/newsletter.py promote --run RUN`.
 
+The Tiger Newsprint layout places the first two stories in rendered order above the remaining briefs. Each card displays the approved facts and analysis as bullets. Every published edition retains the template used to render it.
+
 See [the editorial workflow](docs/EDITORIAL_WORKFLOW.md) for artifact schemas, review instructions and publishing.
 
 ## Sources

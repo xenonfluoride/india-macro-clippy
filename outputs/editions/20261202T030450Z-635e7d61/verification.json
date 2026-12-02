@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "verdict": "approved",
+  "reviewer": "Codex editorial model session, separate evidence pass",
+  "checked_at": "2026-12-02T03:14:01.333822+00:00",
+  "input_hashes": {
+    "capture.json": "ef4a8f9019676759bb9d78a893b58ae4876a0e089d3958a0f43450b33764e583",
+    "history.json": "3e4f3ab0e2372c01929a93a19907b91a352b3d1ae34875f5f421bfe90caea2c6",
+    "review.json": "0fac717d7222e526f47d136946490b356e2cb21ac789b4556bb571cf1c9f4d23",
+    "edition.json": "52963cb78e0c350409087d236d0e5c8e111dbc77742bab0c11b87106b359a8f0",
+    "market.json": "0ea030a6daf9dd603e69c542a46b64cd3787f1549e974587894c91b6342e2d4b"
+  },
+  "template_sha256": "c176d39e8971cc4973fb8ac58ba4190e646eeda37f69a1adabedb80130d91bce",
+  "cards": [
+    {
+      "id": "373e45e8d7276f075ddf5926",
+      "factual_support": "The government data headline and summary establish both nominal gross receipts and the November 2025 comparator. The increase is rounded to 27 percent and the copy makes no claim about net GST or real consumption.",
+      "analysis": "The price and compliance channels are conditional explanations. State and refund breakdowns could distinguish broad receipt gains from gross-only effects.",
+      "novelty": "The November 2026 data release adds a distinct monthly observation after the history entry covering October."
+    },
+    {
+      "id": "101642fe83d6b8aad568cd98",
+      "factual_support": "The Business Standard headline supplies the nine-month high and the summary confirms the 55.7 and 54.7 readings and the direction of orders, output and hiring. The card describes a survey.",
+      "analysis": "The staffing channel is conditional on sustained orders. The official factory output release would offer a separate confirmation measure.",
+      "novelty": "This manufacturing survey result is distinct from the October factory print and the prior November flash composite, and matching same-run factory coverage is linked."
+    },
+    {
+      "id": "79b0eee27788866651432e57",
+      "factual_support": "The report supports cancellation of the proposed ₹28,000 crore transfer, a planned 16.47 percent holding via promoter purchases and a retained open offer. The card uses forward language for the equity steps.",
+      "analysis": "The condition on the share purchase preserves the distinction between retaining operating assets and acquiring more equity. Revised filings could show the terms and final ownership.",
+      "novelty": "The previous story described the two-stage combination. Cancellation of its operating leg and reduction of the equity leg are specific new evidence."
+    },
+    {
+      "id": "99377efa14a9fb0322f3126d",
+      "factual_support": "The summary establishes the ministry and research collaboration and trials underway across multiple states. More than 10,000 acres is planned coverage, and reducing urea imports remains the objective.",
+      "analysis": "Yield and cost are conditions for substitution, and crop-specific results would be a measurable test. The card claims no proven performance or realized import savings.",
+      "novelty": "A multi-state fertilizer field trial is distinct from the earlier Kakinada financing agreement and ACME green ammonia plant investment decision."
+    },
+    {
+      "id": "802114c9df8aab7b54f16d05",
+      "factual_support": "NDTV reports passage by the Lok Sabha and supports the proposed 850-seat ceiling and 2029 pathway for the 2023 quota. The card leaves upper-house approval and final maps pending.",
+      "analysis": "Map timing is relevant because the package links the quota to delimitation. The upper-house outcome and a boundary timetable are observable next steps.",
+      "novelty": "The prior issue covered Cabinet clearance. The completed lower-house vote advances the same legislative package and its overlapping coverage is grouped."
+    },
+    {
+      "id": "9cc38359c5fd88b500584403",
+      "factual_support": "The YourStory headline names Google, Andhra Pradesh and both facilities. The summary describes the planned integration function, including processors, cooling and networking.",
+      "analysis": "Orders to local suppliers are possible, and construction and supplier announcements could establish local scope. The copy does not report a supplier award or an operating facility.",
+      "novelty": "The Andhra Pradesh integration and logistics plans differ from the earlier Airtel Assam investment and L&T AI cluster engagement in Chennai."
+    },
+    {
+      "id": "1071e7add49ad7eef9e85cab",
+      "factual_support": "The headline supports the $27 million seed round led by the Centre, and the summary supports the government's $21 million commitment through IndiaAI Mission. The broader funding ambition is not presented as secured.",
+      "analysis": "The capital-to-development link is an inference grounded in the reported model scaling ambition. Model launches and independent benchmarks offer testable outcomes.",
+      "novelty": "The seed transaction is distinct from the already published EKA-1 and Dhīr unveiling. Same-round coverage is explicitly grouped, and the model launch is not reused as news."
+    }
+  ],
+  "candidate_coverage": "Reviewed all 317 title-and-summary records from 14 successful feeds in context batches at offsets 0 through 280 ending with the null cursor, plus 235 accepted history entries. The decision ledger retains 105 linked overlaps, 142 eligible alternatives, 63 rejects and seven final cards. Checked operating signals even where headlines led with stocks, including the RBI dollar-order instruction, battery supply memorandum, and renewable power agreement. Considered Daybreak’s Kerala nursing episode and the repeated bank controls episode as separate Long View leads with no qualifying fresh underlying milestone.",
+  "hero": "The overview matches all seven cards: the observed GST and survey increases, lower-house passage, cancellation of the downstream transfer, active farm trials, planned hardware facility and new seed funding. Its capacity framing summarizes the three stories without suggesting deployment, production or commercialization has happened.",
+  "catalysts": "The Business Standard title explicitly dates the strike over the Fairfax deal to December 3, and its summary attributes expected participation to bank employee and officer associations and forecasts possible service disruption. The date is tomorrow in IST. No other candidate established a comparably relevant December 3 action: the upper-house bill preview lacked that date, the rate decision was Friday, and the Netflix clock had no fixed date in the evidence."
+}
