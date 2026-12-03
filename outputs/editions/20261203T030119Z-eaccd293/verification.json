@@ -1,0 +1,61 @@
+{
+  "candidate_coverage": "Reviewed 299 title and summary pairs across all 13 successful feeds at offsets 0, 40, 80, 120, 160, 200, 240 and 280 through a null cursor. Matched all 299 IDs to substantive assessments, including 53 linked duplicates, and checked 242 accepted history entries. Compared the MSEDCL filing, Bank of Baroda intentions, FarMart round, physics edtech acquisitions, IDBI staff assurance, Keralam university bill, and Pernod Ricard challenge as alternatives. The Constitutional package recaps and Soket financing do not add a new published milestone; the US talks do.",
+  "cards": [
+    {
+      "analysis": "A tariff can change buyers’ landed costs and exporters’ pricing room; a joint text with product coverage would be observable evidence that the process has advanced.",
+      "factual_support": "The title supplies the first-phase scope and the summary establishes three completed negotiating days. The 25% figure is a proposed upper tariff, with no agreed rate asserted.",
+      "id": "057569f0c14c1836d0ad46e8",
+      "novelty": "The November Section 301 story documented the US proposal; this card records the newly concluded bilateral round and groups the three overlapping reports or previews under one event."
+    },
+    {
+      "analysis": "Passenger relief depends on delivered capacity. The next signal asks for opening and construction dates without suggesting the expansion has opened.",
+      "factual_support": "The attributed company statement supplies the BIAL customer, EPC award, Phase II of Terminal 2 and ₹5,000 crore to ₹10,000 crore range. Forty-five million is the terminal's annual capacity target.",
+      "id": "0bcdc43f10db307e0c3ee9e3",
+      "novelty": "BIAL's Bengaluru terminal award is a different contract from the prior L&T Chennai AI-cluster engagement and from earlier airline safety and fare-rule coverage."
+    },
+    {
+      "analysis": "Relative pricing is presented as a mechanism for switching, and December data by oil type would test persistence without forecasting total volumes.",
+      "factual_support": "Headline and summary support November's 15-month palm high, 974,000 tonnes and 11.4% sequential rise, plus the 12.5% fall to 1.54 million tonnes across edible oil.",
+      "id": "ec72df5cfc601a5cd0fd53f2",
+      "novelty": "The earlier SEA release tracked oilmeal exports, and December's crude card tracked refinery feedstock origins. This series is November edible-oil imports by product."
+    },
+    {
+      "analysis": "Reusable remote checks could reduce duplicate onboarding. Implementation dates and document-acceptance rules are tangible next signals.",
+      "factual_support": "The ministry outlined a digital KYC roadmap for both NRIs and FPIs and a CKYCRR 2.0 roadmap. The brief claims an outline and makes no claim of a live onboarding service.",
+      "id": "dbc54452a092080b253ecefb",
+      "novelty": "The Bajaj High Court story limited reuse of biometric data by particular firms and the Delhi services story concerned Aadhaar choice. This is a new Finance Ministry roadmap for nonresident and foreign portfolio onboarding."
+    },
+    {
+      "analysis": "Complaint coverage could expand if the proposal takes effect, and the final scope and handling authority are the policy details to monitor.",
+      "factual_support": "The title supports introduction and a proposed two-year maximum jail term. The summary supports the broader definition extending beyond physical or mental torture, framed as conditional on the bill.",
+      "id": "15fd23ff96b9a8cf031e027e",
+      "novelty": "The state’s earlier night-shift proposal was a labour measure. The other Keralam bill in the current pool concerns private and overseas universities and is a separate initiative."
+    },
+    {
+      "analysis": "The customer route through Accenture is a prospective benefit of the venture, and signed paid deployments would test whether it has moved past the investment announcement.",
+      "factual_support": "Business Standard names both companies, their $240 million planned contributions, US and European target markets and an expected mid-to-late 2027 start. None is written as current operations.",
+      "id": "557c2c1b3368c22f2a4cda07",
+      "novelty": "The five duplicate records describe one Jio–Accenture venture. Earlier HCLTech–Anthropic and Wipro–BP coverage involved different partners, commitments and service models."
+    },
+    {
+      "analysis": "The change adds mobile access on an existing eligible card. Additional named Indian issuers and eligibility terms would provide evidence of broader adoption.",
+      "factual_support": "The Mint summary confirms the completed HSBC India rollout, credit-card scope, Visa and Mastercard and iPhone or Apple Watch. It does not extend the claim to debit cards.",
+      "id": "c8d456bd1f95eab411cba42f",
+      "novelty": "The shorter HSBC item about onboarding after Axis is the same event. Earlier UPI merchant-cost analysis and cross-border payment licensing were separate developments."
+    }
+  ],
+  "catalysts": "The retained Mint summary explicitly says Friday December 4 at 10 am IST and labels the RBI announcement expected. The growth and inflation watch is framed as analysis, and the repo outcome is open. The IDBI strike and parliamentary sitting belong to December 3; the December 6 Kochi event, weekend music festival and multi-day anchor lock-in summary do not supply a second December 4 policy or operating milestone.",
+  "checked_at": "2026-12-03T03:10:19.601511+00:00",
+  "hero": "Rechecked all seven represented cards. Closing talks describes completion of a round with duties still proposed. Palm gained share because its volume rose as the total fell. The Bengaluru terminal is contracted, finance onboarding is at roadmap stage, Keralam has proposed legislation, the joint venture's funding remains planned, and the HSBC switch-on applies to eligible credit cards.",
+  "input_hashes": {
+    "capture.json": "211318b4c28f29b3e25a6d0c3f7bb688ac2fd278a704f0648fbba1e1c03379e8",
+    "edition.json": "90c566e4a5fcae31c0b2408c50acde999731dc0614adc66fe13aa64ade532ba3",
+    "history.json": "9a7ef5990f8307503d49d9ff384b888e3e8f1d5440d5f9dc94ce492b0a5c49f7",
+    "market.json": "bf88b6849ee128f36d3aa33c0b1e1d25dc776edb0a797bfbabe14344947e845b",
+    "review.json": "2d8724ce60af8ba34416784cef36bcdf46ea4555e1574b31e48ef6653c0d2a2f"
+  },
+  "reviewer": "Codex current session, separate final evidence pass",
+  "schema_version": 2,
+  "template_sha256": "214c7f5301b4e9d4503f24e1f356e6c33c8e55d292ef7f86920b674943de5af3",
+  "verdict": "approved"
+}

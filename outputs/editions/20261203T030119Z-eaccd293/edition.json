@@ -1,0 +1,175 @@
+{
+  "cards": [
+    {
+      "brief": "India and the United States completed three days of talks on the first phase of a bilateral trade agreement, the Economic Times reported. The United States has proposed tariffs of up to 25% on imports from India.",
+      "claims": [
+        {
+          "evidence": [
+            "India, US wrap up three-day talks on first phase of trade pact",
+            "India and the US recently completed three days of negotiations related to a Bilateral Trade Agreement."
+          ],
+          "statement": "India and the United States completed three days of talks on the first phase of a bilateral trade agreement, the Economic Times reported."
+        },
+        {
+          "evidence": [
+            "The US proposed tariffs of up to 25 percent on imports from India, which India aims to counter."
+          ],
+          "statement": "The United States has proposed tariffs of up to 25% on imports from India."
+        }
+      ],
+      "headline": "India, US wrap up three-day talks on first phase of trade pact",
+      "id": "057569f0c14c1836d0ad46e8",
+      "lane": "macro",
+      "mechanism": "The tariff terms will shape the landed cost of Indian goods for US buyers and how much room exporters have to absorb higher duties.",
+      "watch": "Watch for a joint text that sets tariff rates and specifies which products qualify."
+    },
+    {
+      "brief": "Larsen & Toubro said it had won an engineering, procurement and construction order worth ₹5,000 crore to ₹10,000 crore from Bangalore International Airport Ltd for Phase II of Terminal 2. The expansion aims to bring the terminal’s annual passenger-handling capacity to 45 million.",
+      "claims": [
+        {
+          "evidence": [
+            "valued between Rs 5,000 crore and Rs 10,000 crore",
+            "for Phase-II of Terminal 2 at the Kempegowda International Airport in Bengaluru.",
+            "has secured the engineering, procurement and construction (EPC) order from the Bangalore International Airport Ltd (BIAL), the company said in a statement."
+          ],
+          "statement": "Larsen & Toubro said it had won an engineering, procurement and construction order worth ₹5,000 crore to ₹10,000 crore from Bangalore International Airport Ltd for Phase II of Terminal 2."
+        },
+        {
+          "evidence": [
+            "The brownfield expansion project seeks to enhance Terminal 2's passenger handling capacity to 45 million passengers per annum (MPPA)."
+          ],
+          "statement": "The expansion aims to bring the terminal’s annual passenger-handling capacity to 45 million."
+        }
+      ],
+      "headline": "L&T bags ₹5k cr-10k cr order for Bengaluru airport's Terminal 2 expansion",
+      "id": "0bcdc43f10db307e0c3ee9e3",
+      "lane": "macro",
+      "mechanism": "More terminal capacity could ease passenger bottlenecks as airlines add services at Bengaluru.",
+      "watch": "Watch for the construction milestones and the date the additional capacity is scheduled to open."
+    },
+    {
+      "brief": "India imported 974,000 tonnes of palm oil in November, up 11.4% from October and the highest in 15 months, Business Standard reported. Total edible oil imports fell 12.5% to 1.54 million tonnes as shipments of soy and sunflower oil declined.",
+      "claims": [
+        {
+          "evidence": [
+            "India's palm oil imports hit 15-month high in November as prices ease",
+            "Palm oil imports rose 11.4 per cent month-on-month to 974,000 tonnes"
+          ],
+          "statement": "India imported 974,000 tonnes of palm oil in November, up 11.4% from October and the highest in 15 months, Business Standard reported."
+        },
+        {
+          "evidence": [
+            "overall edible oil imports fell 12.5 per cent to 1.54 million tonnes as soyoil and sunflower oil shipments declined"
+          ],
+          "statement": "Total edible oil imports fell 12.5% to 1.54 million tonnes as shipments of soy and sunflower oil declined."
+        }
+      ],
+      "headline": "India's palm oil imports hit 15-month high in November as prices ease",
+      "id": "ec72df5cfc601a5cd0fd53f2",
+      "lane": "macro",
+      "mechanism": "Changes in the price gap between palm and other edible oils can shift what refiners import even when total volumes fall.",
+      "watch": "Watch December volumes by oil type for signs that refiners are continuing to buy a larger share of palm oil."
+    },
+    {
+      "brief": "The Finance Ministry outlined plans for digital identity verification for nonresident Indians and foreign portfolio investors, alongside a CKYCRR 2.0 upgrade.",
+      "claims": [
+        {
+          "evidence": [
+            "The finance ministry has outlined a roadmap for CKYCRR 2.0 and digital KYC onboarding of NRIs and FPIs"
+          ],
+          "statement": "The Finance Ministry outlined plans for digital identity verification for nonresident Indians and foreign portfolio investors, alongside a CKYCRR 2.0 upgrade."
+        }
+      ],
+      "headline": "Govt sets roadmap for digital KYC of NRIs, FPIs; plans CKYCRR 2.0",
+      "id": "dbc54452a092080b253ecefb",
+      "lane": "national",
+      "mechanism": "Remote identity checks could cut onboarding time for applicants who currently have to repeat verification across institutions.",
+      "watch": "Watch for implementation dates and rules on which documents participating institutions can accept or reuse."
+    },
+    {
+      "brief": "Keralam introduced an anti-ragging bill that proposes up to two years in jail, Hindustan Times reported. The bill would expand the legal definition of ragging beyond acts that cause physical or mental torture.",
+      "claims": [
+        {
+          "evidence": [
+            "Keralam introduces bill to strengthen anti-ragging laws, proposes up to 2-year jail term"
+          ],
+          "statement": "Keralam introduced an anti-ragging bill that proposes up to two years in jail, Hindustan Times reported."
+        },
+        {
+          "evidence": [
+            "The bill broadens the legal definition of ragging beyond causing physical or mental torture."
+          ],
+          "statement": "The bill would expand the legal definition of ragging beyond acts that cause physical or mental torture."
+        }
+      ],
+      "headline": "Keralam introduces bill to strengthen anti-ragging laws, proposes up to 2-year jail term",
+      "id": "15fd23ff96b9a8cf031e027e",
+      "lane": "national",
+      "mechanism": "A broader definition could expand the set of complaints educational institutions investigate.",
+      "watch": "Watch whether the final bill specifies which additional acts are covered and who must handle complaints."
+    },
+    {
+      "brief": "Jio Platforms and Accenture plan to invest $240 million each in an enterprise AI venture that will initially serve customers in the United States and Europe. Operations are expected to begin in mid-to-late 2027, Business Standard reported.",
+      "claims": [
+        {
+          "evidence": [
+            "Jio Platforms, Accenture join hands to set up $480 million AI venture",
+            "Jio and Accenture will invest $240 million each in the venture, which will initially serve enterprises in the US and Europe"
+          ],
+          "statement": "Jio Platforms and Accenture plan to invest $240 million each in an enterprise AI venture that will initially serve customers in the United States and Europe."
+        },
+        {
+          "evidence": [
+            "with operations expected to begin by mid-to-late 2027"
+          ],
+          "statement": "Operations are expected to begin in mid-to-late 2027, Business Standard reported."
+        }
+      ],
+      "headline": "Jio Platforms, Accenture join hands to set up $480 million AI venture",
+      "id": "557c2c1b3368c22f2a4cda07",
+      "lane": "tech",
+      "mechanism": "The partnership could give Jio a route to sell enterprise software to customers outside India through Accenture.",
+      "watch": "Watch for the venture’s first paid deployments and the industries in which it secures them."
+    },
+    {
+      "brief": "HSBC India has enabled Apple Pay for its Visa and Mastercard credit cards, allowing customers to pay contactlessly with an iPhone or Apple Watch.",
+      "claims": [
+        {
+          "evidence": [
+            "HSBC India has rolled out Apple Pay for its Visa and Mastercard credit card customers, allowing them to make contactless payments using an iPhone or Apple Watch."
+          ],
+          "statement": "HSBC India has enabled Apple Pay for its Visa and Mastercard credit cards, allowing customers to pay contactlessly with an iPhone or Apple Watch."
+        }
+      ],
+      "headline": "HSBC rolls out Apple Pay in India; here is how to add your credit card to Apple Wallet",
+      "id": "c8d456bd1f95eab411cba42f",
+      "lane": "tech",
+      "mechanism": "Existing eligible cardholders gain a mobile payment option without opening another card account.",
+      "watch": "Watch for other Indian card issuers to enable the service and disclose which cards are eligible."
+    }
+  ],
+  "catalyst_review": "The RBI decision is the sole qualifying December 4 catalyst. Mint specifies Friday at 10 am IST and Economic Times reports that the review has started. Publish the expected time and decision scope without the headline's rate-hike scenarios. The December 3 IDBI strike and Parliament sitting fall on the issue date; the Kochi event is December 6, the music festival is described only as this weekend, and the IPO lock-in list gives a range without a distinct operating or policy decision for December 4.",
+  "catalysts": [
+    {
+      "date": "2026-12-04",
+      "evidence": "RBI Governor Sanjay Malhotra is expected to announce the monetary policy decision on Friday, December 4, at 10 am IST.",
+      "id": "f12df2eb6911c68f67efb155",
+      "text": "The RBI is expected to announce its monetary policy decision at 10 am IST on Friday. Watch the repo rate and the committee’s assessment of growth and inflation."
+    }
+  ],
+  "created_at": "2026-12-03T03:09:28.506052+00:00",
+  "date": "2026-12-03",
+  "hero": "India and the United States closed another trade round with tariffs unresolved, while palm oil took a bigger share of India's edible oil imports. Bengaluru airport moved ahead with a terminal contract. The Finance Ministry set out plans for remote identity checks, and Keralam proposed a broader anti-ragging law. In technology, Jio and Accenture announced investment plans for an enterprise AI venture, and HSBC India switched on Apple Pay for eligible credit cards.",
+  "hero_card_ids": [
+    "057569f0c14c1836d0ad46e8",
+    "0bcdc43f10db307e0c3ee9e3",
+    "ec72df5cfc601a5cd0fd53f2",
+    "dbc54452a092080b253ecefb",
+    "15fd23ff96b9a8cf031e027e",
+    "557c2c1b3368c22f2a4cda07",
+    "c8d456bd1f95eab411cba42f"
+  ],
+  "issue": 45,
+  "run_id": "20261203T030119Z-eaccd293",
+  "schema_version": 2
+}
