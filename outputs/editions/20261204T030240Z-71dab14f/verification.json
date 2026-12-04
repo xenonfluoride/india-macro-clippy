@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "verdict": "approved",
+  "reviewer": "Codex current session, separate semantic verification pass",
+  "checked_at": "2026-12-04T03:11:19.895Z",
+  "input_hashes": {
+    "capture.json": "847b011636810001dda3bb1272b1cdf75b9602f57599605ea9bf8e169af6f65a",
+    "history.json": "f5f7b46c6e365c964a7e9fe1acc424d840026853d559b3f6045be41036c85192",
+    "review.json": "17e991e2d956a377f3314d78f69fb9e0ae084fb4bfb417e6a42065f2bde45d29",
+    "edition.json": "05f22270cc3e0b510c9e6bd3b2758af09299860903b9b63f38efb45f6218f858",
+    "market.json": "4d27f7f2a7b15cf61c1a6d43b5833e020204db0c71fc50a7dcea556400d070e1"
+  },
+  "template_sha256": "214c7f5301b4e9d4503f24e1f356e6c33c8e55d292ef7f86920b674943de5af3",
+  "candidate_coverage": "Read title and complete summary for all 306 pool entries across eight 40-item context pages through null. Reviewed 249 history records. Each candidate has one assessment, including 98 linked overlaps and substantive alternatives such as RBI licensing, SpiceJet's Thursday disruption, UP sugarcane pricing, Panasonic capacity, Flipkart succession and FarMart funding. Confirmed trade talks, KYC and Jio–Accenture had already been covered.",
+  "hero": "The seven clauses track the approved slate and preserve the split between the services and jobs survey, revised rules, a signed storage service contract, parliamentary clearance, a ministry request, a lab plan and an updated offer filing. No policy outcome or market reaction is asserted.",
+  "catalysts": "The HT title explicitly identifies December 5 as the start of Delhi MCD's 100-day campaign and the 869 vulnerable dumping sites. The upcoming event is framed as scheduled. The December 3 Travelstack relative date resolves to December 4 IST, the RBI announcement is December 4, and Ladakh counting and the PM visit are December 6. The municipal campaign therefore stands alone.",
+  "cards": [
+    {
+      "id": "274eb5b17d8494c98c4b784e",
+      "factual_support": "The Economic Times headline supports both demand channels and the five-month high. The summary gives 56.0 for the activity measure and 49.9 for the employment sub-index. No rate result or comprehensive employment claim is made.",
+      "analysis": "The divergence is used as an interpretation of order flow and staffing, and the next services employment print is an observable check.",
+      "novelty": "November services activity and employment readings add detail after the earlier November flash composite release and are a separate survey period from the prior October services card."
+    },
+    {
+      "id": "fc9da809bd3f4f33d40ab08d",
+      "factual_support": "Business Standard's summary supports monthly nominations, easier onshore entry norms and revised offshore revenue-sharing. Monthly nominations are not described as producing a completed award.",
+      "analysis": "Project selection and bidder participation are prospective consequences of the entry and revenue rules. The card does not predict specific bids.",
+      "novelty": "Monthly deepwater access is continuity from the November special round. The update is the explicit change to onshore entry and offshore revenue-sharing terms."
+    },
+    {
+      "id": "1e95def22c3e94cda24f73f2",
+      "factual_support": "All four terms, 40 years, 330 MW, Bhivpuri pumped hydro and ₹384 crore annual fixed charge, are in a single Business Standard sentence naming Tata Power and SJVN.",
+      "analysis": "Predictability of project revenue is a bounded inference from the fixed charge. The watch item asks for commissioning timing without asserting operating status.",
+      "novelty": "The signed project-specific SJVN service contract is distinct from previously covered storage support programs and Tata Power's renewable capacity report."
+    },
+    {
+      "id": "6763a893eca7b3d31fa9ccd2",
+      "factual_support": "The Hindustan Times headline supports completed passage in Parliament and the summary explicitly puts presidential assent in the future. Parallel vote coverage confirms the two-chamber stage.",
+      "analysis": "The mechanism explains the institutional step toward implementation, and the watch names assent and a timetable rather than inferring that new seats already exist.",
+      "novelty": "The latest upper-house clearance completes parliamentary passage after the Lok Sabha milestone in Issue 044. The additional vote reports refer to the same completed stage."
+    },
+    {
+      "id": "7c180285b55dcfb41389c193",
+      "factual_support": "The Inc42 summary names MeitY and says it asked intermediaries to inform users when government notices trigger action against posts or accounts. The excerpt stops there, so the card adds no deadline, sanction or appeal right.",
+      "analysis": "Explanatory value is an inference. The watch checks potential notice contents and challenge information, with no assertion that specific procedures exist.",
+      "novelty": "This is a central ministry request to intermediaries after the prior Punjab and Haryana High Court ruling on notification. It is separate from prior platform recommendation context and the pending Meta grievance dispute."
+    },
+    {
+      "id": "596245fdc83fcaf25f35efcb",
+      "factual_support": "Mint's headline and summary together establish the early-2027 applied lab plan and intended engagement with government and local institutions. No launch, named partner or firm project is stated.",
+      "analysis": "Testing local use cases is a plausible opportunity, and formal partners and projects would provide observable evidence of follow-through.",
+      "novelty": "Parallel stories repeat the same planned lab. The lab initiative is distinct from HCLTech's previously published plan for its own dedicated Anthropic business unit."
+    },
+    {
+      "id": "f625d8a12045a5cf74a99b92",
+      "factual_support": "YourStory's headline supports the updated draft filing and ₹2,700 crore proposed fresh issue. Its summary names Tiger Global, Lightspeed and promoters as planned sellers, without claiming any proceeds were received.",
+      "analysis": "The analysis follows the financing distinction between new shares and an offer by current holders. Pricing and the final share split are open questions.",
+      "novelty": "Cross-feed filing reports are grouped under YourStory. The filing is separate from Razorpay's accepted GIFT City licence and a different event from its reported incident disclosures."
+    }
+  ]
+}

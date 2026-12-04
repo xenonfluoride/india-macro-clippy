@@ -1,0 +1,158 @@
+{
+  "schema_version": 2,
+  "run_id": "20261204T030240Z-71dab14f",
+  "issue": 46,
+  "date": "2026-12-04",
+  "created_at": "2026-12-04T03:10:44.448Z",
+  "hero": "India’s services survey reached a five-month high as hiring stalled. The government revised oil and gas exploration rules, and Tata Power secured a long-term storage contract. The delimitation package cleared Parliament. In technology, MeitY asked platforms to notify affected users about takedowns, Anthropic outlined an India lab, and Razorpay updated its draft IPO filing.",
+  "hero_card_ids": [
+    "274eb5b17d8494c98c4b784e",
+    "fc9da809bd3f4f33d40ab08d",
+    "1e95def22c3e94cda24f73f2",
+    "6763a893eca7b3d31fa9ccd2",
+    "7c180285b55dcfb41389c193",
+    "596245fdc83fcaf25f35efcb",
+    "f625d8a12045a5cf74a99b92"
+  ],
+  "cards": [
+    {
+      "id": "274eb5b17d8494c98c4b784e",
+      "lane": "macro",
+      "headline": "India's services PMI hits 5-month high in November as domestic and export demand rebound",
+      "brief": "India’s services PMI reached a five-month high of 56.0 in November as domestic and export demand rebounded, the Economic Times reported. The survey’s employment sub-index fell to 49.9.",
+      "mechanism": "The gap between activity and hiring suggests stronger orders can lift output before service firms add staff.",
+      "watch": "Watch whether the employment index returns above 50 in the next release.",
+      "claims": [
+        {
+          "statement": "India’s services PMI reached a five-month high of 56.0 in November as domestic and export demand rebounded, the Economic Times reported.",
+          "evidence": [
+            "India's services PMI hits 5-month high in November as domestic and export demand rebound",
+            "a Services Purchasing Managers' Index of 56.0"
+          ]
+        },
+        {
+          "statement": "The survey’s employment sub-index fell to 49.9.",
+          "evidence": [
+            "employment figures took a hit with the sub-index falling to 49.9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fc9da809bd3f4f33d40ab08d",
+      "lane": "macro",
+      "headline": "Govt eases oil, gas exploration norms, expands deepwater bidding windows",
+      "brief": "The government’s revised oil and gas exploration framework allows monthly nominations for deepwater blocks, eases entry for onshore explorers and changes offshore revenue-sharing rules, Business Standard reported.",
+      "mechanism": "Entry and revenue-sharing terms can change which exploration projects firms consider worth bidding for.",
+      "watch": "Watch whether the revised terms draw bids from more operators.",
+      "claims": [
+        {
+          "statement": "The government’s revised oil and gas exploration framework allows monthly nominations for deepwater blocks, eases entry for onshore explorers and changes offshore revenue-sharing rules, Business Standard reported.",
+          "evidence": [
+            "Govt eases oil, gas exploration norms, expands deepwater bidding windows",
+            "The revised OALP framework allows monthly nominations for deepwater blocks, eases entry norms for onshore explorers and changes revenue-sharing rules for offshore projects."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1e95def22c3e94cda24f73f2",
+      "lane": "macro",
+      "headline": "Tata Power secures 40-year SJVN contract for 330-MW storage plant",
+      "brief": "Tata Power secured a 40-year contract with SJVN to provide storage services from its 330 MW Bhivpuri pumped hydro project at an annual fixed charge of ₹384 crore, Business Standard reported.",
+      "mechanism": "A fixed annual charge gives the developer a clearer basis for planning long-term project revenues.",
+      "watch": "Watch for a commissioning timetable showing when SJVN can start drawing on the storage capacity.",
+      "claims": [
+        {
+          "statement": "Tata Power secured a 40-year contract with SJVN to provide storage services from its 330 MW Bhivpuri pumped hydro project at an annual fixed charge of ₹384 crore, Business Standard reported.",
+          "evidence": [
+            "Tata Power has secured a 40-year SJVN contract to provide energy storage services from its 330-MW Bhivpuri pumped hydro project, with an annual fixed charge of ₹384 crore."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6763a893eca7b3d31fa9ccd2",
+      "lane": "national",
+      "headline": "‘A day that will be remembered forever’: PM Modi as Parliament passes delimitation bill",
+      "brief": "The delimitation package cleared Parliament and will go to the President for assent, Hindustan Times reported.",
+      "mechanism": "Passing both houses brings the proposed changes to legislative representation closer to implementation.",
+      "watch": "Watch for presidential assent and a timetable for putting the new framework into effect.",
+      "claims": [
+        {
+          "statement": "The delimitation package cleared Parliament and will go to the President for assent, Hindustan Times reported.",
+          "evidence": [
+            "PM Modi as Parliament passes delimitation bill",
+            "The bills will now go to the President for assent"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7c180285b55dcfb41389c193",
+      "lane": "tech",
+      "headline": "Centre Asks Social Media Platforms To Notify Users Of Takedown Notices",
+      "brief": "MeitY asked social media platforms to inform users when government takedown notices lead to action against their posts or accounts, Inc42 reported.",
+      "mechanism": "A notice can help affected users understand what prompted action against their content or accounts.",
+      "watch": "Watch what details platforms provide in their notices and whether they explain how users can challenge the action.",
+      "claims": [
+        {
+          "statement": "MeitY asked social media platforms to inform users when government takedown notices lead to action against their posts or accounts, Inc42 reported.",
+          "evidence": [
+            "Centre Asks Social Media Platforms To Notify Users Of Takedown Notices",
+            "MeitY has asked social media intermediaries to inform users when government takedown notices lead to action against their posts, accounts"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "596245fdc83fcaf25f35efcb",
+      "lane": "tech",
+      "headline": "Anthropic to open AI lab in India by early 2027, plans to work with government and local institutions",
+      "brief": "Anthropic plans to open an applied frontier AI lab in India by early 2027 and work with government and local institutions, Mint reported.",
+      "mechanism": "A local lab could give Indian institutions a route to test AI applications against their own service and research needs.",
+      "watch": "Watch which local institutions are named and what projects they agree to undertake.",
+      "claims": [
+        {
+          "statement": "Anthropic plans to open an applied frontier AI lab in India by early 2027 and work with government and local institutions, Mint reported.",
+          "evidence": [
+            "Anthropic to open AI lab in India by early 2027, plans to work with government and local institutions",
+            "Anthropic plans setting up an applied frontier AI lab in India by early 2027."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f625d8a12045a5cf74a99b92",
+      "lane": "tech",
+      "headline": "Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue",
+      "brief": "Razorpay filed an updated draft prospectus for an IPO that proposes a ₹2,700 crore fresh issue, YourStory reported. Existing investors including Tiger Global and Lightspeed, along with promoters, plan to tender shares.",
+      "mechanism": "The primary issue would bring capital into Razorpay, while sales of existing shares would give their holders an exit route.",
+      "watch": "Watch for pricing and how the final offer splits between new shares and existing shares.",
+      "claims": [
+        {
+          "statement": "Razorpay filed an updated draft prospectus for an IPO that proposes a ₹2,700 crore fresh issue, YourStory reported.",
+          "evidence": [
+            "Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue",
+            "Razorpay's proposed IPO"
+          ]
+        },
+        {
+          "statement": "Existing investors including Tiger Global and Lightspeed, along with promoters, plan to tender shares.",
+          "evidence": [
+            "existing investors including Tiger Global and Lightspeed and the promoters tendering their shares"
+          ]
+        }
+      ]
+    }
+  ],
+  "catalysts": [
+    {
+      "date": "2026-12-05",
+      "text": "Delhi’s municipal corporation is set to start a 100-day campaign targeting 869 sites vulnerable to waste dumping.",
+      "evidence": "MCD earmarks 869 vulnerable sites for waste dumping; 100-day campaign from Dec 5",
+      "id": "1ec3401fc8af7cb5cea9d5de"
+    }
+  ],
+  "catalyst_review": "The Delhi campaign is the only supported December 5 start with a specific operational scope. The December 3 Travelstack item’s ‘tomorrow’ means December 4 IST, the same day as the RBI decision. Ladakh’s count and the Madurai temple visit are on December 6, the reported US trading expansion has no December 5 milestone, and later phone, IPO and court dates fall outside the window."
+}
