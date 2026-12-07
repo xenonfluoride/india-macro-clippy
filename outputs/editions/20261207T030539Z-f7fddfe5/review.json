@@ -1,0 +1,3743 @@
+{
+  "schema_version": 2,
+  "run_id": "20261207T030539Z-f7fddfe5",
+  "editor": "Codex scheduled editorial session",
+  "capture_sha256": "5cfed8747a2e6ea92ba1b9c559d565579b47563d3cd93e3b47b4fd1622225a19",
+  "candidates": [
+    {
+      "id": "f85bb8c1dcc77db37d5894a1",
+      "event": "Nine plants missed water standards",
+      "actor": "Delhi sewage plant monitors",
+      "action_type": "Compliance report",
+      "india_exposure": "Delhi sewage network",
+      "mechanism": "Treatment failures can degrade receiving water",
+      "reason": "Quantified plant failures merit review alongside larger policy moves",
+      "evidence": [
+        "Nine of Delhi's 37 sewage plants failed water treatment norms last month",
+        "The November 12 report, released recently, shows that Yamuna Vihar Phase 3 recorded the maximum TSS turbidity levels at 154 mg/L – 15 times the maximum limit."
+      ],
+      "decision": "eligible",
+      "lane": "national",
+      "materiality": 4,
+      "confidence": "high"
+    },
+    {
+      "id": "488523f94a0eb4c4e61dda08",
+      "event": "Manipur disappearance search remains unresolved",
+      "actor": "Search and investigative authorities, names uncertain from summary",
+      "action_type": "Case retrospective",
+      "india_exposure": "Families near the military station",
+      "mechanism": "The report describes a long search with no new lead",
+      "reason": "No new investigative finding is identified",
+      "evidence": [
+        "2 years, 36 hearings, 2,000 searchers, zero clues: Manipur's most baffling missing person case",
+        "The heavily fortified military station is located between the Kangpokpi (Kuki dominated) and Imphal West (Meitei dominated) districts."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "5925860110e584a15640f676",
+      "event": "Missing cheetah and one cub located",
+      "actor": "Kuno National Park",
+      "action_type": "Partial recovery",
+      "india_exposure": "Indian cheetah conservation",
+      "mechanism": "Tracking coverage affects ability to monitor cub survival",
+      "reason": "Concrete conservation update of limited national scale",
+      "evidence": [
+        "Kuno National Park tracks down missing cheetah, one cub; search on for three other cubs",
+        "KOMG-3 gave birth to four cubs in the wild on November 20, but moved away from her known den site on December 5 and travelled beyond her radio collar's range."
+      ],
+      "decision": "eligible",
+      "lane": "national",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "0d1c0071c2cef4fa5cb1fa61",
+      "event": "Teachers object to census and election-roll workload",
+      "actor": "Uttar Pradesh teachers",
+      "action_type": "Reported staffing strain",
+      "india_exposure": "Gautam Buddh Nagar government pupils",
+      "mechanism": "Non-teaching duties can pull staff out of classrooms",
+      "reason": "Data on schools without teachers gives the complaint substance",
+      "evidence": [
+        "'End up working 14-16 hours daily': UP teachers push back on Census, BLO duty",
+        "At least 36 government schools in Gautam Buddh Nagar district alone currently have no teacher on campus, data showed."
+      ],
+      "decision": "eligible",
+      "lane": "national",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "9f45602c4465f8eb700198f1",
+      "event": "Campus trench and tools supplement field training",
+      "actor": "Ambedkar University",
+      "action_type": "Training change",
+      "india_exposure": "Archaeology students",
+      "mechanism": "On-site instruction moves basic practice onto campus",
+      "reason": "One institution and no broad rollout",
+      "evidence": [
+        "Ambedkar University: Excavation trench, tools to provide hands-on training to students",
+        "The field visit is a mandatory part of the coursework, but the initial few days are spent in teaching basic practical lessons which will now be done in the campus itself"
+      ],
+      "decision": "eligible",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "6aafe52168259216054f12fe",
+      "event": "Murthy urges AI job creation",
+      "actor": "Narayana Murthy",
+      "action_type": "Industry appeal",
+      "india_exposure": "Indian technology companies",
+      "mechanism": "Investment and business-model changes could redirect hiring",
+      "reason": "Same appeal as the fuller software-industry account",
+      "evidence": [
+        "India Must \"Turn AI From Job Eliminator Into Job Creator\": Narayana Murthy",
+        "Narayana Murthy emphasised the need for Indian technology companies to adapt their business models and invest in emerging areas."
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "b431c6f31e719983779ebf6c",
+      "event_key": "rss-event-b431c6f31e719983779ebf6c",
+      "lane": "tech",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "7a64dbe685a72e59bada53e5",
+      "event": "Enforcement seized illicit liquor and made arrests",
+      "actor": "Odisha Excise Department",
+      "action_type": "Reported enforcement tally",
+      "india_exposure": "Odisha illicit-liquor market",
+      "mechanism": "Seizures can interrupt supply while cases proceed",
+      "reason": "Statewide operating figures merit attention independently of the death toll",
+      "evidence": [
+        "Illicit Liquor Worth Rs 6.98 Crore Seized In Odisha, Over 580 Arrested",
+        "The joint efforts resulted in the detection of 1,391 cases, seizure of 99,835 bulk litres of illicit distilled (ID) liquor and 9,97,665 bulk litres of illicit liquor 'wash', an Excise Department official said."
+      ],
+      "decision": "eligible",
+      "lane": "national",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "fe4223546c843afe923a00cc",
+      "event": "Investigators examine suspected server diversion",
+      "actor": "Taiwan economy ministry and US authorities",
+      "action_type": "Investigation",
+      "india_exposure": "No India route identified",
+      "mechanism": "Export enforcement can affect third-country routing",
+      "reason": "No captured Indian participant or route",
+      "evidence": [
+        "Taiwan working with US to investigate transshipment of AI servers to China",
+        "Taiwan is cooperating with US authorities investigating possible illegal transshipment of AI servers to China via third countries, its economy ministry said late Sunday,"
+      ],
+      "decision": "reject",
+      "lane": "out-of-scope",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "4c5d899035309e9a8f3eb63d",
+      "event": "Clearance and cryptography limits reportedly under consideration",
+      "actor": "US NSA",
+      "action_type": "Reported options",
+      "india_exposure": "No Indian parties specified",
+      "mechanism": "The proposed limits could restrict access to sensitive work",
+      "reason": "Anonymous reporting gives neither an adopted rule nor India applicability",
+      "evidence": [
+        "US NSA weighing restrictions on AI-powered cryptography work",
+        "The potential rules include requiring US government-issued security clearances for sensitive cryptography work by people in the AI industry and steps to limit the ability of commercial AI users to find weaknesses in cryptographic algorithms, according to the sources, who spoke on condition of anonymity."
+      ],
+      "decision": "reject",
+      "lane": "out-of-scope",
+      "materiality": 2,
+      "confidence": "medium",
+      "event_key": "rss-event-4c5d899035309e9a8f3eb63d"
+    },
+    {
+      "id": "43c645ceb8a4b2f346cee9f6",
+      "event": "Asian project lenders tighten chip-risk review",
+      "actor": "US licensing authorities and lenders",
+      "action_type": "Reported financing shift",
+      "india_exposure": "Named licensing destinations exclude India",
+      "mechanism": "Export licensing can raise underwriting risk",
+      "reason": "No India-specific loan or rule is cited",
+      "evidence": [
+        "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
+        "The rules, effective November 19, require licences before certain advanced chips can be exported to Indonesia, Malaysia, Singapore, Thailand and Brazil - countries the US considers at higher risk of diverting chips to China."
+      ],
+      "decision": "reject",
+      "lane": "out-of-scope",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "ecd281451242c9d698fcbf7b",
+      "event": "Stock watch includes earnings and order mentions",
+      "actor": "Mint Markets and featured companies",
+      "action_type": "Trading digest",
+      "india_exposure": "Indian listed issuers",
+      "mechanism": "SpiceJet losses carry operating significance for aviation capacity",
+      "reason": "Dedicated earnings reports give actual losses while this digest omits order terms",
+      "evidence": [
+        "Top stocks to watch today: SpiceJet, Adani Ports, IOC, Brainbees, IEX, Vodafone Idea, and 10 others in focus on 7 Dec",
+        "Sensex, Nifty are expected to open muted on Monday amid mixed global cues, after rising on Friday as banking stocks recovered from losses following the RBI’s rate hike. Key co updates include major investments and orders, while SpiceJet reported a sharply wider quarterly loss."
+      ],
+      "decision": "reject",
+      "lane": "macro",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "a741e568c28ae7bf3565717b",
+      "event": "Speaker contacted over RJD cross-voting",
+      "actor": "Lalu Prasad Yadav",
+      "action_type": "Clarification request",
+      "india_exposure": "RJD MPs in Parliament",
+      "mechanism": "The letter seeks a voting record that could inform party action",
+      "reason": "Same Speaker communication as the direct report",
+      "evidence": [
+        "Lalu Yadav Writes To Lok Sabha Speaker Over Voting By MPs On Delimitation",
+        "The party has been under fire from its allies after three of its MPs, including Prasad's daughter Misha Bharti, voted in favour of the bill in the Lok Sabha."
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "5e5201709762c2d4f1228b64",
+      "event_key": "rss-event-5e5201709762c2d4f1228b64",
+      "lane": "national",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "bfb5b1f3920ca5021da946fc",
+      "event": "NIA records alleged conspiracy case with six named",
+      "actor": "NIA and Tamil Nadu police",
+      "action_type": "FIR registration",
+      "india_exposure": "Tamil Nadu investigation",
+      "mechanism": "Federal registration moves allegations into an agency case",
+      "reason": "Prior arrests are dated separately and the allegations remain unresolved",
+      "evidence": [
+        "NIA registers case over alleged Hizb-ut-Tahrir conspiracy in Tamil Nadu; six named in FIR",
+        "The accused people were arrested by the Tamil Nadu police on October 1."
+      ],
+      "decision": "eligible",
+      "lane": "national",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "ed578c2bc4917ffa09396462",
+      "event": "Altman describes US government oversight interest",
+      "actor": "Sam Altman",
+      "action_type": "Reported public remarks",
+      "india_exposure": "No India programme identified",
+      "mechanism": "Government involvement could affect AI firms’ research controls",
+      "reason": "Related US oversight story offers CEO comment without a final rule",
+      "evidence": [
+        "OpenAI's Sam Altman says US government to oversee cryptography",
+        "OpenAI CEO Sam Altman said the US government wants to oversee the work leading artificial intelligence companies are doing on cryptography, according to a podcast posted online Sunday. The shift from the industry's apparent self-regulation comes amid media reports that US intelligence officials have requested a freeze on AI's encryption work as they develop a framework for cooperation with tech companies."
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "4c5d899035309e9a8f3eb63d",
+      "event_key": "rss-event-4c5d899035309e9a8f3eb63d",
+      "lane": "out-of-scope",
+      "materiality": 2,
+      "confidence": "medium"
+    },
+    {
+      "id": "29e63c45a7c55cb7ddc82961",
+      "event": "Panel flags gaps at IIIT-Ranchi",
+      "actor": "Central review panel",
+      "action_type": "Institutional review",
+      "india_exposure": "Indian higher education student welfare",
+      "mechanism": "Review can lead to corrective measures at the institute",
+      "reason": "RSS omits the specified gaps and any remediation deadline",
+      "evidence": [
+        "Central panel flags gaps in IIIT-Ranchi after student death",
+        "The panel was also tasked with reviewing the institute's compliance with the education ministry's 2023 guidelines on students' emotional and mental well-being."
+      ],
+      "decision": "eligible",
+      "lane": "national",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "f2f9c0a6520a25bceccf1716",
+      "event": "Morning AQI remained poor with fine particles dominant",
+      "actor": "Delhi monitoring stations",
+      "action_type": "Routine observation",
+      "india_exposure": "Delhi residents",
+      "mechanism": "Widespread particulate readings prolong exposure concerns",
+      "reason": "An ordinary monitoring update with no new control action",
+      "evidence": [
+        "Delhi’s AQI marginally improves but stays ‘poor’; PM2.5 remains dominant pollutant",
+        "PM2.5 continued to be the dominant pollutant, accounting for the primary pollutant at 52 of the 57 monitoring stations reporting at 6am"
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "c206e3dacbd8d4f60f1f2e3e",
+      "event": "Feature describes diagnostic development alongside cricket interview",
+      "actor": "4baseCare and Shantha Rangaswamy",
+      "action_type": "Project profile",
+      "india_exposure": "Indian cancer diagnostics",
+      "mechanism": "Patient data can inform test design and clinical decision support",
+      "reason": "Development context exists but no new launch or validated result is dated",
+      "evidence": [
+        "Shantha Rangaswamy on building Indian women’s cricket; How 4baseCare uses cancer data to build diagnostic tests",
+        "Shantha Rangaswamy, the first captain of the national women’s team, reflects on the evolution of women's cricket in India across 50 years. Bengaluru startup 4baseCare is building cancer tests based on genomic data from patients and an AI platform to help doctors identify treatments."
+      ],
+      "decision": "eligible",
+      "lane": "tech",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "64a50d34fbb5a8eaeb7e7dcd",
+      "event": "Clerk scorecard preview awaits publication",
+      "actor": "IBPS",
+      "action_type": "Result preview",
+      "india_exposure": "Bank clerical applicants",
+      "mechanism": "Scorecards determine applicants’ next step",
+      "reason": "No definitive release time or completed publication",
+      "evidence": [
+        "IBPS Clerk Prelims Result 2026 Live Updates: CSA Scorecard Releasing Shortly, Mains Exam Date",
+        "IBPS Clerk Prelims scorecard 2026 will be issued a few days after the result declaration on the official website, ibps.in. Check result login details, marking scheme, Main exam date and steps to check qualifying status."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high",
+      "event_key": "rss-event-64a50d34fbb5a8eaeb7e7dcd"
+    },
+    {
+      "id": "4d0dbab4065cad4dad4f3fcb",
+      "event": "Guru Setu launched targeting 17 lakh teachers",
+      "actor": "Guru Setu organisers, identity unspecified",
+      "action_type": "Programme launch",
+      "india_exposure": "Higher education faculty",
+      "mechanism": "Training could reach research and institutional duties alongside teaching",
+      "reason": "Target scale is useful but delivery design is absent",
+      "evidence": [
+        "Guru Setu launched for 17 lakh higher education teachers",
+        "The initiative aims to address faculty development beyond classroom teaching, including research, institutional responsibilities and wellbeing"
+      ],
+      "decision": "eligible",
+      "lane": "national",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "f756b201c5ba64b0c9589395",
+      "event": "Audit finds limited municipal control over assigned functions",
+      "actor": "Comptroller and Auditor General",
+      "action_type": "Audit finding cited in column",
+      "india_exposure": "Urban local bodies across 18 states",
+      "mechanism": "Restricted municipal control can complicate local service accountability",
+      "reason": "Strong audit figure, though the underlying report date is missing",
+      "evidence": [
+        "The city that shines only when VIPs come visiting",
+        "A CAG audit covering 393 urban local bodies across 18 states found that municipalities effectively control only four of the 18 functions assigned."
+      ],
+      "decision": "eligible",
+      "lane": "national",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "8bf51940a8d8154ce55aacb3",
+      "event": "Opposition dispute complicates joint session strategy",
+      "actor": "RJD and TMC",
+      "action_type": "Political reaction",
+      "india_exposure": "Opposition coordination",
+      "mechanism": "Party status disputes impede coordinated planning",
+      "reason": "Overlap with exclusion from winter-session planning",
+      "evidence": [
+        "RJD hits back at TMC amid row over INDIA bloc strategy snub",
+        "Leaders have yet to agree on their status, and the dispute is complicating plans for the winter session and a campaign over electoral-roll revisions."
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "0025690c98bcf84e677c8b65",
+      "event_key": "rss-event-0025690c98bcf84e677c8b65",
+      "lane": "national",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "57f9ab45a5b73f5b54d7f0e0",
+      "event": "Candidates advised how to check pending results",
+      "actor": "IBPS",
+      "action_type": "Result preview",
+      "india_exposure": "Bank clerical applicants",
+      "mechanism": "Portal access would disclose qualifying status",
+      "reason": "Same pending release despite different publication time",
+      "evidence": [
+        "IBPS Clerk Prelims Result 2026 Highlights: Steps To Check Scorecard PDF, Mains Exam Date",
+        "The IBPS Clerk Prelims result 2026 is likely to be declared soon on the official portal, ibps.in. Applicants will be able to check their qualifying status via roll number or registration number and date of birth or password."
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "64a50d34fbb5a8eaeb7e7dcd",
+      "event_key": "rss-event-64a50d34fbb5a8eaeb7e7dcd",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "9a7b762f97dd26b10fe4901c",
+      "event": "Power-subsidy opt-in delayed pending outreach",
+      "actor": "Delhi government",
+      "action_type": "Postponement",
+      "india_exposure": "Delhi electricity customers",
+      "mechanism": "Delayed enrollment defers the change in subsidy access",
+      "reason": "Clear reversal of rollout timing but no new launch date",
+      "evidence": [
+        "Power subsidy opt-in rollout postponed in Delhi",
+        "The Delhi government plans to extensively publicise the proposed changes before launching a dedicated portal and kicking off the registration exercise"
+      ],
+      "decision": "eligible",
+      "lane": "national",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "cc55cd8ffec46419f61e3bac",
+      "event": "State issues precautionary public health advisory",
+      "actor": "Telangana government",
+      "action_type": "Advisory",
+      "india_exposure": "Telangana districts",
+      "mechanism": "An advisory can prompt precautions before confirmed local cases",
+      "reason": "No case count or new restriction established",
+      "evidence": [
+        "Telangana issues Nipah virus prevention advisory, multiple districts on alert",
+        "The Telangana government warned of the potential risk of infection through the consumption of contaminated palm toddy and other palm-based products."
+      ],
+      "decision": "eligible",
+      "lane": "national",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "045265533cdda45c7c938c04",
+      "event": "Analysts expect flat opening and give trading levels",
+      "actor": "Market analysts",
+      "action_type": "Market prediction",
+      "india_exposure": "Indian equity traders",
+      "mechanism": "Overseas moves may affect opening sentiment",
+      "reason": "Opening levels are advice and the rate context is incidental",
+      "evidence": [
+        "Stock market outlook today, 7 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+        "Indian markets are expected to open flat on Monday amid mixed global cues after US stocks fell on weak jobs data and AI valuation concerns. Indian benchmarks rose last week following an RBI rate hike. Analysts see key Nifty support at 25,500 and resistance near 25,800–25,860."
+      ],
+      "decision": "reject",
+      "lane": "macro",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "05bdfac3051e31adef3c0379",
+      "event": "Committees publish interview transcript",
+      "actor": "US House committees and Jensen Huang",
+      "action_type": "Document release",
+      "india_exposure": "No Indian firm named",
+      "mechanism": "Congressional scrutiny can shape US chip policy",
+      "reason": "Published document offers no direct India action",
+      "evidence": [
+        "5 takeaways from Nvidia CEO Jensen Huang’s closed-door interview",
+        "Late on Friday, two U.S. House committees published a redacted, 253-page transcript of a closed-door interview that took place on Tuesday between Huang and lawmakers."
+      ],
+      "decision": "reject",
+      "lane": "out-of-scope",
+      "materiality": 2,
+      "confidence": "high",
+      "event_key": "rss-event-05bdfac3051e31adef3c0379"
+    },
+    {
+      "id": "b2daaf5c99445842438318ae",
+      "event": "Trackk raised eight million dollars and plans mutual funds",
+      "actor": "Trackk and Z47",
+      "action_type": "Completed raise and plan",
+      "india_exposure": "Indian first-time investors",
+      "mechanism": "A funds offering could bring the app beyond its current investing products",
+      "reason": "Financing is real and market entry is a target",
+      "evidence": [
+        "Trackk to enter mutual funds after raising $8 million Series A",
+        "Trackk, a Gen Z-focused investing platform backed by Info Edge, has raised $8 million in a Series A round led by venture capital firm Z47 and plans to enter mutual funds next year to attract first-time investors."
+      ],
+      "decision": "eligible",
+      "lane": "tech",
+      "materiality": 3,
+      "confidence": "high",
+      "event_key": "rss-event-b2daaf5c99445842438318ae"
+    },
+    {
+      "id": "bcfbe46b7a3abb309217cd2d",
+      "event": "Trackk Series A closes",
+      "actor": "Trackk and Z47",
+      "action_type": "Completed financing",
+      "india_exposure": "Indian investment apps",
+      "mechanism": "Capital can finance distribution expansion",
+      "reason": "Same round as report specifying planned mutual funds",
+      "evidence": [
+        "Invest Tech Trackk Raises $8 Mn To Fuel Expansion",
+        "Gen Z-focused investing platform Trackk has raised $8 Mn in a Series A funding round led by Z47, with participation…"
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "b2daaf5c99445842438318ae",
+      "event_key": "rss-event-b2daaf5c99445842438318ae",
+      "lane": "tech",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "24ab5f08f4c2e65a5d250d22",
+      "event": "Trackk raises eight million dollars with syndicate",
+      "actor": "Trackk and Z47",
+      "action_type": "Completed financing",
+      "india_exposure": "Gen Z investing",
+      "mechanism": "Broader investor backing supports expansion",
+      "reason": "Syndicate details supplement the same financing round",
+      "evidence": [
+        "Gen Z investing platform Trackk raises $8M in Series A led by Z47",
+        "The round was led by Z47, and saw particiaption from Lightspeed, Info Edge Ventures, comedian Samay Raina, and Scapia's Anil Goteti."
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "b2daaf5c99445842438318ae",
+      "event_key": "rss-event-b2daaf5c99445842438318ae",
+      "lane": "tech",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "65db7057b7d5ae36584f9741",
+      "event": "Modi discusses lamp dispute at Tamil Nadu visit",
+      "actor": "Narendra Modi",
+      "action_type": "Political remarks",
+      "india_exposure": "Madurai religious dispute",
+      "mechanism": "The remarks can raise the profile of a pending case",
+      "reason": "Same temple visit and no further court order",
+      "evidence": [
+        "Conspiracy to stop lamp lighting in Madurai: PM Modi in Tamil Nadu",
+        "He said the legislation would increase every state’s seats by 50% and thanked parties, including the DMK and AIADMK, for supporting it."
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "d1ff20842a8f3cdf058c2b07",
+      "event_key": "rss-event-d1ff20842a8f3cdf058c2b07",
+      "lane": "national",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "b397607ea0d24dbb9bc5403a",
+      "event": "Price rises fail to stick amid weak demand",
+      "actor": "Cement producers",
+      "action_type": "Reported operating trend",
+      "india_exposure": "Indian cement and construction",
+      "mechanism": "Delayed projects and labour gaps constrain demand and price realisation",
+      "reason": "Useful operating read without volumes or identified price changes",
+      "evidence": [
+        "Weak pricing power remains cement sector’s Achilles heel",
+        "Price hikes have failed to sustain amid muted cement demand. Labour shortages, unseasonal rains and delayed execution of government projects hampered construction activity."
+      ],
+      "decision": "eligible",
+      "lane": "macro",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "3286e6696f479a25d820d96e",
+      "event": "Publishes daily stock picks",
+      "actor": "MarketSmith India",
+      "action_type": "Trading advice",
+      "india_exposure": "Indian self-directed investors",
+      "mechanism": "Trade suggestions are investor inputs",
+      "reason": "No company decision or economic release",
+      "evidence": [
+        "Stock recommendations for 7 December from MarketSmith India",
+        "MarketSmith India reveals its top stock recommendations for today, 7 December. Get expert insights into the best-performing stocks to guide your investment decisions."
+      ],
+      "decision": "reject",
+      "lane": "macro",
+      "materiality": 0,
+      "confidence": "high"
+    },
+    {
+      "id": "ac5c17e074f1a13e25b3bc45",
+      "event": "Interview flags rural provisions and predicts FII positioning",
+      "actor": "Madhu Nair and unspecified NBFCs",
+      "action_type": "Attributed assessment",
+      "india_exposure": "Indian rural credit and equities",
+      "mechanism": "Higher provisions can absorb loan stress and compress profit",
+      "reason": "Substantive credit caveat without named lenders or amounts",
+      "evidence": [
+        "FIIs unlikely to deepen underweight stance on India as crude eases, earnings improve: Madhu Nair",
+        "Some non-banking financial companies (NBFCs) have flagged signs of stress and are building additional provisions in their rural loan books."
+      ],
+      "decision": "eligible",
+      "lane": "macro",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "31338f4a6f09307f03496534",
+      "event": "India semiconductor catch-up assessed as gradual",
+      "actor": "Experts unidentified in RSS",
+      "action_type": "Sector analysis",
+      "india_exposure": "Indian semiconductor industry",
+      "mechanism": "Developing industrial capability takes time",
+      "reason": "No specific new plant, policy or manufacturing milestone",
+      "evidence": [
+        "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+        "Despite a government push, catching up with Taiwan or South Korea will take time, say experts."
+      ],
+      "decision": "reject",
+      "lane": "tech",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "6e44e4ec7841f1b6e14c0baa",
+      "event": "Recommends three stocks",
+      "actor": "Raja Venkatraman",
+      "action_type": "Trading advice",
+      "india_exposure": "Domestic equity traders",
+      "mechanism": "Technical strategies guide entry timing",
+      "reason": "No underlying business change stated",
+      "evidence": [
+        "Raja Venkatraman recommends three stocks for 7 December",
+        "Market expert Raja Venkatraman shares his top stock picks for 7 December. Here’s his technical outlook and trade strategy."
+      ],
+      "decision": "reject",
+      "lane": "macro",
+      "materiality": 0,
+      "confidence": "high"
+    },
+    {
+      "id": "4979e0fb71ee9e9ab50372e6",
+      "event": "Gold stabilises before Fed meeting",
+      "actor": "Gold traders and Federal Reserve",
+      "action_type": "Price recap",
+      "india_exposure": "No India price or flow cited",
+      "mechanism": "Rate expectations can change bullion demand",
+      "reason": "Routine global session snapshot",
+      "evidence": [
+        "Gold Steadies as Traders Assess Fed’s Appetite for Rate Hikes",
+        "Gold steadied after a three-day advance, as investors tracked the Federal Reserve’s appetite for interest-rate hikes ahead of the central bank’s final meeting of the year."
+      ],
+      "decision": "reject",
+      "lane": "out-of-scope",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "9c843612b7fec84e68e85c97",
+      "event": "Forecast further ringgit weakness",
+      "actor": "Ringgit strategists",
+      "action_type": "Currency outlook",
+      "india_exposure": "No Indian exposure specified",
+      "mechanism": "US policy expectations can affect ringgit positioning",
+      "reason": "The outlook is specific to Malaysia",
+      "evidence": [
+        "Ringgit Seen Extending Slide as Chip Curbs, Fed Worries Mount",
+        "The Malaysian ringgit risks extending its slide past a one-year low as US tariff threats, tighter chip curbs and Federal Reserve rate-hike bets weigh on sentiment, strategists say."
+      ],
+      "decision": "reject",
+      "lane": "out-of-scope",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "2243a08963cef7e8b789f46b",
+      "event": "Survey expects Japanese shares up and yen down",
+      "actor": "Markets Pulse respondents",
+      "action_type": "Survey forecast",
+      "india_exposure": "No Indian portfolio impact quantified",
+      "mechanism": "AI expectations and yields influence Japanese allocations",
+      "reason": "No India-level result",
+      "evidence": [
+        "Japan Stocks to Rally on AI as Yen Slips More: Markets Pulse",
+        "Japanese stocks will extend their rally over the next six months despite concerns about the AI boom and the yen faces further weakness, yet investors remain divided on the outlook for bond yields, according to the latest Markets Pulse survey."
+      ],
+      "decision": "reject",
+      "lane": "out-of-scope",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "fb6fac3e56b5a52f5e2ccf2e",
+      "event": "Luxury feature compares brands’ performance",
+      "actor": "Hermès, Louis Vuitton and peers",
+      "action_type": "Sector analysis",
+      "india_exposure": "Indian luxury retail named in headline",
+      "mechanism": "Pricing power affects margins and brand positioning",
+      "reason": "No India-specific performance metric or event in the excerpt",
+      "evidence": [
+        "Hermès to LV: India's uneven luxury ride",
+        "Hermès is closing the gap with Louis Vuitton, while Chanel and Richemont have posted strong growth. But uneven profits and questions over price hikes are testing the industry's self-congratulatory narrative."
+      ],
+      "decision": "reject",
+      "lane": "macro",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "3d2666c4a1b0fbc5efb8b432",
+      "event": "Tokenisation rules expected by 2028",
+      "actor": "UK regulators",
+      "action_type": "Regulatory plan",
+      "india_exposure": "No India market scope given",
+      "mechanism": "Future rules could shape UK tokenised issuance",
+      "reason": "UK-only timetable has no captured Indian applicability",
+      "evidence": [
+        "UK watchdogs to set out rules for tokenised markets by 2028",
+        "BRITAIN-REGULATION/TOKENISATION:UK watchdogs to set out rules for tokenised markets by 2028"
+      ],
+      "decision": "reject",
+      "lane": "out-of-scope",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "9dff4915e5bb73796d3446ab",
+      "event": "Traders increase protection against a yuan drop",
+      "actor": "Offshore yuan traders",
+      "action_type": "Market positioning",
+      "india_exposure": "India exposure absent",
+      "mechanism": "Currency hedges can reduce yuan downside risk",
+      "reason": "No INR response or Indian trade effect reported",
+      "evidence": [
+        "Offshore Yuan Traders Boost Hedges as Rally Faces Reversal Risk",
+        "Overseas traders are increasingly acting to protect themselves from a further drop in the yuan against the dollar, reflecting growing expectations of US interest-rate hikes and China’s efforts to slow its currency’s gains."
+      ],
+      "decision": "reject",
+      "lane": "out-of-scope",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "08c339d4c7950193c83f03a8",
+      "event": "Trading day moves towards continuous operation",
+      "actor": "US stock exchanges",
+      "action_type": "Schedule change",
+      "india_exposure": "Asian participants may gain access during local hours",
+      "mechanism": "Longer hours extend access window",
+      "reason": "Thin headline overlaps fuller operational schedule",
+      "evidence": [
+        "US stocks step toward era of endless trade",
+        "USA-TRADING/:US stocks step toward era of endless trade"
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "ced4b37db7b33ea2b303afcc",
+      "event_key": "rss-event-ced4b37db7b33ea2b303afcc",
+      "lane": "out-of-scope",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "f957adf3d62a62504a799e42",
+      "event": "Crude steadies while escalation risk persists",
+      "actor": "Oil traders and Middle East suppliers",
+      "action_type": "Market observation",
+      "india_exposure": "Indian import costs could move with global crude",
+      "mechanism": "Supply disruption could raise landed oil costs",
+      "reason": "Material risk channel but no actual supply disruption or India import change",
+      "evidence": [
+        "Oil Steady After Two-Day Drop as Middle East Hostilities Persist",
+        "Oil steadied after a two-day decline as continued hostilities in the Middle East raised concerns about an escalation that could disrupt supplies."
+      ],
+      "decision": "eligible",
+      "lane": "macro",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "ced4b37db7b33ea2b303afcc",
+      "event": "US equity trading extends to 23 hours",
+      "actor": "Major US stock exchanges",
+      "action_type": "Operational switch",
+      "india_exposure": "Asian trading hours overlap, without specific India eligibility",
+      "mechanism": "Longer sessions reduce time-zone friction",
+      "reason": "Meaningful market change but no Indian broker access established",
+      "evidence": [
+        "Wall Street’s New Trading Day Begins Monday Morning in Asia",
+        "Major US stock exchanges are switching to 23-hour trading, five days a week, opening for business on Monday morning in Asia when markets across the region are in full swing."
+      ],
+      "decision": "eligible",
+      "lane": "out-of-scope",
+      "materiality": 2,
+      "confidence": "high",
+      "event_key": "rss-event-ced4b37db7b33ea2b303afcc"
+    },
+    {
+      "id": "0414c67580344768b378b7b3",
+      "event": "Gold rises after weak US openings",
+      "actor": "Gold traders",
+      "action_type": "Price recap",
+      "india_exposure": "No India bullion quote",
+      "mechanism": "Lower yields may support bullion",
+      "reason": "Earlier session price move in same Fed-driven trading theme",
+      "evidence": [
+        "Gold Gains as Traders Mull Fed Rate Path After Weak Jobs Data",
+        "Gold advanced as Treasuries rallied and the dollar weakened after data showing an unexpected contraction in US job openings."
+      ],
+      "decision": "reject",
+      "lane": "out-of-scope",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "a88e823f7f92fd48fc4d0499",
+      "event": "Reports 1.5 million teen accounts affected",
+      "actor": "Meta",
+      "action_type": "Company tally",
+      "india_exposure": "Australian users only in evidence",
+      "mechanism": "Age controls can change platform access",
+      "reason": "Statistical report lacks comparator or India implementation",
+      "evidence": [
+        "Meta says Australia social media ban hit 1.5 million teen accounts in first year",
+        "AUSTRALIA-META-SOCIALMEDIA:Meta says Australia social media ban hit 1.5 million teen accounts in first year"
+      ],
+      "decision": "reject",
+      "lane": "out-of-scope",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "08e4f720c013a4fb15d7f390",
+      "event": "Profile examines expansion potential for virtual fencing",
+      "actor": "Halter",
+      "action_type": "Company profile",
+      "india_exposure": "No Indian farm or trial",
+      "mechanism": "Remote herd management could change costs",
+      "reason": "No new Indian deployment or finance event",
+      "evidence": [
+        "Thiel-Backed $2 Billion Startup Bets AI Collars Can Rule Cattle",
+        "Halter’s virtual fences started on a New Zealand dairy farm. Next comes a test of whether the technology can change the economics of ranching worldwide."
+      ],
+      "decision": "reject",
+      "lane": "out-of-scope",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "d464e19a8d2eab4ecdb66990",
+      "event": "UP election could run in four phases or fewer",
+      "actor": "Election Commission of India",
+      "action_type": "Reported possibility",
+      "india_exposure": "Uttar Pradesh voters and election staff",
+      "mechanism": "Fewer phases change scheduling and security deployment needs",
+      "reason": "Novel operational possibility with no final notification",
+      "evidence": [
+        "Election Commission may hold Uttar Pradesh polls in four phases or fewer",
+        "If the ECI goes ahead with the shorter schedule, it would be Uttar Pradesh’s shortest polling exercise in 25 years."
+      ],
+      "decision": "eligible",
+      "lane": "national",
+      "materiality": 3,
+      "confidence": "medium"
+    },
+    {
+      "id": "96f17e1f7e625bd24c5bb7f8",
+      "event": "PM asks for ten-year modern policing roadmap",
+      "actor": "Narendra Modi and police chiefs",
+      "action_type": "Policy direction",
+      "india_exposure": "Indian police and fraud victims",
+      "mechanism": "Payment tracing and fund recovery could improve restitution",
+      "reason": "Direction is specific enough to track but no published roadmap",
+      "evidence": [
+        "Prepare 10-year modern policing road map, PM Modi tells police chiefs",
+        "Modi urged police forces to strengthen their ability to trace digital payments and recover money lost to cybercrime, warning that criminals are using AI."
+      ],
+      "decision": "eligible",
+      "lane": "national",
+      "materiality": 3,
+      "confidence": "high",
+      "event_key": "rss-event-96f17e1f7e625bd24c5bb7f8"
+    },
+    {
+      "id": "28db22d9edca0d35b7415281",
+      "event": "Ratification resolution expected during state session",
+      "actor": "Maharashtra legislature",
+      "action_type": "Scheduled consideration",
+      "india_exposure": "Maharashtra’s role in delimitation approval",
+      "mechanism": "State consent could advance the constitutional process",
+      "reason": "Next procedural stage, with passage still prospective",
+      "evidence": [
+        "Resolution on delimitation bill likely to be passed in both houses during Maharashtra assembly’s session today",
+        "After its passage in parliament, the bill has been sent to state legislative assemblies for ratification or consent, as required by constitutional procedure."
+      ],
+      "decision": "eligible",
+      "lane": "national",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "2feedaa248296c0586adaa8c",
+      "event": "US rates and inflation feature in weekly agenda",
+      "actor": "Federal Reserve and market participants",
+      "action_type": "Calendar with forecast",
+      "india_exposure": "No Indian outcome reported",
+      "mechanism": "Fed expectations can affect foreign capital costs",
+      "reason": "Useful calendar cross-check but size is speculation",
+      "evidence": [
+        "US markets week ahead: Federal Reserve rate decision, November inflation data, Broadcom results to drive Wall Street",
+        "Markets are widely expecting a 25-basis-point increase in the benchmark interest rate, although a larger 50-basis-point hike remains a possibility"
+      ],
+      "decision": "reject",
+      "lane": "out-of-scope",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "fba37b6706ee1783bfb61c64",
+      "event": "PM thanks DMK for supporting delimitation package",
+      "actor": "Narendra Modi",
+      "action_type": "Political reaction",
+      "india_exposure": "Tamil Nadu representation",
+      "mechanism": "Reported support informs coalition alignment",
+      "reason": "Same reaction and no additional legislative step",
+      "evidence": [
+        "Despite Ideological Differences: PM Modi Thanks DMK For Delimitation Support",
+        "PM Modi, referring to the Delimitation and Women's Reservation Bills passed by Parliament earlier this week, said that despite ideological differences between BJP and DMK, the latter supported the bill considering national interests."
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "941fe2b072e5eda114ca3e4d",
+      "event_key": "rss-event-941fe2b072e5eda114ca3e4d",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "3f7fb0daae1c69f200448cb9",
+      "event": "Exporters continue targeting large US orders",
+      "actor": "Indian exporters",
+      "action_type": "Reported commercial trend",
+      "india_exposure": "Indian goods exporters",
+      "mechanism": "Order size and consistency can justify pursuing US customers despite duties",
+      "reason": "Gives a business rationale without order volumes or a policy change",
+      "evidence": [
+        "Tariff worries fail to dull US market's pull for Indian exporters",
+        "Indian exporters are increasingly focusing on the American market due to its potential for large volume orders. This demand is driven by the high purchasing power of US consumers and their consumption-oriented economy. Competition from countries like China and Vietnam exists, but US orders tend to be larger and more consistent. Additionally, requirements for US imports are more organized compared to fragmented European demands."
+      ],
+      "decision": "eligible",
+      "lane": "macro",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "44453b12eb4f2f867154f398",
+      "event": "Road expenditure coexists with recurring potholes",
+      "actor": "Bengaluru authorities and government",
+      "action_type": "Reported spending and service outcome",
+      "india_exposure": "Bengaluru road users",
+      "mechanism": "Utility cuts and weak restoration can erode maintenance gains",
+      "reason": "Quantified expenditure supports a local accountability story",
+      "evidence": [
+        "Bengaluru Spent Rs 6,028 Crore In 3 Years, But Pothole Menace Continues",
+        "The government has blamed recurring potholes on frequent road digging by utility agencies, heavy rains, pipeline leakages, heavy traffic, and poor post-digging restoration."
+      ],
+      "decision": "eligible",
+      "lane": "national",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "cbe08702dd6068c47c3862dc",
+      "event": "Officer found dead and cover-up alleged",
+      "actor": "West Bengal police and Trinamool Congress",
+      "action_type": "Death investigation and accusation",
+      "india_exposure": "Kalna police jurisdiction",
+      "mechanism": "Post-mortem could inform case findings",
+      "reason": "No verified institutional misconduct or policy change",
+      "evidence": [
+        "Bengal Cop Found Dead At Home, Mamata Banerjee's Party Alleges \"Cover-Up\"",
+        "According to police, Anuj Kumar Tiwari, a native of Kashipur in Purulia district, was found hanging at his rented accommodation in Kalna town. He was taken to a hospital, where doctors declared him dead. The body was sent to the morgue of Kalna hospital for post-mortem."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "ea2707cf24b0d209c08a1b45",
+      "event": "Alliance talks continue before Moga rally",
+      "actor": "SAD and BJP leaders",
+      "action_type": "Campaign negotiation",
+      "india_exposure": "Punjab Assembly constituencies",
+      "mechanism": "Seat bargaining could change nominations",
+      "reason": "No allocation agreed and rally preview has no policy deliverable",
+      "evidence": [
+        "Akali-BJP Pact Is Sealed, But Seat-Sharing Talks Are Far From Done. Sukhbir Badal Meets Kewal Dhillon",
+        "Second meeting between alliance partners in quick succession comes ahead of PM Modi's December 8 Moga rally; formal division of 117 Assembly seats likely to gain momentum after show of strength."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "4b18020bc14cd64e12696a3e",
+      "event": "Snowflake CEO argues governance matters for agents",
+      "actor": "Sridhar Ramaswamy",
+      "action_type": "Executive opinion",
+      "india_exposure": "No specific Indian customer disclosed",
+      "mechanism": "Agent adoption raises access and data-control needs",
+      "reason": "No rollout, contract or measured result",
+      "evidence": [
+        "Governance, not models, will be the AI moat as agents scale: Snowflake CEO",
+        "Snowflake CEO Sridhar Ramaswamy says data governance will be key to enterprise AI success as autonomous agents scale."
+      ],
+      "decision": "reject",
+      "lane": "tech",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "e5d09a0f1761ff53fc400aa8",
+      "event": "All 5651 Narela affordable flats were booked",
+      "actor": "Delhi Development Authority",
+      "action_type": "Reported take-up",
+      "india_exposure": "Delhi low-cost housing buyers",
+      "mechanism": "Rapid booking signals demand at the scheme’s offered price",
+      "reason": "Concrete quantity without occupancy or wider market data",
+      "evidence": [
+        "Delhi's Rs 15-Lakh Flats Sold Out: 3 Housing Schemes Open Till December 31",
+        "All 5,651 affordable flats under DDA's latest Narela scheme were booked within hours. But buyers still have other options, with bookings open under three schemes until December 31."
+      ],
+      "decision": "eligible",
+      "lane": "macro",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "4a97daa50a7c2ba659b6dc98",
+      "event": "IYC asks Meta for moderation transparency",
+      "actor": "Manish Sharma and Indian Youth Congress",
+      "action_type": "Public request",
+      "india_exposure": "Indian platform users and political publishers",
+      "mechanism": "Moderation disclosure could clarify appeal and distribution decisions",
+      "reason": "Party request without regulator action or platform change",
+      "evidence": [
+        "Indian Youth Congress raises concerns over Meta's content moderation, demands transparency and neutrality",
+        "In a post on X, IYC national in-charge Manish Sharma demanded greater transparency and neutrality from the platform."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "48f55bf97d262e47dc81f75a",
+      "event": "Leader warns RJD cross-voters at meeting",
+      "actor": "Lalu Prasad Yadav",
+      "action_type": "Party warning",
+      "india_exposure": "RJD parliamentary delegation",
+      "mechanism": "Party discipline can affect bloc cohesion",
+      "reason": "No completed sanction and distinct from Speaker letter",
+      "evidence": [
+        "‘Won’t tolerate stain on my image’: Lalu Yadav makes sudden appearance at RJD meet, warns cross-voting MPs",
+        "A senior party leader present at the meeting quoted Lalu as saying he would not allow his decades-long legacy of opposing the BJP and RSS to be compromised."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high",
+      "event_key": "rss-event-48f55bf97d262e47dc81f75a"
+    },
+    {
+      "id": "468d990d0b73551a04359f21",
+      "event": "PM urges recovery of victims’ money at police conference",
+      "actor": "Narendra Modi",
+      "action_type": "Policy direction",
+      "india_exposure": "Indian cyberfraud victims",
+      "mechanism": "Fund recovery affects victims’ losses",
+      "reason": "Recovery appeal is part of same address and policy request",
+      "evidence": [
+        "Recover victims’ stolen money, not just catch cybercriminals: PM Modi to police chiefs",
+        "PM Modi addressed the 61st All India Conference of Directors General and Inspectors General of Police in Tirupati, Andhra Pradesh on Sunday."
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "96f17e1f7e625bd24c5bb7f8",
+      "event_key": "rss-event-96f17e1f7e625bd24c5bb7f8",
+      "lane": "national",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "90cab2efd0bbd3c50532bf88",
+      "event": "Canal crash kills four police personnel",
+      "actor": "Gujarat police",
+      "action_type": "Road accident",
+      "india_exposure": "Gujarat officers and families",
+      "mechanism": "Crash investigation could clarify immediate cause",
+      "reason": "Single accident without new safety policy",
+      "evidence": [
+        "Car Plunges Into Gujarat Canal, 4 Cops Killed, Ex-Armyman Swims To Safety",
+        "According to the police officials, five people were travelling in the car from Jawaharnagar toward Kothari-Radhanpur, reportedly returning to Radhanpur after attending a social gathering, when the driver lost control of the steering."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "dde616eed030e4fc524c16e0",
+      "event": "Party opposes delimitation bill while backing women’s quota",
+      "actor": "AIUDF",
+      "action_type": "Position statement",
+      "india_exposure": "Assam party organisation and voters",
+      "mechanism": "Party stance may shape state debate",
+      "reason": "No vote or government action reported",
+      "evidence": [
+        "Assam's AIUDF Backs Women's Quota, Opposes 'Contentious' Delimitation Bill",
+        "AIUDF also announced plans for a major organisational overhaul in Assam, including the formation of booth-level committees, a fresh membership drive and the reconstitution of district units."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "8550a2a419d562a5c1d66ed8",
+      "event": "India denies allegations of involvement in mine attack",
+      "actor": "India and Pakistan",
+      "action_type": "Diplomatic denial",
+      "india_exposure": "Indian external relations",
+      "mechanism": "Denial responds to cross-border attribution",
+      "reason": "Same official response and no independent attribution established",
+      "evidence": [
+        "India Rejects Pakistan's Claims Of R&AW Behind Deadly Balochistan Mine Attack",
+        "The statement came after Pakistani security forces concluded a hostage rescue operation at the Canadian-operated mining project, where nine people, including three foreign nationals, were killed in an attack that lasted more than 24 hours."
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "b0bcd9f80806971c724688bc",
+      "event_key": "rss-event-b0bcd9f80806971c724688bc",
+      "lane": "national",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "e12c25fcdb6fb375932064c2",
+      "event": "Hospitalisations reported as death toll rises to 41",
+      "actor": "Odisha health department sources and investigators",
+      "action_type": "Reported public-health incident and probe",
+      "india_exposure": "Odisha patients and illicit-liquor enforcement",
+      "mechanism": "Case burden can stretch hospitals and trigger licensing review",
+      "reason": "Material public-health tally with syndicate link still under investigation",
+      "evidence": [
+        "41 dead in Odisha hooch tragedy; probe points to organised illicit liquor syndicate",
+        "Health department sources said that 146 patients are currently undergoing treatment at different Odisha hospitals."
+      ],
+      "decision": "eligible",
+      "lane": "national",
+      "materiality": 3,
+      "confidence": "high",
+      "event_key": "rss-event-e12c25fcdb6fb375932064c2"
+    },
+    {
+      "id": "6b0c05fdf3d8add0ecadcf95",
+      "event": "Footage depicts robotic equipment",
+      "actor": "China’s CCTV military channel",
+      "action_type": "Broadcast demonstration",
+      "india_exposure": "No Indian deployment reported",
+      "mechanism": "A clip alone cannot establish operational capability",
+      "reason": "No verified fielding or India impact",
+      "evidence": [
+        "China unveiled humanoid robot soldier and wolves? Visuals surface. Check its AI capabilities, features in battlefield",
+        "Human-like robotic soldiers were seen alongside four-legged robotic machines in a clip released by Chinese state broadcaster CCTV's military channel. This update comes ahead of Airshow China 2026."
+      ],
+      "decision": "reject",
+      "lane": "out-of-scope",
+      "materiality": 1,
+      "confidence": "medium"
+    },
+    {
+      "id": "0b8cb6088f844bfc0eb5c932",
+      "event": "Closing-auction and derivatives settlement changes dated December 7",
+      "actor": "Indian exchange framework, regulator unspecified in excerpt",
+      "action_type": "Scheduled market structure change",
+      "india_exposure": "Indian equity and derivatives participants",
+      "mechanism": "Separate settlement methodology can alter exposure at expiry",
+      "reason": "Concrete rules and start date affect trading infrastructure",
+      "evidence": [
+        "Stock market changes from December 7: Closing auction timings, derivatives trading and F&O settlement explained",
+        "The revised framework changes how the closing price of eligible securities is determined and establishes a separate methodology for calculating final settlement prices for expiring derivatives contracts."
+      ],
+      "decision": "select",
+      "lane": "macro",
+      "materiality": 4,
+      "confidence": "high",
+      "event_key": "india-closing-auction-derivatives-settlement-framework-december2026"
+    },
+    {
+      "id": "86c8b32aa476a7ca9d8a7c8b",
+      "event": "Feature recaps historic India links",
+      "actor": "Warren Buffett and Berkshire Hathaway",
+      "action_type": "Retrospective",
+      "india_exposure": "Paytm and Berkshire’s India connections",
+      "mechanism": "Historic investment illustrates past exposure",
+      "reason": "No current capital allocation",
+      "evidence": [
+        "Warren Buffett India links: Which company did he invest in? Who was his biggest connection? When did he visit New Delhi?",
+        "Warren Buffett’s India ties included Berkshire Hathaway’s investment in Paytm, which ended in a reported loss, and his 2011 visit to meet business & political leaders. His strongest connection was Ajit Jain, Indian-born executive Buffett credited with helping build Berkshire’s insurance business."
+      ],
+      "decision": "reject",
+      "lane": "macro",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "8b370fcccbc00bf01ae023fa",
+      "event": "Police find stolen state bus",
+      "actor": "Dhuri City police",
+      "action_type": "Recovery",
+      "india_exposure": "Punjab public transport",
+      "mechanism": "Recovery restores the specific asset",
+      "reason": "Isolated theft without service-wide implications",
+      "evidence": [
+        "Punjab Government Bus Stolen In Chief Minister's Constituency",
+        "Police from the Dhuri City police station formed multiple teams and found the bus on the Bhawanigarh-Sunam road"
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 0,
+      "confidence": "high"
+    },
+    {
+      "id": "670401d841c09802ef0ce417",
+      "event": "Chief minister advises drivers to avoid snow route",
+      "actor": "Omar Abdullah",
+      "action_type": "Travel advisory and reaction",
+      "india_exposure": "Gulmarg drivers",
+      "mechanism": "Travel choices can affect congestion and risk",
+      "reason": "No regulatory or service change",
+      "evidence": [
+        "J&K CM Omar Abdullah calls ill-equipped drivers 'idiots' amid traffic woes in snow-covered Gulmarg; faces backlash",
+        "In a post on X, Abdullah urged people who were not equipped to drive in snowy conditions to avoid travelling further towards the destination."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "5e5201709762c2d4f1228b64",
+      "event": "RJD leader asks Speaker to clarify three MPs’ votes",
+      "actor": "Lalu Prasad and Om Birla",
+      "action_type": "Clarification request",
+      "india_exposure": "RJD Lok Sabha delegation",
+      "mechanism": "Official voting information could inform party review",
+      "reason": "No changed law or completed disciplinary action",
+      "evidence": [
+        "Lalu Prasad writes to Om Birla seeking clarity on RJD MPs' votes on delimitation bills",
+        "Lalu Prasad has sought clarification from Lok Sabha Speaker Om Birla after three RJD MPs reportedly voted for the delimitation-linked women's reservation bills."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 2,
+      "confidence": "high",
+      "event_key": "rss-event-5e5201709762c2d4f1228b64"
+    },
+    {
+      "id": "05388c6e2801d51286faad47",
+      "event": "Police register case over overloaded scooter video",
+      "actor": "Bengaluru police",
+      "action_type": "Case registration",
+      "india_exposure": "Bengaluru road users",
+      "mechanism": "Enforcement addresses one reckless incident",
+      "reason": "No wider safety measures introduced",
+      "evidence": [
+        "On Camera, Bengaluru Man Rides Scooter With 9 People For Reel, Case Filed",
+        "A case has now been registered against the youngster, and legal action has been initiated against those involved in the incident."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "fdd374d5a864442bf2987882",
+      "event": "Board defends muting Ambedkar name in Tamil film",
+      "actor": "Censor Board",
+      "action_type": "Regulatory explanation",
+      "india_exposure": "Indian filmmakers and audiences",
+      "mechanism": "Certification conditions affect creative expression",
+      "reason": "Specific action, with rationale and procedural details thin",
+      "evidence": [
+        "'Makers Agreed': Censor Board Defends Muting 'Ambedkar' Name In Tamil Film",
+        "The film follows a trainee sub-inspector named Ambedkar, played by actor K Manikandan, who faces caste discrimination and hostility because of his name."
+      ],
+      "decision": "eligible",
+      "lane": "national",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "a54acda7d4aca59580380487",
+      "event": "CM floats future cabinet reshuffle",
+      "actor": "Devendra Fadnavis",
+      "action_type": "Political possibility",
+      "india_exposure": "Maharashtra ministries",
+      "mechanism": "A reshuffle could change portfolios",
+      "reason": "No orders or affected portfolios identified",
+      "evidence": [
+        "‘We have a reshuffle in mind’: Maharashtra CM Fadnavis says move likely after completion of 2.5 years of Mahayuti govt",
+        "Fadnavis indicated the possibility of changes in the ministerial team in the future."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "06875f8e8edd97efe08c0d2b",
+      "event": "Startup listing tracker cites 2025 listing count",
+      "actor": "Inc42",
+      "action_type": "Running tracker",
+      "india_exposure": "Indian startup IPO market",
+      "mechanism": "Listing count gives capital-market context",
+      "reason": "Old aggregate and no individual fresh issue milestone",
+      "evidence": [
+        "Indian Startup IPO Tracker 2026",
+        "Dalal Street emerged as a founder’s paradise in 2025, with 18 Indian startups listing on the bourses and collectively mopping…"
+      ],
+      "decision": "reject",
+      "lane": "tech",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "b0bcd9f80806971c724688bc",
+      "event": "India rejects Pakistani attribution of Reko Diq attack",
+      "actor": "Indian government",
+      "action_type": "Diplomatic denial",
+      "india_exposure": "India-Pakistan relations",
+      "mechanism": "Attribution disputes can strain relations",
+      "reason": "Official response is established, responsibility remains contested",
+      "evidence": [
+        "India rejects Pakistan’s allegations over Reko Diq mine attack in Balochistan, slams ‘gimmick to point fingers’",
+        "The Balochistan Liberation Front has claimed the attack on Reko Diq copper mining project operated by Barrick Mining Corporation and the Pakistan government."
+      ],
+      "decision": "eligible",
+      "lane": "national",
+      "materiality": 2,
+      "confidence": "high",
+      "event_key": "rss-event-b0bcd9f80806971c724688bc"
+    },
+    {
+      "id": "903594959f20c06c7c6d54e8",
+      "event": "Silchar airport timeline and foundation milestone previewed",
+      "actor": "Union Cabinet and airport project authorities",
+      "action_type": "Construction target after approval",
+      "india_exposure": "Cachar air connectivity",
+      "mechanism": "A new airport could improve regional access if delivered",
+      "reason": "Recent plan is useful but Cabinet approval predates window",
+      "evidence": [
+        "Silchar to get new greenfield airport in 30 months, PM Modi to lay foundation stone in April",
+        "The Union Cabinet approved the proposal for a greenfield airport in the Doloo area of Cachar district last month"
+      ],
+      "decision": "eligible",
+      "lane": "macro",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "5d830f5ea7c9724e67038d72",
+      "event": "Gandhi reacts to Congress Ladakh wins",
+      "actor": "Rahul Gandhi",
+      "action_type": "Political reaction",
+      "india_exposure": "Ladakh councils",
+      "mechanism": "Result reaction frames debate over regional status",
+      "reason": "No result beyond the council tally report",
+      "evidence": [
+        "'Verdict of Ladakh's youth': Rahul Gandhi hails GenZ over Congress victory in Ladakh local body polls",
+        "Taking a swipe at the BJP over its promises to Ladakh, Gandhi said they had promised Sixth Schedule status to Ladakh but had delivered \"broken promises\"."
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "8ebeca44479e2fa321b26c7d",
+      "event_key": "rss-event-8ebeca44479e2fa321b26c7d",
+      "lane": "national",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "d778c376f2e2383bd65a8932",
+      "event": "Summit traffic restrictions announced",
+      "actor": "Telangana summit organisers and traffic authorities",
+      "action_type": "Transport advisory",
+      "india_exposure": "Future City road users and delegates",
+      "mechanism": "Traffic management enables access around the summit",
+      "reason": "Traffic advisory sets routes but adds no investment deliverable",
+      "evidence": [
+        "Traffic curbs, diversions announced around Telangana Global Summit venue from December 7 to 9",
+        "The route to the summit venue will be Tukkuguda, Nehru ORR Exit No. 14, Maheshwaram Gate, Kothur X Roads, Power Grid Junction and Skill University, Future City."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "d1ff20842a8f3cdf058c2b07",
+      "event": "Modi addresses temple dispute already before court",
+      "actor": "Narendra Modi and Supreme Court",
+      "action_type": "Political remarks and case context",
+      "india_exposure": "Madurai worshippers and litigants",
+      "mechanism": "Future hearings will determine the legal dispute",
+      "reason": "Prior one-time permission is old and no fresh ruling is reported",
+      "evidence": [
+        "'There Was Conspiracy Against Tradition': PM Modi At Madurai Temple Amid Deepam Pillar Row",
+        "The dispute over the hilltop pillar's definition as a 'Deepathoon' is before the Supreme Court. The court allowed the lamp to be lit at the pillar on November 28 as a one-time measure and will hear the main appeals in January."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 2,
+      "confidence": "high",
+      "event_key": "rss-event-d1ff20842a8f3cdf058c2b07"
+    },
+    {
+      "id": "1affe898252a14d2f5d16808",
+      "event": "Police impound vehicle after bonnet-dragging incident",
+      "actor": "Palghar police",
+      "action_type": "Enforcement in individual case",
+      "india_exposure": "Palghar road users",
+      "mechanism": "Impoundment addresses one incident",
+      "reason": "No system-wide road measure",
+      "evidence": [
+        "Drunk driver drags autorickshaw driver on car bonnet in Maharashtra's Palghar",
+        "A video showed an autorickshaw driver clinging to a moving car's bonnet in Palghar. Police impounded the vehicle and initiated action against the motorist."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 0,
+      "confidence": "high"
+    },
+    {
+      "id": "8cba77e0da738f4efc3c8896",
+      "event": "Leak suggests global Reno launch and features",
+      "actor": "OPPO and unidentified leakers",
+      "action_type": "Unconfirmed product preview",
+      "india_exposure": "India launch unspecified",
+      "mechanism": "New device features may shape retail demand",
+      "reason": "No manufacturer confirmation or domestic rollout",
+      "evidence": [
+        "OPPO Reno 17 series to globally launch on December 23? Here’s what leak suggests: New camera design, colours and more",
+        "OPPO may launch the Reno 17 5G and Reno 17 F 5G globally on December 23, according to leaked promotional material. Images reveal colour options and camera designs, while the materials mention 50MP cameras and 4K HDR video. OPPO has not confirmed the date or international plans."
+      ],
+      "decision": "reject",
+      "lane": "out-of-scope",
+      "materiality": 1,
+      "confidence": "low"
+    },
+    {
+      "id": "10f25eb0b7081f513bcf7765",
+      "event": "Punjab civic reruns deliver AAP gains",
+      "actor": "AAP, BJP and SAD",
+      "action_type": "Local election outcome",
+      "india_exposure": "Three municipal bodies and their voters",
+      "mechanism": "Ward control changes local representation",
+      "reason": "Specific but geographically narrow and framed as a partisan contest",
+      "evidence": [
+        "BJP Faces A Civic Election Blow In Punjab Ahead Of Assembly Polls: 3 Top Leaders Lose In Patiala",
+        "AAP dominated the civic body re-elections while the SAD, which recently revived its alliance with the BJP, did not win a single ward across three municipal bodies."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "195f731fc2d0be2a51e1d8a0",
+      "event": "Investors reportedly hold positions despite strong dollar",
+      "actor": "Emerging-market investors",
+      "action_type": "Market trend",
+      "india_exposure": "India flows not broken out",
+      "mechanism": "Risk tolerance can affect EM demand",
+      "reason": "No Indian flow figure or decision given",
+      "evidence": [
+        "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
+        "A rising dollar and expectations of further interest-rate hikes by the Federal Reserve would typically send investors fleeing emerging markets. This time, they are staying put."
+      ],
+      "decision": "reject",
+      "lane": "out-of-scope",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "956a97f62416b5b2b5a8821b",
+      "event": "Speculation of addition to Mahayuti",
+      "actor": "Devendra Fadnavis and NCP(SP)",
+      "action_type": "Alliance speculation",
+      "india_exposure": "Maharashtra political alignment",
+      "mechanism": "A switch could alter coalition arithmetic",
+      "reason": "No agreement or accession confirmed",
+      "evidence": [
+        "Will Sharad Pawar's Party Join BJP-Led Mahayuti? What Devendra Fadnavis Said",
+        "The Mahayuti comprises the BJP, Eknath Shinde's Shiv Sena and Sunetra Pawar-led NCP. However, speculation is rife on an addition to the alliance after the Sharad Pawar-led NCP (SP) supported the delimitation bill in Parliament."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "low"
+    },
+    {
+      "id": "6350224868c8b249da4aa3f8",
+      "event": "Activist interprets Ladakh turnout as protest",
+      "actor": "Sonam Wangchuk",
+      "action_type": "Attributed election reaction",
+      "india_exposure": "Ladakh voters",
+      "mechanism": "Turnout interpretation frames unsettled regional demands",
+      "reason": "Same council election; quoted interpretation remains attributed",
+      "evidence": [
+        "Sonam Wangchuk calls Ladakh's 72% turnout a ‘vote of protest’ as BJP loses crucial local body polls",
+        "Sonam Wangchuk calls Ladakh's 71.85% voter turnout a protest against stalled talks with the Centre, winter polls and alleged irregularities in delimitation."
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "8ebeca44479e2fa321b26c7d",
+      "event_key": "rss-event-8ebeca44479e2fa321b26c7d",
+      "lane": "national",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "e730b9c2c0d9953e44faa3bc",
+      "event": "Woman arrested in alleged investment scam",
+      "actor": "Delhi police and Manipur investigators",
+      "action_type": "Arrest and reported allegations",
+      "india_exposure": "Manipur investors",
+      "mechanism": "Proceedings could help identify asset-recovery routes",
+      "reason": "Substantial alleged exposure, with loss and group involvement unproven",
+      "evidence": [
+        "Woman Wanted In Manipur For Rs 400-Crore Investment Scam Arrested In Delhi",
+        "Investigations suggest the involvement of certain banned underground organisations in the operation of the Ponzi scheme; it is alleged that these groups received 'protection money' in exchange for providing cover."
+      ],
+      "decision": "eligible",
+      "lane": "national",
+      "materiality": 2,
+      "confidence": "medium"
+    },
+    {
+      "id": "c0cd926a6a4e86143c0192e2",
+      "event": "Delhi warm morning coincides with high AQI",
+      "actor": "Delhi weather and Sameer monitors",
+      "action_type": "Routine readings",
+      "india_exposure": "Delhi residents",
+      "mechanism": "Pollution levels affect day-to-day exposure",
+      "reason": "Different dated observation from the latest AQI report and no control measure",
+      "evidence": [
+        "Delhi sees warmest December morning since 2024, mercury touches 13 degrees Celsius",
+        "Delhi's air quality remained in the 'very poor' category, with an Air Quality Index of 344 recorded at 6 pm, according to the Sameer app."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "38ecabed0f063aa1a99e62af",
+      "event": "Goyal cites constructive US discussions",
+      "actor": "Piyush Goyal",
+      "action_type": "Negotiation commentary",
+      "india_exposure": "Indian exporters",
+      "mechanism": "A deal could shift market access",
+      "reason": "Same ministerial update without terms",
+      "evidence": [
+        "Piyush Goyal optimistic as India, US move closer to first tranche of bilateral trade agreement",
+        "Commerce and Industry Minister Piyush Goyal said good discussions were held during the recent visit of the US team on the agreement."
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "547aa28354c705563d171f05",
+      "event_key": "rss-event-547aa28354c705563d171f05",
+      "lane": "macro",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "245ecc1e5063ca037d73af62",
+      "event": "Lender’s IPO scheduled for December 10",
+      "actor": "Fibe",
+      "action_type": "Issue calendar",
+      "india_exposure": "Indian consumer lending fintech",
+      "mechanism": "IPO can change funding mix if completed",
+      "reason": "Concrete date is outside tomorrow and offer terms are absent",
+      "evidence": [
+        "Fibe Joins Year-End IPO Rush, Issue To Open On December 10",
+        "Lending tech startup Fibe, formerly known as EarlySalary, will open its IPO on Thursday (December 10), adding to a busy…"
+      ],
+      "decision": "eligible",
+      "lane": "tech",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "c451d27024ac8fd880bb5acf",
+      "event": "Suspect arrested in alleged rape",
+      "actor": "Goa police",
+      "action_type": "Police arrest",
+      "india_exposure": "Goa victim protection and prosecution",
+      "mechanism": "Arrest advances investigation",
+      "reason": "Individual case with no broader rule",
+      "evidence": [
+        "French teen raped in Goa; 35-year-old accused from Himachal arrested",
+        "The accused, identified as Rajeev Kapoor, allegedly befriended the girl during her visit and later contacted her through a social media account."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "de1c09bcc034f737a084dd3d",
+      "event": "Flipkart seeks approval to transfer NBFC unit to PhonePe",
+      "actor": "Flipkart, PhonePe and RBI",
+      "action_type": "Approval request",
+      "india_exposure": "Indian digital borrowers and regulated lenders",
+      "mechanism": "A transfer could place licensed lending inside the payments group",
+      "reason": "Specific regulatory request is a funding-model milestone even while pending",
+      "evidence": [
+        "Flipkart seeks RBI nod to hand its lending licence to PhonePe",
+        "Walmart-backed Flipkart has asked the RBI to approve transferring its NBFC lending unit to Walmart-controlled PhonePe,"
+      ],
+      "decision": "select",
+      "lane": "tech",
+      "materiality": 4,
+      "confidence": "high",
+      "event_key": "flipkart-phonepe-nbfc-transfer-rbi-request-december2026"
+    },
+    {
+      "id": "efe0784b1f775d64865cf117",
+      "event": "Delayed FY26 results show loss and payment strain",
+      "actor": "SpiceJet and auditor",
+      "action_type": "Reported earnings and audit concerns",
+      "india_exposure": "Indian airline customers and suppliers",
+      "mechanism": "Liquidity strains could disrupt payment and service recovery",
+      "reason": "Same results with a different operating detail",
+      "evidence": [
+        "SpiceJet's survival plans run into auditor doubts",
+        "The long-delayed earnings reported on Sunday showed India’s oldest low-cost airline lost 38 paise for every rupee of revenue it earned in the financial year 2026 and is struggling to pay employees, small vendors and aircraft owner"
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "3932a66523a6203f34140b80",
+      "event_key": "rss-event-3932a66523a6203f34140b80",
+      "lane": "macro",
+      "materiality": 4,
+      "confidence": "high"
+    },
+    {
+      "id": "b431c6f31e719983779ebf6c",
+      "event": "Murthy calls for AI businesses, reskilling and graduate hiring",
+      "actor": "N R Narayana Murthy",
+      "action_type": "Industry appeal",
+      "india_exposure": "Indian software employers and staff",
+      "mechanism": "Reskilling and entry-level hiring could change how firms deploy AI",
+      "reason": "No hiring commitment by a company or measured employment change",
+      "evidence": [
+        "Turn AI from job eliminator to job creator: Murthy to software firms",
+        "Infosys founder N R Narayana Murthy urged Indian software companies to build AI-driven businesses, reskill existing employees and continue hiring fresh engineering graduates"
+      ],
+      "decision": "reject",
+      "lane": "tech",
+      "materiality": 2,
+      "confidence": "high",
+      "event_key": "rss-event-b431c6f31e719983779ebf6c"
+    },
+    {
+      "id": "941fe2b072e5eda114ca3e4d",
+      "event": "PM defends delimitation package and applauds DMK support",
+      "actor": "Narendra Modi",
+      "action_type": "Political reaction",
+      "india_exposure": "Tamil Nadu constituencies",
+      "mechanism": "Party support may influence state debates",
+      "reason": "No completed ratification step or new legal protection",
+      "evidence": [
+        "‘National interest above ideology': Modi hails DMK's support for delimitation bill, slams Congress over ‘traitor’ remark",
+        "PM Modi stated that the delimitation bill will safeguards Tamil Nadu's political interests, while ensuring women's reservation."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high",
+      "event_key": "rss-event-941fe2b072e5eda114ca3e4d"
+    },
+    {
+      "id": "4553ab4ada1fd6a967282a11",
+      "event": "Goyal hopes for early first US tranche and cites Canada talks",
+      "actor": "Piyush Goyal",
+      "action_type": "Negotiation commentary",
+      "india_exposure": "Indian exporters",
+      "mechanism": "Trade terms could alter exporters’ access",
+      "reason": "US announcement overlaps fuller account; Canada meeting separately captured",
+      "evidence": [
+        "India hopes to seal first tranche of US trade deal soon, says Piyush Goyal",
+        "Commerce Minister Piyush Goyal said trade negotiations with Canada were progressing and expressed confidence in finalising the first tranche of the bilateral trade deal with the US"
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "547aa28354c705563d171f05",
+      "event_key": "rss-event-547aa28354c705563d171f05",
+      "lane": "macro",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "c42e8f54e3169b7dda4a23c2",
+      "event": "Evening briefing recaps Ladakh and opposition news",
+      "actor": "Hindustan Times",
+      "action_type": "News digest",
+      "india_exposure": "Domestic readers",
+      "mechanism": "Digest aggregates already reported events",
+      "reason": "No distinct development",
+      "evidence": [
+        "HT Evening News Brief December 6: Congress wins Ladakh council polls, INDIA bloc rift widens and more",
+        "Here's a quick recap of the day's top headlines from India, the world and the field of sports and entertainment."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 0,
+      "confidence": "high"
+    },
+    {
+      "id": "626e369fd773a8d64b029f69",
+      "event": "Madurai remarks target Congress over vote",
+      "actor": "Narendra Modi",
+      "action_type": "Political reaction",
+      "india_exposure": "Tamil Nadu political representation",
+      "mechanism": "Partisan interpretation affects debate over support",
+      "reason": "Same delimitation speech with no new legislative action",
+      "evidence": [
+        "‘Neither respects India’s faith nor Tamil culture’: PM Modi targets Congress over delimitation vote",
+        "Modi, clad in a white silk shirt and green silk dhoti soon, after arriving at Madurai airport left for Tirupparankundram Hill on an army helicopter"
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "941fe2b072e5eda114ca3e4d",
+      "event_key": "rss-event-941fe2b072e5eda114ca3e4d",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "547aa28354c705563d171f05",
+      "event": "Goyal says US negotiations continue and expects first tranche",
+      "actor": "Piyush Goyal and trade negotiators",
+      "action_type": "Ministerial expectation",
+      "india_exposure": "Indian and US trading businesses",
+      "mechanism": "Trade outcomes could shift tariff exposure",
+      "reason": "Prior edition covered completed round; no text, agreement or additional negotiation outcome",
+      "evidence": [
+        "India, US will soon finalise a good first tranche of trade pact: Goyal",
+        "Commerce and Industry Minister Piyush Goyal on Sunday said India and the US are engaged in discussions on the trade pact and expressed confidence that the two countries would soon finalise a good first tranche of the bilateral trade agreement (BTA). He said good discussions were held during the recent visit of the US team on the agreement. The discussions are going on continuously, the minister told reporters here. \"I am fully confident that, given the aspirations of the leaders of both nations --and considering the strong economic ties and the excellent relationship that exists between the US and India across various sectors, including technology, defence, and critical minerals -- we will soon finalise a good first-tranche bilateral trade agreement,\" Goyal said. These remarks are important as chief negotiators of the two countries held a three-day talk last week in New Delhi on the trade pact. After the meeting, the commerce ministry in a statement said that India and US official"
+      ],
+      "decision": "reject",
+      "lane": "macro",
+      "materiality": 3,
+      "confidence": "high",
+      "event_key": "rss-event-547aa28354c705563d171f05"
+    },
+    {
+      "id": "dcfbdef0106956df12c9b33a",
+      "event": "Three shares recommended",
+      "actor": "Kkunal Parar and Choice Broking",
+      "action_type": "Trading advice",
+      "india_exposure": "Indian equities traders",
+      "mechanism": "Targets shape proposed trades",
+      "reason": "No distinct business development",
+      "evidence": [
+        "Top stocks to buy: Kkunal Parar of Choice Broking recommends three shares for next week | Target, stop loss",
+        "Top stocks to buy: Kkunal V Parar, Vice-president of technical research and algo, Choice Broking has recommended three stocks to buy next week."
+      ],
+      "decision": "reject",
+      "lane": "macro",
+      "materiality": 0,
+      "confidence": "high"
+    },
+    {
+      "id": "b07e248e0d09e38d7496c2ae",
+      "event": "Feature documents helicopter motifs in mortuary carvings",
+      "actor": "Bastar residents",
+      "action_type": "Cultural reporting",
+      "india_exposure": "Bastar communities",
+      "mechanism": "Motifs preserve local memories",
+      "reason": "No fresh governance or economic decision",
+      "evidence": [
+        "Helicopter carvings mark Bastar’s decades-old tradition of honouring the dead",
+        "Local residents trace the tradition to the time when villagers first saw helicopters flying over the forested region"
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "e71882c3f26aad1e28fc04da",
+      "event": "Goyal expresses optimism on US tranche and cites Canada links",
+      "actor": "Piyush Goyal",
+      "action_type": "Negotiation commentary",
+      "india_exposure": "Indian exporters and farmers",
+      "mechanism": "Negotiated terms could change trade access",
+      "reason": "Same US statement and no dated Canada trip or concluded pact",
+      "evidence": [
+        "Will soon finalise good, first tranche of India-US bilateral trade pact: Piyush Goyal",
+        "Commerce and Industry Minister Piyush Goyal confirmed ongoing bilateral trade agreement discussions between India and the US. The talks focus on finalising a first tranche agreement reflecting strong economic ties. Additionally, India is negotiating a free trade agreement with Canada to protect farmers and other sectors. Prime Minister Narendra Modi will visit Canada soon for further discussions on these agreements."
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "547aa28354c705563d171f05",
+      "event_key": "rss-event-547aa28354c705563d171f05",
+      "lane": "macro",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "4568d4cc658b8000dac3397f",
+      "event": "Karanja acquisition paired with expansion ambition",
+      "actor": "Adani Ports",
+      "action_type": "Completed acquisition and capex plan",
+      "india_exposure": "Mumbai harbour cargo operators",
+      "mechanism": "Expansion could lift capacity and affect route choice",
+      "reason": "Same closure and capex as fuller insolvency account",
+      "evidence": [
+        "Adani Ports acquires Karanja Terminal for ₹682 crore after NCLT approval",
+        "Adani Ports plans to invest over ₹2,000 crore over 10 years to double Karanja Terminal's cargo handling capacity to 10 million tonnes and expand its presence in Mumbai harbour"
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "544a9c551888995341079ed9",
+      "event_key": "adani-ports-karanja-insolvency-acquisition-december2026",
+      "lane": "macro",
+      "materiality": 4,
+      "confidence": "high"
+    },
+    {
+      "id": "836e0f023cf1b420a11472e2",
+      "event": "Moitra responds to Azad’s defamation filings",
+      "actor": "Mahua Moitra and Kirti Azad",
+      "action_type": "Response to litigation",
+      "india_exposure": "Parliamentarians in dispute",
+      "mechanism": "Litigation could decide damages or injunction",
+      "reason": "Same vote-related litigation thread without case outcome",
+      "evidence": [
+        "Mahua Moitra hits back at Kirti Azad over defamation suit, says 'reputation belongs to those who stand straight'",
+        "Azad had approached the courts with a criminal defamation plea and a civil suit seeking damages and an injunction over alleged traitor remarks made by Moitra."
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "03f8e6022ef15c262cea03c7",
+      "event_key": "rss-event-03f8e6022ef15c262cea03c7",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "8ebeca44479e2fa321b26c7d",
+      "event": "Congress secures five hill councils in reported tally",
+      "actor": "Ladakh hill councils and contesting parties",
+      "action_type": "Election outcome",
+      "india_exposure": "Local government in Ladakh",
+      "mechanism": "Council control may influence local development budgets",
+      "reason": "Tangible local representation change, with national policy impact yet unclear",
+      "evidence": [
+        "Congress sweeps 1st Ladakh hill panel polls with 50 seats, BJP 3rd with 20",
+        "The Congress has won the Leh, Nubra, Changthang, Sham and Drass hill councils. The BJP has secured Zanskar."
+      ],
+      "decision": "eligible",
+      "lane": "national",
+      "materiality": 3,
+      "confidence": "high",
+      "event_key": "rss-event-8ebeca44479e2fa321b26c7d"
+    },
+    {
+      "id": "bce7bf9330ff815ec8f4f27d",
+      "event": "Murthy says AI is replacing routine software work",
+      "actor": "N R Narayana Murthy",
+      "action_type": "Attributed industry view",
+      "india_exposure": "Indian IT workforce",
+      "mechanism": "Automation can shift demand away from routine tasks",
+      "reason": "Supports context for same appeal without employer data",
+      "evidence": [
+        "‘Turn AI from a job eliminator into a job creator’: Narayana Murthy's message to India's IT industry",
+        "Murthy highlighted how AI was increasingly replacing routine coding, testing and documentation tasks that have traditionally formed a significant part of the software industry's workforce model."
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "b431c6f31e719983779ebf6c",
+      "event_key": "rss-event-b431c6f31e719983779ebf6c",
+      "lane": "tech",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "e38e5c9a02ee2a142c23c338",
+      "event": "OYO parent eyes valuation for IPO",
+      "actor": "PRISM and PTI sources",
+      "action_type": "Reported valuation target",
+      "india_exposure": "Indian travel tech and equity issuance",
+      "mechanism": "Offer valuation would affect terms for public investors",
+      "reason": "Specific enterprise value but sources describe ambition rather than signed terms",
+      "evidence": [
+        "OYO parent PRISM eyes enterprise value of Rs 27,000 Cr for IPO: Sources",
+        "The enterprise value is about 9 times the Rs 3,000 crore EBITDA the company expects to deliver in the current financial year, and about 10 times the Rs 2,594 crore EBITDA it reported for FY26, sources told PTI."
+      ],
+      "decision": "eligible",
+      "lane": "tech",
+      "materiality": 3,
+      "confidence": "medium"
+    },
+    {
+      "id": "c11e0e8a6941202d7ae26df3",
+      "event": "Police make additional arrests in extortion case",
+      "actor": "Dehradun police",
+      "action_type": "Arrest update",
+      "india_exposure": "Dehradun victims",
+      "mechanism": "Investigation targets an alleged network",
+      "reason": "No verified systemic or policy finding",
+      "evidence": [
+        "Driver, among 2 held in ₹5 crore extortion plot using Bishnoi gang’s name: Dehradun police",
+        "The arrest comes after police nabbed Saharanpur resident Lalit Kumar Saini on Friday, following raids across western Uttar Pradesh and Delhi"
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "5cbab4d6096edfeb93cb2459",
+      "event": "December 8–9 FOMC meeting named as bullion driver",
+      "actor": "US Federal Reserve",
+      "action_type": "Dated policy meeting preview",
+      "india_exposure": "Indian bullion investors and import costs",
+      "mechanism": "Dollar and yield response can influence local bullion pricing",
+      "reason": "Meeting begins tomorrow; decision timing is distinct and no rate move assumed",
+      "evidence": [
+        "Gold price prediction: How Fed rate hike will affect gold rates in India? Impact on yellow metal decoded here",
+        "Gold price prediction for December 2026: Investors are now turning their attention to the US Federal Reserve's December 8-9 policy meeting, which could determine the next major direction for bullion prices."
+      ],
+      "decision": "eligible",
+      "lane": "macro",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "a0c8d574e40d736455cfcb0e",
+      "event": "DGTR recommends duties on two Chinese imports",
+      "actor": "Directorate General of Trade Remedies",
+      "action_type": "Recommendation",
+      "india_exposure": "Indian rubber and paper producers and users",
+      "mechanism": "Duties could increase landed input prices and protect local producers",
+      "reason": "Bounded proposal with duration and products, awaiting final action",
+      "evidence": [
+        "DGTR proposes five-year anti-dumping duty on two Chinese products",
+        "The Directorate General of Trade Remedies has recommended five-year anti-dumping duties on imports of halo isobutene-isoprene rubber and sublimation paper to protect local industry"
+      ],
+      "decision": "eligible",
+      "lane": "macro",
+      "materiality": 4,
+      "confidence": "high"
+    },
+    {
+      "id": "12cdc81be01d322845f5d817",
+      "event": "Goa startup-city effort stalls during land search",
+      "actor": "Nikhil Kamath and Srinivasan",
+      "action_type": "Reported project delay",
+      "india_exposure": "Goa startup infrastructure",
+      "mechanism": "Land availability constrains project execution",
+      "reason": "No site identified or planning approval announced",
+      "evidence": [
+        "Nikhil Kamath's Goa startup city plan stalled after an 18-month land hunt. Can GIFT City help India build its own Dubai?",
+        "By highlighting Dubai and GIFT City, Srinivasan suggested that India could create more cities capable of attracting global talent, investment and economic activity."
+      ],
+      "decision": "eligible",
+      "lane": "macro",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "a299f46ea419c072c2d799fc",
+      "event": "Greaves developed and patented a rare-earth-free motor and targets a launch",
+      "actor": "Greaves Electric Mobility",
+      "action_type": "Development and prospective launch",
+      "india_exposure": "Indian electric two-wheeler makers and buyers",
+      "mechanism": "Substitution can lessen dependence on rare-earth motor inputs",
+      "reason": "Concrete patent and product timetable connect design to supply exposure",
+      "evidence": [
+        "Greaves to launch rare-earth-free electric two-wheeler within four months",
+        "Greaves Electric Mobility has developed and patented a rare-earth-free motor and is targeting a double-digit share of the electric two-wheeler market in two to three years"
+      ],
+      "decision": "select",
+      "lane": "tech",
+      "materiality": 4,
+      "confidence": "high",
+      "event_key": "greaves-rare-earth-free-ev-motor-patent-launch-plan-december2026"
+    },
+    {
+      "id": "81147c24bcc1daa1682225c9",
+      "event": "First Chhattisgarh shipment heads to Germany",
+      "actor": "Indian organic chamomile exporters",
+      "action_type": "Completed export shipment and price expectation",
+      "india_exposure": "Chhattisgarh organic growers",
+      "mechanism": "Premium export access could change crop returns if repeat orders follow",
+      "reason": "Measured initial shipment is meaningful but limited in scale",
+      "evidence": [
+        "India ships first consignment of organic chamomile flowers to Germany",
+        "The consignment of 910 kg of certified organic chamomile flowers from Chhattisgarh is expected to fetch over 70 per cent higher price realisation than conventional flowers"
+      ],
+      "decision": "eligible",
+      "lane": "macro",
+      "materiality": 3,
+      "confidence": "high",
+      "event_key": "rss-event-81147c24bcc1daa1682225c9"
+    },
+    {
+      "id": "2804bfc6b41e656613e18348",
+      "event": "CM alleges campaign to belittle CPI(M)",
+      "actor": "Pinarayi Vijayan",
+      "action_type": "Political accusation",
+      "india_exposure": "CPI(M) leadership",
+      "mechanism": "Claim may affect party discourse",
+      "reason": "No evidence of a new formal finding or policy action",
+      "evidence": [
+        "False propaganda against CPI(M) leaders aimed at publicly belittling party: Pinarayi Vijayan",
+        "False propaganda against CPI(M) leaders aimed at publicly belittling party: Pinarayi Vijayan"
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "26a214ab93ae6d626cca57a7",
+      "event": "Summit begins December 7 and reports policies and parks pitch",
+      "actor": "Telangana investment summit organisers",
+      "action_type": "Scheduled summit and promotion",
+      "india_exposure": "Telangana industrial investors",
+      "mechanism": "Policies and park availability could influence site selection",
+      "reason": "Dates are established, individual investment commitments are unspecified",
+      "evidence": [
+        "13 policies, 51 industrial parks: T'gana rolls out red carpet for investors",
+        "The three-day Invest Telangana Global Summit, beginning on December 7 at Bharat Future City, is expected to attract 4,000 delegates and feature nearly 127 sessions"
+      ],
+      "decision": "eligible",
+      "lane": "macro",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "a9735ca61d38e0886fb2a3db",
+      "event": "Core team formed for potential IPO by August 2027",
+      "actor": "Tata Sons",
+      "action_type": "Preparatory step and target",
+      "india_exposure": "Indian diversified holding company capital markets",
+      "mechanism": "A dedicated team can advance listing work while litigation complicates timing",
+      "reason": "Specific fresh preparation beyond earlier board backing, but no filed offer or fixed launch",
+      "evidence": [
+        "Tata Sons prepares for IPO by August 2027, but Tata Trusts dispute could delay India's potential stock market listing",
+        "Tata Sons has formed a core team to prepare for a potential IPO by August 2027, with valuation discussions underway. However, opposition from Tata Trusts and pending court proceedings could delay the listing."
+      ],
+      "decision": "eligible",
+      "lane": "macro",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "33f2a5801b61c66ddde3a243",
+      "event": "Officials mark Ambedkar remembrance",
+      "actor": "President Murmu and parliamentary leaders",
+      "action_type": "Commemoration",
+      "india_exposure": "Parliament and public participants",
+      "mechanism": "Ceremony honours public legacy",
+      "reason": "No institutional decision or expenditure",
+      "evidence": [
+        "President Murmu, LS Speaker, Rahul Gandhi among others pay tributes to Ambedkar",
+        "President Murmu and other leaders paid tribute to Dr BR Ambedkar at Parliament on Mahaparinirvan Diwas, joined by officials, monks and visitors."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 0,
+      "confidence": "high",
+      "event_key": "rss-event-33f2a5801b61c66ddde3a243"
+    },
+    {
+      "id": "42dfface6ea6e91496f3f3ce",
+      "event": "Shorts reportedly profit after selloff",
+      "actor": "Short sellers in UK homebuilders",
+      "action_type": "Trading recap",
+      "india_exposure": "No Indian exposure linked",
+      "mechanism": "Falling prices reward short positions",
+      "reason": "Foreign trading outcome only",
+      "evidence": [
+        "UK Homebuilder Selloff Nets Short Sellers £192 Million in a Week",
+        "Short sellers profited from a rout in UK homebuilders last week, as a series of company warnings and mounting concerns over the housing market weighed on the sector."
+      ],
+      "decision": "reject",
+      "lane": "out-of-scope",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "f469f800a056485596b7232d",
+      "event": "Operator plans 400-bed Faridabad expansion",
+      "actor": "Sarvodaya Healthcare and Rakesh Gupta",
+      "action_type": "Capital project plan",
+      "india_exposure": "Delhi-NCR tertiary and paediatric patients",
+      "mechanism": "Additional specialised beds could expand local treatment capacity",
+      "reason": "Defined project size and timeline, with opening still prospective",
+      "evidence": [
+        "Sarvodaya Healthcare to invest up to ₹350 cr in 400-bed Faridabad hospital",
+        "Sarvodaya Healthcare will set up a 400-bed hospital adjacent to its existing facility in Faridabad at an investment of up to Rs 350 crore, Chairman Rakesh Gupta has said. The facility should be ready in the next 2.5-3 years, Gupta told PTI in an interview. The upcoming facility will house centres of excellence in orthopaedics, neurosciences and gastroenterology, as well as a dedicated paediatric hospital, Gupta said. With ongoing and planned expansions, the group aims to scale its total bed capacity to roughly 1,600 beds, he said. \"The expansion reflects our commitment to strengthening specialised healthcare infrastructure and addressing the growing need for advanced medical services in the region,\" Amit Aggarwal, Director at Sarvodaya Healthcare, said. Highlighting a \"vacuum\" in specialised child care in Delhi-NCR, the chairman said the hospital aims to bridge the gap in paediatric intensive care, orthopaedics, oncology, neurology and gastroenterology, even if margins are lower i"
+      ],
+      "decision": "eligible",
+      "lane": "macro",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "3d79b3be68cd08b48e258cc6",
+      "event": "Nvidia co-founder’s historic sale given counterfactual value",
+      "actor": "Curtis Priem",
+      "action_type": "Retrospective estimate",
+      "india_exposure": "No India business identified",
+      "mechanism": "The estimate depends on retaining shares through growth",
+      "reason": "No current ownership or company decision",
+      "evidence": [
+        "Nvidia made Jensen Huang a billionaire, but co-founder Curtis Priem missed a $450 billion fortune: Here's what happened",
+        "Nvidia co-founder Curtis Priem sold his remaining shares in 2006, well before the company’s AI-fueled rise. Though his stake might now be worth an estimated $450 billion, Priem said he could not predict the future. He has donated hundreds of millions of dollars to Rensselaer Polytechnic Institute."
+      ],
+      "decision": "reject",
+      "lane": "out-of-scope",
+      "materiality": 0,
+      "confidence": "high"
+    },
+    {
+      "id": "8cb329a836f7d1b2f895d602",
+      "event": "SAIL projects headcount near 26000 by end-2031 alongside capacity growth",
+      "actor": "SAIL and Ashok Kumar Panda",
+      "action_type": "Management forecast and capacity target",
+      "india_exposure": "State steel workforce and suppliers",
+      "mechanism": "Retirement and voluntary exits could change output per employee as capacity rises",
+      "reason": "Quantified operating shift with actual Q2 headcount and future assumptions clearly separated",
+      "evidence": [
+        "SAIL Chairman expects employee count to halve by 2031 amid expansion plans",
+        "State-owned Steel Authority of India Ltd (SAIL) projects its total headcount to decline by approximately 50 per cent to 26,000 by the end of 2031, according to a top company official. The reduction is driven by an ageing workforce, normal superannuations, and voluntary retirement schemes (VRS), resulting in 3,000 to 5,000 annual exits, even as the company targets a capacity expansion to 35 million tonnes per annum under the National Steel Policy 2017. The state-run steelmaker's employee strength, which stood at 49,752 at the end of the last financial year, has already slipped to 48,000 in the second quarter of the current fiscal year and is projected to decline further to 46,000 by March 2027, SAIL Chairman Ashok Kumar Panda said. The maharatna PSU is seeing 3,000 to 5,000 exits annually due to an ageing workforce, the top official shared in a post-earnings call for Q2 FY27. \"That is because superannuations are taking place right now, and of course, the VRS (Voluntary Retirement .."
+      ],
+      "decision": "eligible",
+      "lane": "macro",
+      "materiality": 4,
+      "confidence": "high"
+    },
+    {
+      "id": "f3c060973bcdc73b5400d823",
+      "event": "Government year-end slides restate GDP and other milestones",
+      "actor": "Narendra Modi",
+      "action_type": "Communications recap",
+      "india_exposure": "Indian economy and citizens",
+      "mechanism": "The recap reflects chosen policy messaging",
+      "reason": "No additional statistical release or implementation evidence",
+      "evidence": [
+        "PM Modi’s ‘2026 Wrapped’ features 7.9% GDP growth, women empowerment, clean energy",
+        "The slides describe India's favourite ‘genre’ as growth, highlight a 7.9% GDP expansion, and list the India-EU trade agreement."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "b60b25f56f950f9d6c56d1fd",
+      "event": "Advanced AI consultation paper delayed",
+      "actor": "MeitY",
+      "action_type": "Reported policy delay",
+      "india_exposure": "Indian AI developers and other consultees",
+      "mechanism": "Deferral prolongs uncertainty over the consultation scope",
+      "reason": "Material policy timing but no original or revised date supplied",
+      "evidence": [
+        "MeitY cites developments in advanced AI models as consultation paper delayed",
+        "The delay comes amid global concerns over AI and encryption."
+      ],
+      "decision": "eligible",
+      "lane": "tech",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "b8eeb906ae72d1bd7f9e2a97",
+      "event": "Indian market outlook focuses on 2027 Fed guidance",
+      "actor": "Market commentators and US Fed",
+      "action_type": "Market preview",
+      "india_exposure": "Indian equities and foreign flows",
+      "mechanism": "Expected US rate trajectory may affect risk appetite",
+      "reason": "Opinion without new policy decision or market-structure change",
+      "evidence": [
+        "How Fed rate hike will affect Indian stock market? Impact on Sensex, Nifty decoded here",
+        "US Fed meeting December 2026: Markets are anticipating a rate hike, but the Fed's economic projections and guidance on the interest rate trajectory for 2027 will be more important."
+      ],
+      "decision": "reject",
+      "lane": "macro",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "ad3e8b27b93106b02f42b291",
+      "event": "Leaders visit Sharad Pawar in hospital",
+      "actor": "Devendra Fadnavis and Nishikant Dubey",
+      "action_type": "Personal visit",
+      "india_exposure": "Maharashtra politicians",
+      "mechanism": "Visit establishes contact alone",
+      "reason": "No official business documented",
+      "evidence": [
+        "Maharashtra CM Devendra Fadnavis, BJP leader Nishikant Dubey visit Sharad Pawar at Mumbai hospital",
+        "Maharashtra chief minister Devendra Fadnavis and BJP leader Nishikant Dubey met Sharad Pawar at Breach Candy Hospital in Mumbai."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 0,
+      "confidence": "high",
+      "event_key": "rss-event-ad3e8b27b93106b02f42b291"
+    },
+    {
+      "id": "ab6a5be421bfdb719b027487",
+      "event": "Madurai temple visit draws demonstrations",
+      "actor": "Narendra Modi and protesters",
+      "action_type": "Political and public reaction",
+      "india_exposure": "Madurai groups and worshippers",
+      "mechanism": "Protest reflects tension around the visit",
+      "reason": "Same visit without a fresh judicial outcome",
+      "evidence": [
+        "PM Modi’s Tirupparankundram visit on Babri Masjid demolition anniversary draws criticism",
+        "Activists from various political outfits staged demonstrations in Madurai with placards urging leaders not to use a place of worship for political mileage"
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "d1ff20842a8f3cdf058c2b07",
+      "event_key": "rss-event-d1ff20842a8f3cdf058c2b07",
+      "lane": "national",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "4d28e8ec07d24b3b9da5db58",
+      "event": "PM pays tribute at Deepam pillar",
+      "actor": "Narendra Modi",
+      "action_type": "Visit update",
+      "india_exposure": "Madurai temple dispute",
+      "mechanism": "Visibility increases around pending case",
+      "reason": "Same visit with no material legal step",
+      "evidence": [
+        "PM Modi Madurai visit highlights: Modi slams ‘conspiracy’ to disrupt Karthigai Deepam lighting at Thiruparankundram hill",
+        "PM Modi Madurai visit highlights: Prime Minister Narendra Modi on Sunday showered flower petals from a helicopter on the stone pillar atop Thiruparankundram Hill, where the Karthigai Deepam lamp was lit days ago following a Supreme Court order."
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "d1ff20842a8f3cdf058c2b07",
+      "event_key": "rss-event-d1ff20842a8f3cdf058c2b07",
+      "lane": "national",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "d4c9f6a55fd2ae9733181760",
+      "event": "NCW chief asks media to profile grassroots work",
+      "actor": "National Commission for Women chief",
+      "action_type": "Public appeal",
+      "india_exposure": "Indian women in local politics",
+      "mechanism": "Coverage can raise awareness of potential candidates",
+      "reason": "No programme, funding or mandatory requirement",
+      "evidence": [
+        "NCW chief asks media to spotlight grassroots work of women ahead of quota rollout",
+        "NCW chief asks media to spotlight grassroots work of women ahead of quota rollout"
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "e06117423d10ab06247a24eb",
+      "event": "FSIB opens LIC managing director applications",
+      "actor": "Financial Services Institutions Bureau",
+      "action_type": "Recruitment notice",
+      "india_exposure": "LIC leadership and eligible insurance executives",
+      "mechanism": "Appointment could affect succession planning",
+      "reason": "Concrete opening, application deadline falls on December 28",
+      "evidence": [
+        "FSIB invites applications for LIC MD position, deadline December 28",
+        "FSIB, the headhunter for directors of state-owned banks and financial institutions, has invited applications for the post of Managing Director of Life Insurance Corporation of India (LIC). The vacancy for the LIC Managing Director (MD) position was created following the resignation of Dinesh Pant in September. He took voluntary retirement after his appointment as a whole-time member (Actuary) at the Insurance Regulatory and Development Authority of India (Irdai). Currently, apart from MD and CEO R Doraiswamy, the insurer has two MDs - Ratnakar Patnaik and R Chander. As per the public notice issued by FSIB, applicants must have a minimum of 21 years of experience, with at least 15 years of experience in the life insurance sector for internal candidates. The period of appointment would be 5 years or the date of superannuation, whichever is earlier, it said. The last date for submitting the completed online application is December 28, 2026. The MD will be eligible for a fresh tenur"
+      ],
+      "decision": "eligible",
+      "lane": "macro",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "53bd657b4d2046e7c22d1c50",
+      "event": "Officials continue search for escaped tiger",
+      "actor": "Vandalur forest officials",
+      "action_type": "Ongoing search",
+      "india_exposure": "Zoo workers and visitors",
+      "mechanism": "Search affects site access and protection",
+      "reason": "Search update with no confirmed recovery",
+      "evidence": [
+        "‘Will capture escaped tiger today’: Forest officials intensify search at Vandalur Zoo",
+        "The search and monitoring operation continued through late Saturday night into Sunday."
+      ],
+      "decision": "eligible",
+      "lane": "national",
+      "materiality": 2,
+      "confidence": "high",
+      "event_key": "rss-event-53bd657b4d2046e7c22d1c50"
+    },
+    {
+      "id": "2df9b3fdda36ca74fb3d506b",
+      "event": "Bengaluru festival photo feature published",
+      "actor": "Echoes of Earth organisers",
+      "action_type": "Culture feature",
+      "india_exposure": "Festival participants and artists",
+      "mechanism": "Event showcases creative work",
+      "reason": "No disclosed investment or policy event",
+      "evidence": [
+        "Design, music, sustainability: Arteries of Life festival kicks off in Bengaluru",
+        "In this photo essay, we feature highlights from the current edition of the Echoes of Earth music festival series, along with founder insights."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 0,
+      "confidence": "high"
+    },
+    {
+      "id": "c7d4d79f04ca78219951a575",
+      "event": "Three shares recommended with positive outlook",
+      "actor": "Ganesh Dongre and Anand Rathi",
+      "action_type": "Trading advice",
+      "india_exposure": "Indian equity traders",
+      "mechanism": "Stock selection supports proposed positions",
+      "reason": "No operational milestone",
+      "evidence": [
+        "Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends Havells India, DLF, HDFC Bank shares | Target, stop-loss",
+        "Stock market prediction: Overall, outlook for the Indian stock market is positive, says Ganesh Dongre of Anand Rathi"
+      ],
+      "decision": "reject",
+      "lane": "macro",
+      "materiality": 0,
+      "confidence": "high"
+    },
+    {
+      "id": "02f3cc3fe1b86cd621b7bcb9",
+      "event": "NCP(SP) absent from opposition meeting",
+      "actor": "NCP(SP) and Maharashtra opposition",
+      "action_type": "Political coordination dispute",
+      "india_exposure": "Maharashtra opposition members",
+      "mechanism": "Cross-voting weakens coordination",
+      "reason": "State-level instance of the same wider winter-session rift",
+      "evidence": [
+        "NCP(SP) skips opposition meet ahead of Maharashtra House session as rift deepens",
+        "Seven of the NCP (SP)'s 8 Lok Sabha MPs backed the delimitation bill, prompting Congress leaders to question the party's commitment to the Opposition alliance."
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "0025690c98bcf84e677c8b65",
+      "event_key": "rss-event-0025690c98bcf84e677c8b65",
+      "lane": "national",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "cc9d148fe02b446699ccf843",
+      "event": "Subsidiary IPO resized after undersubscription",
+      "actor": "Brainbees and Swara Baby Products",
+      "action_type": "Filed offering revision",
+      "india_exposure": "Indian baby-products group investors",
+      "mechanism": "Reduced proceeds can change financing expectations",
+      "reason": "Same revision with detailed terms in representative",
+      "evidence": [
+        "FirstCry parent cuts Swara Baby Products' IPO size to Rs 632 cr from Rs 800 Cr",
+        "Brainbees Solutions Ltd, the parent company of FirstCry, has reduced the initial public offering (IPO) size of its subsidiary Swara Baby Products to Rs 631.69 crore from the proposed Rs 800 crore after the issue received 66 per cent subscription on the final day."
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "60c96b4128e8e4e0aef0809b",
+      "event_key": "rss-event-60c96b4128e8e4e0aef0809b",
+      "lane": "macro",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "0c9c81d7ecf14a2c9daf4ab2",
+      "event": "Court stays affidavit order in default case",
+      "actor": "Supreme Court and HDB Financial Services",
+      "action_type": "Interim stay",
+      "india_exposure": "HDB and parties to the loan case",
+      "mechanism": "Stay pauses a procedural requirement",
+      "reason": "No general rule or loan liability determination in RSS",
+      "evidence": [
+        "SC stays order directing MD of HDB Financial Services Ltd to file affidavit in loan default case",
+        "SC stays order directing MD of HDB Financial Services Ltd to file affidavit in loan default case"
+      ],
+      "decision": "eligible",
+      "lane": "national",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "28e0caa24997f361d6736611",
+      "event": "Karanja acquired and capex planned",
+      "actor": "Adani Ports",
+      "action_type": "Completed acquisition and investment plan",
+      "india_exposure": "Mumbai region freight operators",
+      "mechanism": "Additional throughput could attract traffic",
+      "reason": "Same terminal transaction with no separate project approval",
+      "evidence": [
+        "Adani Ports acquires Karanja Terminal for Rs 682 cr, plans Rs 2,000 Cr expansion near Mumbai",
+        "The investment will double its cargo-handling capacity and strengthen its presence in the strategically important Mumbai harbour region."
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "544a9c551888995341079ed9",
+      "event_key": "adani-ports-karanja-insolvency-acquisition-december2026",
+      "lane": "macro",
+      "materiality": 4,
+      "confidence": "high"
+    },
+    {
+      "id": "0025690c98bcf84e677c8b65",
+      "event": "Bloc excludes parties from winter-session planning",
+      "actor": "INDIA bloc, RJD and NCP(SP)",
+      "action_type": "Political coordination change",
+      "india_exposure": "Opposition parties in Parliament",
+      "mechanism": "Exclusion can impair coordination on legislation",
+      "reason": "Party-management event without new parliamentary outcome",
+      "evidence": [
+        "INDIA bloc excludes RJD, NCP(SP) from Winter Session planning after delimitation vote",
+        "The INDIA leaders, according to a senior Congress leader, are clear that there is little scope of doing business with the RJD and NCP(SP)."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 2,
+      "confidence": "high",
+      "event_key": "rss-event-0025690c98bcf84e677c8b65"
+    },
+    {
+      "id": "539b1a087696389ee67b3fda",
+      "event": "Stock comparison includes Raymond revenue figure",
+      "actor": "Defence-stock analysts",
+      "action_type": "Trading advice with operating comparison",
+      "india_exposure": "Indian speciality manufacturing investors",
+      "mechanism": "Reported income helps compare company scale",
+      "reason": "No underlying new order or earnings release anchored by the excerpt",
+      "evidence": [
+        "Raymond vs Azad Engineering vs PTC Industries: Which is a better defence stock to buy? Experts' views, target, stoploss",
+        "Raymond vs Azad Engineering vs PTC Industries: Raymonds' H-1FY27 income of ₹1,311 crore is more than Azad’s and PTC’s combined H-1 income in the financial year 2026-27"
+      ],
+      "decision": "reject",
+      "lane": "macro",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "4baceeb0f7481480cfd2623b",
+      "event": "Stock comparison reports December 4 moves",
+      "actor": "Market analysts and named AI firms",
+      "action_type": "Trading advice",
+      "india_exposure": "India business exposure absent",
+      "mechanism": "Equity moves reflect market repricing",
+      "reason": "No distinct corporate action and excerpt gives no India channel",
+      "evidence": [
+        "Anthropic vs NVIDIA: Which stock to buy amid AI warnings? Experts' views, target price, stop-loss",
+        "Anthropic vs NVIDIA: NVIDIA shares plunged 7.81% to close at $138.81, taking its market capitalisation to around $3.35 trillion on December 4. Meanwhile, Anthropic shares gained 4.10% to close at $126, valuing the company at approximately $1.68 trillion."
+      ],
+      "decision": "reject",
+      "lane": "out-of-scope",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "652e08692b66996d8316e9e2",
+      "event": "Adviser calls for commercial EV roadmap",
+      "actor": "Principal Scientific Adviser",
+      "action_type": "Policy advocacy",
+      "india_exposure": "Indian fleet operators and manufacturers",
+      "mechanism": "A roadmap could clarify investment conditions",
+      "reason": "No draft, deadline or adopted policy",
+      "evidence": [
+        "India needs long-term roadmap to accelerate commercial EVs: Principal Scientific Advisor",
+        "India needs long-term roadmap to accelerate commercial EVs: Principal Scientific Advisor"
+      ],
+      "decision": "reject",
+      "lane": "macro",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "60c96b4128e8e4e0aef0809b",
+      "event": "Swara files smaller IPO after 66 percent subscription",
+      "actor": "Brainbees Solutions and Swara Baby Products",
+      "action_type": "Filed revision",
+      "india_exposure": "Indian primary market and issuer",
+      "mechanism": "Lower fresh issue and sale components change funding and exit proceeds",
+      "reason": "Specific repricing of deal size has evidence but smaller scale than selected stories",
+      "evidence": [
+        "FirstCry parent cuts Swara Baby Products' IPO size to ₹632 cr from ₹800 cr",
+        "Brainbees Solutions Ltd, the parent company of FirstCry, has reduced the initial public offering (IPO) size of its subsidiary Swara Baby Products to Rs 631.69 crore from the proposed Rs 800 crore after the issue received 66 per cent subscription on the final day. In a regulatory filing on Sunday, Brainbees Solutions said Swara Baby Products has filed its prospectus dated December 5 with the Registrar of Companies, Gwalior, Madhya Pradesh, following the revision in the issue size. The IPO, which was open for subscription from December 2 to December 4, received 66 per cent subscription at the close of bidding. The issue, which had a price band of Rs 105-111 per share, will now comprise a fresh issue of 4.05 crore equity shares aggregating to Rs 450 crore and an offer for sale (OFS) of 1.63 crore shares worth Rs 181.69 crore. Earlier, the company had proposed a fresh issue of up to Rs 500 crore and an OFS of up to Rs 300 crore. \"We further wish to inform that the size of the IPO has"
+      ],
+      "decision": "eligible",
+      "lane": "macro",
+      "materiality": 3,
+      "confidence": "high",
+      "event_key": "rss-event-60c96b4128e8e4e0aef0809b"
+    },
+    {
+      "id": "99fc4a342ae73367fb4ad655",
+      "event": "FY26 loss paired with negative net worth and current funding gap",
+      "actor": "SpiceJet and auditor",
+      "action_type": "Earnings and audit concern",
+      "india_exposure": "Indian domestic aviation and creditors",
+      "mechanism": "Liquidity gap limits ability to fund routine operations",
+      "reason": "Same annual results with additional balance sheet context",
+      "evidence": [
+        "SpiceJet posts ₹1,843 cr FY26 loss; auditor flags funding uncertainty",
+        "As of March 31, 2026, SpiceJet had a negative net worth of ₹675 crore, while its current liabilities exceeded its current assets by ₹5,007 crore"
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "3932a66523a6203f34140b80",
+      "event_key": "rss-event-3932a66523a6203f34140b80",
+      "lane": "macro",
+      "materiality": 4,
+      "confidence": "high"
+    },
+    {
+      "id": "ba6fd386ff55a480cc36a393",
+      "event": "Murder probe concerns woman from Gujarat found in London",
+      "actor": "UK detectives",
+      "action_type": "Individual investigation",
+      "india_exposure": "Indian diaspora family",
+      "mechanism": "Investigation may determine circumstances and accountability",
+      "reason": "No immigration or law-enforcement policy change",
+      "evidence": [
+        "Indian woman found buried in London months after arriving from Gujarat; murder probe underway",
+        "A dog walker discovered her body at Newton Farm Ecology Park in Rayners Lane on November 5. Detectives believe she died sometime in September."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "9cbf9d9867a243236ea73376",
+      "event": "Chief minister visits Pawar amid alliance dispute",
+      "actor": "Devendra Fadnavis and Sharad Pawar",
+      "action_type": "Personal visit",
+      "india_exposure": "Maharashtra political leaders",
+      "mechanism": "Meeting alone leaves coalition alignment unresolved",
+      "reason": "Same hospital visit without agreed political move",
+      "evidence": [
+        "CM Fadnavis meets Sharad Pawar, Supriya Sule days after NCP(SP)'s delimitation support in House",
+        "The NCP(SP)'s support for the Centre had caused a rift with its allies in the Maha Vikas Aghadi (MVA) – the Congress and Shiv Sena (UBT)."
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "ad3e8b27b93106b02f42b291",
+      "event_key": "rss-event-ad3e8b27b93106b02f42b291",
+      "lane": "national",
+      "materiality": 0,
+      "confidence": "high"
+    },
+    {
+      "id": "9e9cdaea297ef7fe192eb714",
+      "event": "Reports exact Karanja price and planned doubling",
+      "actor": "Adani Ports",
+      "action_type": "Completed acquisition and capex plan",
+      "india_exposure": "Mumbai harbour freight",
+      "mechanism": "Doubling could increase capacity near established gateways",
+      "reason": "Same transaction with no new approval",
+      "evidence": [
+        "Adani Ports acquires Karanja Terminal for ₹682 crore; plans ₹2,000-crore investment over next decade | What we know",
+        "Adani Ports has acquired Karanja Terminal for ₹682.01 crore through the insolvency resolution process. The company plans to invest over ₹2,000 crore in the facility over the next decade, doubling its annual cargo-handling capacity to 10 million metric tonnes."
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "544a9c551888995341079ed9",
+      "event_key": "adani-ports-karanja-insolvency-acquisition-december2026",
+      "lane": "macro",
+      "materiality": 4,
+      "confidence": "high"
+    },
+    {
+      "id": "8c26926cd4ca1c91e61b686f",
+      "event": "Child dies in suspected leopard attack",
+      "actor": "Authorities in Valparai, exact investigators unspecified",
+      "action_type": "Reported fatal incident",
+      "india_exposure": "Tamil Nadu plantation communities",
+      "mechanism": "Incident illustrates local wildlife exposure",
+      "reason": "No confirmed wider management response",
+      "evidence": [
+        "Two-year-old girl killed in suspected leopard attack in Tamil Nadu’s Valparai",
+        "The child, whose parents are migrant workers from Jharkhand, was playing outside her home when the leopard allegedly dragged her into an adjoining forest."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "03f8e6022ef15c262cea03c7",
+      "event": "Azad sues over delimitation remarks",
+      "actor": "Kirti Azad and Mahua Moitra",
+      "action_type": "Litigation filing",
+      "india_exposure": "TMC parliamentarians",
+      "mechanism": "Suit moves dispute into court",
+      "reason": "Personal defamation claim without ruling or legislative effect",
+      "evidence": [
+        "TMC MP Kirti Azad sues Mahua Moitra for ‘traitor’ remarks over delimitation bill vote",
+        "The row erupted after Azad voted in favour of the Bill despite the party’s reported directive to oppose the measure."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high",
+      "event_key": "rss-event-03f8e6022ef15c262cea03c7"
+    },
+    {
+      "id": "d79528a307212e6b3c0e2a4d",
+      "event": "Bitcoin drops and forecast revised in headline",
+      "actor": "Bitcoin traders and Standard Chartered",
+      "action_type": "Market recap",
+      "india_exposure": "India crypto conditions unspecified",
+      "mechanism": "Price falls change investor exposure",
+      "reason": "No India figure and causal AI claim lacks summary detail",
+      "evidence": [
+        "Bitcoin prices plunge below $42,000 for first time in 3 yrs on AI-driven threats; Standard Chartered cuts forecast",
+        "Bitcoin prices today: The world's largest cryptocurrency fell as much as 22% to $41,985 on Friday, hitting its lowest level since January 2024."
+      ],
+      "decision": "reject",
+      "lane": "out-of-scope",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "544a9c551888995341079ed9",
+      "event": "Adani acquires Karanja Terminal through insolvency resolution",
+      "actor": "Adani Ports and NCLT Mumbai bench",
+      "action_type": "Completed transaction and prospective capex",
+      "india_exposure": "Mumbai harbour and JNPA-area shippers",
+      "mechanism": "Cargo capacity could grow near existing trade routes",
+      "reason": "Rupee consideration and proposed doubling distinguish closure from execution",
+      "evidence": [
+        "Adani Ports acquires Karanja Terminal for ₹682 cr, plans ₹2K cr investment",
+        "Adani Ports and Special Economic Zone Ltd (APSEZ) has acquired the 5-million-tonne-a-year Karanja Terminal in Maharashtra for Rs 682.01 crore and plans to invest more than Rs 2,000 crore over the next decade to double its cargo-handling capacity, strengthening its presence in the strategically important Mumbai harbour region. The acquisition, approved by the Mumbai bench of the National Company Law Tribunal (NCLT) under the Corporate Insolvency Resolution Process (CIRP), gives India's largest private port operator a foothold near the Jawaharlal Nehru Port Authority (JNPA) complex at Nhava Sheva, one of the country's busiest gateways for international trade, the company said in a statement. \"The approved resolution plan (by NCLT) entails a total consideration of Rs 682.01 crore, comprising equity infusion and payments towards financial creditors, operational creditors and government dues, subject to the terms of the approved resolution plan,\" it added. APSEZ plans to raise Karanja .."
+      ],
+      "decision": "select",
+      "lane": "macro",
+      "materiality": 4,
+      "confidence": "high",
+      "event_key": "adani-ports-karanja-insolvency-acquisition-december2026"
+    },
+    {
+      "id": "9d1aefbf653a09738633d6f5",
+      "event": "Raipur shipment exported to Hamburg with reported price",
+      "actor": "Chhattisgarh chamomile exporters",
+      "action_type": "Completed shipment",
+      "india_exposure": "Chhattisgarh organic growers",
+      "mechanism": "Export proceeds may exceed domestic conventional pricing",
+      "reason": "Same 910 kg shipment; quoted benchmark differs from estimated premium in other report",
+      "evidence": [
+        "Chhattisgarh exports first consignment of organic chamomile flowers to Germany",
+        "The 910 kg consignment from Raipur was exported to Hamburg at ₹800 per kg, nearly double the domestic price of conventional chamomile."
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "81147c24bcc1daa1682225c9",
+      "event_key": "rss-event-81147c24bcc1daa1682225c9",
+      "lane": "macro",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "8624118570ecf52a8ce52f4b",
+      "event": "MLA booked on disputed sexual assault allegation",
+      "actor": "Karnataka police and BJP legislator",
+      "action_type": "Case and summons",
+      "india_exposure": "Karnataka justice system",
+      "mechanism": "Questioning advances individual investigation",
+      "reason": "Denial and allegation stand; no system-wide finding",
+      "evidence": [
+        "Karnataka BJP MLA booked for alleged sexual assault, asked to appear for questioning: Police",
+        "The legislator denied the allegations in a video statement, accused Congress leaders of targeting him. He said he would co-operate with police and file a defamation case."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "013463921a34347f1886d327",
+      "event": "Prakash Raj convoy targeted and people taken into custody",
+      "actor": "Kothagudem police and BJYM workers",
+      "action_type": "Protest and enforcement",
+      "india_exposure": "Telangana local public order",
+      "mechanism": "Police action addresses specific protest",
+      "reason": "No broader policy consequence in evidence",
+      "evidence": [
+        "‘Go back’ slogans, eggs thrown at Prakash Raj’s car; actor says ‘I’ll make an omelette’",
+        "The Kothagudem police said some BJYM workers had been taken into custody and a case would be registered against them."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "7988bd39308da178b309eba0",
+      "event": "Exhibition presents Himalayan dyes",
+      "actor": "Journeying Across the Himalayas organisers",
+      "action_type": "Exhibition feature",
+      "india_exposure": "Himalayan artisans and visitors",
+      "mechanism": "Exhibition can introduce traditional dye practices",
+      "reason": "No new programme at material scale",
+      "evidence": [
+        "Living and Dyeing in the Himalayas",
+        "At the third edition of Journeying Across the Himalayas, one exhibition walks you through mountain dyes beneath bamboo tuned to Raag Pahadi."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 0,
+      "confidence": "high"
+    },
+    {
+      "id": "68a77b6e301b684737a684c8",
+      "event": "Pawar asks to remain included after exclusion",
+      "actor": "Rohit Pawar and MVA",
+      "action_type": "Political response",
+      "india_exposure": "Maharashtra opposition coordination",
+      "mechanism": "Participation could affect joint legislative tactics",
+      "reason": "Same exclusion dispute with no agreement",
+      "evidence": [
+        "‘Consider me part of your group’: Rohit Pawar to MVA as NCP(SP) left out of key meeting",
+        "Pawar's remarks came after the Maha Vikas Aghadi did not invite the NCP(SP) in a key huddle ahead of the winter session of the Maharashtra legislative assembly."
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "0025690c98bcf84e677c8b65",
+      "event_key": "rss-event-0025690c98bcf84e677c8b65",
+      "lane": "national",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "a87bcf924c415e9b2c84d3b4",
+      "event": "Mayawati renews proposal to split UP into four states",
+      "actor": "Mayawati",
+      "action_type": "Political proposal",
+      "india_exposure": "Uttar Pradesh residents and administration",
+      "mechanism": "New state boundaries would redistribute government responsibilities",
+      "reason": "Specific proposal but no bill or government adoption",
+      "evidence": [
+        "Mayawati renews demand to split Uttar Pradesh into 4 states, says smaller units mean better governance",
+        "“Uttar Pradesh should be divided into four smaller states – Paschim Pradesh, Purvanchal, Bundelkhand and Awadh,” Mayawati said."
+      ],
+      "decision": "eligible",
+      "lane": "national",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "2fce6c1217fb5c73ef356c1b",
+      "event": "Weekly IPO calendar points to aggregate fundraising",
+      "actor": "Seven IPO issuers and market intermediaries",
+      "action_type": "Issue forecast",
+      "india_exposure": "Indian primary equity market",
+      "mechanism": "Concurrent offers compete for allocations",
+      "reason": "Expected proceeds and mixed issuers, no single completed event",
+      "evidence": [
+        "Seven IPOs to hit primary market next week to raise Rs 6,000 Cr",
+        "The companies set to launch their public issues include Gujarat Victory Forgings, InCred Holdings and Veritas Finance."
+      ],
+      "decision": "eligible",
+      "lane": "macro",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "9618eaffd2a1b439044106c5",
+      "event": "Exchange filing shows reduced Swara IPO size",
+      "actor": "Brainbees Solutions",
+      "action_type": "Filed revision",
+      "india_exposure": "Swara investors and owners",
+      "mechanism": "Offer reduction lowers expected proceeds",
+      "reason": "Same filed sizing action",
+      "evidence": [
+        "FirstCry parent Brainbees Solutions says Swara Baby Products IPO cut from ₹800 crore to ₹631 crore — What we know",
+        "IPO update: Brainbees Solutions, in a filing with the exchanges today, said that subsidiary Swara Baby Products has reduced the size of its initial public offering from earlier ₹800 crore to ₹631.69 crore."
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "60c96b4128e8e4e0aef0809b",
+      "event_key": "rss-event-60c96b4128e8e4e0aef0809b",
+      "lane": "macro",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "c1da27b193bdb386e9ed3558",
+      "event": "Decorated pilot tops Australian training course",
+      "actor": "Indian Air Force officer Chaudhari",
+      "action_type": "Individual achievement",
+      "india_exposure": "Indian military training community",
+      "mechanism": "Course results reflect individual attainment",
+      "reason": "No procurement or institutional agreement",
+      "evidence": [
+        "Rafale pilot honoured for Operation Sindoor role tops prestigious Australian military course",
+        "Chaudhari was among the 26 Indian Air Force personnel awarded the Vayu Sena Medal (Gallantry) for their role during Operation Sindoor."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "de0866c75f5637c4a929d1c1",
+      "event": "Broker lists high-yield dividend stocks",
+      "actor": "Religare Broking",
+      "action_type": "Trading screen",
+      "india_exposure": "Indian income investors",
+      "mechanism": "Dividend screens guide portfolio choice",
+      "reason": "No new board declaration or payout",
+      "evidence": [
+        "Top dividend yield stocks to buy in December 2026: ONGC, Coal India among 10 shares paying highest dividend | Full list",
+        "Top dividend yield stocks to buy: Brokerage firm Religare Broking has listed out top highest dividend paying stocks to buy in December 2026, based on their fundamental strength and selected 10 stocks."
+      ],
+      "decision": "reject",
+      "lane": "macro",
+      "materiality": 0,
+      "confidence": "high"
+    },
+    {
+      "id": "5ca414c55f8be4cc69f8b04d",
+      "event": "Pre-visit report describes temple trip and security",
+      "actor": "Narendra Modi and security authorities",
+      "action_type": "Visit preview",
+      "india_exposure": "Madurai transport and worshippers",
+      "mechanism": "Security changes near visit are temporary",
+      "reason": "Same visit subsequently reported",
+      "evidence": [
+        "PM Modi to visit Madurai temple today: Security heightened, Congress, CPI(M) question timing",
+        "PM Modi's visit carries significance, as its comes weeks after the dispute over lighting the ceremonial lamp on the Deepathoon stone pillar."
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "d1ff20842a8f3cdf058c2b07",
+      "event_key": "rss-event-d1ff20842a8f3cdf058c2b07",
+      "lane": "national",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "a3a539458b7a8f8433de3bba",
+      "event": "Remote CEO comments on personal wealth",
+      "actor": "Job van der Voort",
+      "action_type": "Opinion essay",
+      "india_exposure": "No Indian business exposure identified",
+      "mechanism": "Social effects of wealth are the subject",
+      "reason": "No operating, financing or policy event",
+      "evidence": [
+        "Remote CEO Job van der Voort says millionaire status ‘mostly makes life worse’ —here’s why",
+        "Van der Voort noted that extreme wealth changes how others perceive and treat you, without actually improving your day-to-day life."
+      ],
+      "decision": "reject",
+      "lane": "out-of-scope",
+      "materiality": 0,
+      "confidence": "high"
+    },
+    {
+      "id": "c623d8acfae99ead740b27c2",
+      "event": "Citizens request intervention in stalled Kamala project",
+      "actor": "Citizens’ forum and Arunachal Pradesh CM",
+      "action_type": "Public appeal",
+      "india_exposure": "Arunachal hydropower constituencies",
+      "mechanism": "A stalled project can defer generation and local decisions",
+      "reason": "No restart, government response or new deadline",
+      "evidence": [
+        "Citizens' forum seeks Arunachal CM's intervention over stalled Kamala hydel project",
+        "Citizens' forum seeks Arunachal CM's intervention over stalled Kamala hydel project"
+      ],
+      "decision": "eligible",
+      "lane": "national",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "95a5b141b3d6bd39bde2bd36",
+      "event": "NCLAT rules amended insolvency withdrawal limits prospective",
+      "actor": "National Company Law Appellate Tribunal",
+      "action_type": "Appellate ruling",
+      "india_exposure": "Indian insolvency applicants and creditors",
+      "mechanism": "Timing determines whether earlier withdrawal rules govern settlements",
+      "reason": "Date and statutory trigger give the ruling practical significance",
+      "evidence": [
+        "Amended IBC Section 12A rules won't cover earlier settlements: NCLAT",
+        "The National Company Law Appellate Tribunal (NCLAT) has held that the amended provisions of Section 12A of the Insolvency and Bankruptcy Code (IBC), which restrict withdrawal of insolvency proceedings after issuance of the first invitation for resolution plans, will operate prospectively and cannot be applied retrospectively to settlement proposals initiated before May 26, 2026. A two-member NCLAT bench said such amendment proposal, filed before May 26, 2026, will continue to be governed by the unamended Section 12A read with the then-prevailing Regulation 30A of the CIRP Regulations, 2016. \"The amended Section 12A is to be treated as prospective and will not apply to the settlements/withdrawal proposals which have been moved much before 26 May 2026 and such cases will continue to be governed by the unamended Section 12A read with the then-prevailing Regulation 30A of the CIRP Regulations, 2016,\" the NCLAT said. Under the earlier Section 12A, the adjudicating authority (NCLT) could"
+      ],
+      "decision": "select",
+      "lane": "macro",
+      "materiality": 4,
+      "confidence": "high",
+      "event_key": "nclat-ibc-section12a-prospective-withdrawal-december2026"
+    },
+    {
+      "id": "ba02dd8f1131a7b858867d78",
+      "event": "Party expels Mano Thangaraj",
+      "actor": "DMK",
+      "action_type": "Party disciplinary action",
+      "india_exposure": "Tamil Nadu party membership",
+      "mechanism": "Expulsion changes internal representation",
+      "reason": "No ministry, legislation or public administration change",
+      "evidence": [
+        "DMK expels ex-minister Mano Thangaraj following criticism of party leadership",
+        "DMK expels ex-minister Mano Thangaraj following criticism of party leadership"
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "9c2f4a969ae79c573bbf1b52",
+      "event": "Column reads Buffett shareholder letters for style",
+      "actor": "Hindustan Times columnist and Warren Buffett",
+      "action_type": "Book essay",
+      "india_exposure": "No India economic event",
+      "mechanism": "Letters supply writing examples",
+      "reason": "No new company development",
+      "evidence": [
+        "Book Box: Warren Buffett’s letters, a masterclass in voice",
+        "A personal reading of Warren Buffett’s shareholder letters—how a formal financial document became a masterclass in voice, candor, and direct address."
+      ],
+      "decision": "reject",
+      "lane": "out-of-scope",
+      "materiality": 0,
+      "confidence": "high"
+    },
+    {
+      "id": "f690e0170474105f021ef1e4",
+      "event": "Feature revisits Rocket closure and wider startup lessons",
+      "actor": "Rocket, subject identity thin in excerpt",
+      "action_type": "Retrospective analysis",
+      "india_exposure": "Indian AI founders",
+      "mechanism": "Fast adoption need not secure business durability",
+      "reason": "Prior shutdown already covered and excerpt adds no milestone",
+      "evidence": [
+        "Rocket Crash: Reality Check For India’s AI Dream",
+        "Five months is a long time in the world of AI. Long enough to build a product, acquire a million…"
+      ],
+      "decision": "reject",
+      "lane": "tech",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "72aebfb3d8ddb97d5c7cbab4",
+      "event": "Carrier reports quarterly loss and recorded flight suspension",
+      "actor": "SpiceJet",
+      "action_type": "Reported financial results and suspension",
+      "india_exposure": "Domestic air travel and vendors",
+      "mechanism": "Fleet non-operation can reduce revenue and service",
+      "reason": "Same financial disclosure with Q4 and December 10 detail",
+      "evidence": [
+        "SpiceJet reports ₹705 cr Q4 loss; fundraise in progress, says Ajay Singh",
+        "Crisis-ridden domestic carrier SpiceJet on Sunday reported a standalone net loss of Rs 704.61 crore for the March quarter of financial year 2025-26. The airline earned a profit of Rs 324.87 crore in the year-ago period. On a full-year basis, the carrier posted a net loss of Rs 1,842.76 crore whereas it had a profit of Rs 58 crore booked in the 2024-25 period, according to a regulatory filing. SpiceJet, which has suspended scheduled flights till December 10, announced the results on the BSE at 3.36 am on Sunday after approval from its board of directors, which held a marathon meeting from 2 pm to 11.50 pm on Saturday. In the March 2026 quarter, the airline's revenue from operations fell to Rs 1,273.50 crore from Rs 1,360.86 crore a year ago. For the full 2025-26, the company recorded revenue of Rs 4,317 crore compared to Rs 4,883 crore in the year-ago period. In a note, as part of the filing, SpiceJet attributed the March quarter losses to non-operation of a section of the fleet ."
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "3932a66523a6203f34140b80",
+      "event_key": "rss-event-3932a66523a6203f34140b80",
+      "lane": "macro",
+      "materiality": 4,
+      "confidence": "high"
+    },
+    {
+      "id": "dc0bb1f76afeac57595d1e15",
+      "event": "Ministers pay Ambedkar tributes",
+      "actor": "Amit Shah and Rajnath Singh",
+      "action_type": "Commemoration",
+      "india_exposure": "Indian public participants",
+      "mechanism": "Tributes mark public remembrance",
+      "reason": "Same occasion with historical context only",
+      "evidence": [
+        "Amit Shah, Rajnath Singh pay tributes to Babasaheb Ambedkar on Mahaparinirvan Diwas",
+        "Ambedkar founded the Bahishkrit Hitkarini Sabha in 1923 to promote education, improve economic conditions and address social inequalities."
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "33f2a5801b61c66ddde3a243",
+      "event_key": "rss-event-33f2a5801b61c66ddde3a243",
+      "lane": "national",
+      "materiality": 0,
+      "confidence": "high"
+    },
+    {
+      "id": "9f32a8736aebf5487ebcf89a",
+      "event": "Weekly outlook reviews marginal equity gains",
+      "actor": "Mint market commentators",
+      "action_type": "Market recap and preview",
+      "india_exposure": "Indian equity investors",
+      "mechanism": "Recent flows can inform short-term sentiment",
+      "reason": "No specific business action or new macro release",
+      "evidence": [
+        "Stock market outlook: US Fed meeting to FII flows - 5 factors that will dictate Sensex, Nifty next week",
+        "Stock market outlook: The Indian stock market witnessed volatility throughout the week but managed to close with marginal gains, suggesting a consolidation phase after November's strong rally."
+      ],
+      "decision": "reject",
+      "lane": "macro",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "207997abfccc712bc2657d26",
+      "event": "Counting coverage lists eight first simultaneous council elections",
+      "actor": "Ladakh electoral authorities and parties",
+      "action_type": "Election live report",
+      "india_exposure": "Ladakh local councils",
+      "mechanism": "Simultaneous elections establish regional representation",
+      "reason": "Same election; use results item for outcomes",
+      "evidence": [
+        "Ladakh election results highlights: Rahul Gandhi hails Congress’ victory; Sonam Wangchuk calls it ‘vote of dissent’",
+        "Ladakh election results highlights: On Sunday, counting began for Ladakh's first-ever simultaneous elections to eight LAHDCs -- Leh (22 seats), Kargil (21), Sankoo (13), Changthang (10), Sham (9), Nubra (9), Zanskar (9) and Drass (7)."
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "8ebeca44479e2fa321b26c7d",
+      "event_key": "rss-event-8ebeca44479e2fa321b26c7d",
+      "lane": "national",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "3932a66523a6203f34140b80",
+      "event": "FY26 loss disclosed alongside audit disclaimer",
+      "actor": "SpiceJet and its auditor",
+      "action_type": "Filed earnings and audit disclaimer",
+      "india_exposure": "Indian air passengers, employees and creditors",
+      "mechanism": "Repeated losses and liquidity strain affect ability to maintain service",
+      "reason": "Specific auditor action and annual loss make this a strong alternate",
+      "evidence": [
+        "SpiceJet posts ₹1,843 crore FY26 loss; auditor flags doubts over airline's survival",
+        "SpiceJet reported a ₹1,842.8 crore loss for FY26, reversing the previous year’s profit, as revenue fell 12.3%. Its auditor disclaimed an opinion, citing doubts about the airline’s ability to continue operating amid recurring losses, liquidity constraints and operational challenges."
+      ],
+      "decision": "eligible",
+      "lane": "macro",
+      "materiality": 4,
+      "confidence": "high",
+      "event_key": "rss-event-3932a66523a6203f34140b80"
+    },
+    {
+      "id": "dac17771105e3f926365eb3c",
+      "event": "Morning briefing aggregates mine and tiger reports",
+      "actor": "Hindustan Times",
+      "action_type": "News digest",
+      "india_exposure": "Indian readers",
+      "mechanism": "Digest restates developments covered separately",
+      "reason": "No discrete new evidence",
+      "evidence": [
+        "HT Morning Brief Dec 6: Pakistan mine attack kills 8, man-eater tiger traced inside Chennai rescue centre and more",
+        "Keep up with the latest developments in politics, national and global news, sports, and entertainment."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 0,
+      "confidence": "high"
+    },
+    {
+      "id": "20944dab1cf275821ee1768b",
+      "event": "Feature reports elected women’s authority exercised by husbands",
+      "actor": "Bihar panchayat officeholders",
+      "action_type": "Reported governance pattern",
+      "india_exposure": "Bihar women officeholders and constituents",
+      "mechanism": "Proxy decision-making can blunt reserved representation",
+      "reason": "Substantive implementation issue without new enforcement measure",
+      "evidence": [
+        "50% quota for women: Empowerment only on paper, husbands call the shots in Bihar's panchayats",
+        "The experience highlights a challenge for the new 33% legislative quota: ensuring elected women can make decisions and exercise authority independently."
+      ],
+      "decision": "eligible",
+      "lane": "national",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "859747199e70ad0671b944a1",
+      "event": "Zoo remains shut during tiger search",
+      "actor": "Tamil Nadu forest department",
+      "action_type": "Closure and search",
+      "india_exposure": "Zoo visitors and staff",
+      "mechanism": "Closure limits public exposure while search continues",
+      "reason": "Same escape and search with earlier control step",
+      "evidence": [
+        "Tamil Nadu zoo to remain closed today as escaped man-eater tiger still on the run",
+        "Minister for forests R V Ranjith Kumar said he conducted an early morning field inspection around the Vandalur Zoo Rescue Centre."
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "53bd657b4d2046e7c22d1c50",
+      "event_key": "rss-event-53bd657b4d2046e7c22d1c50",
+      "lane": "national",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "0254f90dde81c1ef1174a522",
+      "event": "Musk endorses X Money’s security claim",
+      "actor": "Elon Musk and X Money",
+      "action_type": "Marketing claim",
+      "india_exposure": "No India launch or eligibility established",
+      "mechanism": "Security positioning can attract payment users",
+      "reason": "Provider claim gives no independent validation or India action",
+      "evidence": [
+        "Elon Musk asks X users to use X Money, says service is ‘post-quantum’ ready amid NSA’s advisory | Details",
+        "Elon Musk has praised X Money's security after the payment service claimed post-quantum readiness, as the NSA warns of emerging threats to conventional encryption from advances in AI and quantum computing."
+      ],
+      "decision": "reject",
+      "lane": "out-of-scope",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "e2d8ad75ab3ff78d5d9025a3",
+      "event": "Mayawati makes pre-election appeal",
+      "actor": "Mayawati and BSP",
+      "action_type": "Campaign speech",
+      "india_exposure": "UP electorate",
+      "mechanism": "Appeal seeks voter mobilisation",
+      "reason": "No additional administrative proposal in this excerpt",
+      "evidence": [
+        "‘Tried and tested four times’: Mayawati pitches BSP government ahead of UP elections next year",
+        "She said the ‘Bahujan Samaj’ can obtain the “master key to power through votes and electoral victories\"."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "0befa9e383bbb293a9217d25",
+      "event": "Trade ministers meet to discuss Canada pact progress",
+      "actor": "Piyush Goyal and Maninder Sidhu",
+      "action_type": "Bilateral meeting",
+      "india_exposure": "Indian exporters and Canadian market access",
+      "mechanism": "Negotiation can alter bilateral trade or investment terms",
+      "reason": "Meeting occurred and differs from US talks, but no agreed text",
+      "evidence": [
+        "India, Canada discuss progress on trade pact talks ahead of PM Modi's visit",
+        "Commerce Minister Piyush Goyal met Canadian counterpart Maninder Sidhu to discuss a balanced trade pact, expanding market access and boosting bilateral investment ties"
+      ],
+      "decision": "eligible",
+      "lane": "macro",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "d997ef06438b5460e7590c46",
+      "event": "CM orders judicial probe after toxic-liquor deaths",
+      "actor": "Odisha CM and state hospitals",
+      "action_type": "Probe order and earlier toll",
+      "india_exposure": "Odisha victims and enforcement agencies",
+      "mechanism": "Judicial inquiry may identify enforcement failures",
+      "reason": "Same tragedy; preserve earlier toll and distinct formal response",
+      "evidence": [
+        "Odisha hooch tragedy toll hits 37; CM orders judicial probe",
+        "As many as 96 people were undergoing treatment at hospitals following the suspected consumption of toxic country liquor in the Simulia area."
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "e12c25fcdb6fb375932064c2",
+      "event_key": "rss-event-e12c25fcdb6fb375932064c2",
+      "lane": "national",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "5afea79307d18138053b6de3",
+      "event": "Court bars fresh probe into Vantara and warns of contempt",
+      "actor": "Supreme Court",
+      "action_type": "Court order and conditional warning",
+      "india_exposure": "Indian animal welfare oversight",
+      "mechanism": "Limits reopenings while retaining hearing before contempt findings",
+      "reason": "Concrete litigation outcome, with statutory scope thin in excerpt",
+      "evidence": [
+        "Supreme Court bars fresh probe into Vantara, warns of contempt",
+        "The Supreme Court said any established wilful breach of its orders could attract contempt proceedings after the parties are heard."
+      ],
+      "decision": "eligible",
+      "lane": "national",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "392fa277967ce26c171f0d4d",
+      "event": "Filing projects payout under assumed deal close",
+      "actor": "Bumble and Whitney Wolfe Herd",
+      "action_type": "Conditional compensation estimate",
+      "india_exposure": "No Indian corporate exposure",
+      "mechanism": "Transaction terms determine exit costs",
+      "reason": "Foreign transaction assumptions only",
+      "evidence": [
+        "What will Bumble CEO Whitney Wolfe Herd get after $1.3 billion Ithaca deal? Inside her $5.7 million exit payout",
+        "In total, under the filing's assumed December 31, 2026 closing, the company expects Wolfe Herd's exit — including severance, stock, and healthcare — to cost roughly $5.7 million, a report claimed."
+      ],
+      "decision": "reject",
+      "lane": "out-of-scope",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "8b71cd2e47fd4433bdc49bd7",
+      "event": "SpaceX executive compares skilled trades and entry engineers",
+      "actor": "Gwynne Shotwell",
+      "action_type": "Attributed labour-market anecdote",
+      "india_exposure": "No Indian workforce data",
+      "mechanism": "Skill scarcity can raise pay for specialised work",
+      "reason": "US-specific claim with no survey or Indian labour comparison",
+      "evidence": [
+        "Skilled tradespeople vs engineers: SpaceX President says specialised workers earning more as US faces labour shortage",
+        "As companies struggle to find skilled tradespeople, SpaceX President Gwynne Shotwell says welders and other specialised workers are earning more than entry-level engineers, highlighting a growing labour shortage in the US."
+      ],
+      "decision": "reject",
+      "lane": "out-of-scope",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "c5852219eb8cbfd233d955e5",
+      "event": "Publishes weekly entrepreneurship quiz",
+      "actor": "YourStory",
+      "action_type": "Interactive editorial feature",
+      "india_exposure": "Startup readers",
+      "mechanism": "Quiz tests business knowledge",
+      "reason": "No operating development",
+      "evidence": [
+        "Health, security, AI: test your business creativity with Edition 261 of our weekly quiz!",
+        "This insightful feature from YourStory tests and strengthens your business acumen! Here are 5 questions to kick off this 261st quiz. Ready?"
+      ],
+      "decision": "reject",
+      "lane": "tech",
+      "materiality": 0,
+      "confidence": "high"
+    },
+    {
+      "id": "b1e4ec0d14fd5ec30f1da9fb",
+      "event": "Reviews founder and CEO exits over year",
+      "actor": "Inc42",
+      "action_type": "Retrospective compilation",
+      "india_exposure": "Indian startups and boards",
+      "mechanism": "Executive transitions can shift governance",
+      "reason": "Excerpt gives no fresh named appointment or exit",
+      "evidence": [
+        "Passing The Baton: Top Founder And CEO Exits In 2026",
+        "A host of high-profile departures reshaped India’s startup ecosystem this year. From Bengaluru to Gurugram, listed new-age tech companies, unicorns…"
+      ],
+      "decision": "reject",
+      "lane": "tech",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "ff6034f91cb44ad073ef2348",
+      "event": "Leader rejects alliance and defends representation position",
+      "actor": "Udhayanidhi Stalin and DMK",
+      "action_type": "Party statement",
+      "india_exposure": "Tamil Nadu electorate",
+      "mechanism": "Party stance affects alliance expectations",
+      "reason": "No state consent vote or legal change",
+      "evidence": [
+        "DMK's Udhayanidhi Stalin rules out alliance with BJP, Congress amid delimitation row: 'Won't support communal forces'",
+        "Udhayanidhi defended the DMK's stance on delimitation, saying it has consistently fought for the rights of the Tamil Nadu by demanding 7.18% representation."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "0876d0a187686273d03176dd",
+      "event": "Indian metals note cites gold level and forecast",
+      "actor": "MCX and bullion commentators",
+      "action_type": "Price commentary",
+      "india_exposure": "Indian commodity traders",
+      "mechanism": "Local price reflects bullion and currency moves",
+      "reason": "Quote belongs to market coverage and forecast adds no domestic action",
+      "evidence": [
+        "Gold, silver rates today, 6 December: Will MCX price rally in India continue after US Fed meeting? Experts views, target",
+        "Gold Price Today, 6 December 2026: The MCX gold rate today in India is ₹1,30,159 per 10 gm, around ₹11,000 above the 15-month low of ₹1,19,110"
+      ],
+      "decision": "reject",
+      "lane": "macro",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "3320907f657c43022a351c17",
+      "event": "Police ask to speed up 2020 riots proceedings",
+      "actor": "Delhi police and case defendants",
+      "action_type": "Procedural request",
+      "india_exposure": "Parties to Delhi riots case",
+      "mechanism": "Document access disputes can delay hearings",
+      "reason": "No granted timetable or substantive ruling",
+      "evidence": [
+        "Delhi cops file plea to expedite ’20 riots case proceedings",
+        "Arguments on charges concluded in July, but five accused say document-access issues and pending Supreme Court proceedings should be resolved first."
+      ],
+      "decision": "eligible",
+      "lane": "national",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "05c534c06fff9cec33c21e27",
+      "event": "Expulsion is described as risky",
+      "actor": "Unidentified RJD leader",
+      "action_type": "Attributed party discussion",
+      "india_exposure": "RJD members of Parliament",
+      "mechanism": "Potential sanctions could affect party numbers",
+      "reason": "Same discipline debate; no expulsion established",
+      "evidence": [
+        "Expelling 3 RJD MPs, including Misha Bharti, over cross-voting on delimitation ‘risky’: Party leader",
+        "A senior RJD leader said expelling the MPs is a “risky proposition\""
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "48f55bf97d262e47dc81f75a",
+      "event_key": "rss-event-48f55bf97d262e47dc81f75a",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "14917fb3b0769865b6ce5019",
+      "event": "Ministry seeks department reviews as Centre eyes gender-budget rise",
+      "actor": "Women and Child Development Ministry",
+      "action_type": "Administrative request and prospective increase",
+      "india_exposure": "Indian schemes with gender-linked spending",
+      "mechanism": "Cross-department review can change allocation visibility and priorities",
+      "reason": "Concrete request is distinct from earlier parliamentary quota passage",
+      "evidence": [
+        "After women's reservation bill, Centre eyes 20-25% hike in gender budget",
+        "The Women and Child Development Ministry has asked departments to review schemes and report relevant allocations."
+      ],
+      "decision": "select",
+      "lane": "national",
+      "materiality": 4,
+      "confidence": "high",
+      "event_key": "india-gender-budget-department-allocation-review-december2026"
+    },
+    {
+      "id": "3c4e03253a242fdf202a2156",
+      "event": "Four states plan special sessions on expansion bill",
+      "actor": "Bihar, Manipur, Assam and Andhra Pradesh legislatures",
+      "action_type": "Session schedule",
+      "india_exposure": "State legislatures and national ratification process",
+      "mechanism": "State voting could advance constitutional consent",
+      "reason": "December 6 article points to December 7; results unconfirmed",
+      "evidence": [
+        "Bihar, Manipur among 4 NDA-led states to hold special sessions for expansion bill tomorrow",
+        "They join Assam and Andhra Pradesh among the first states to act, as legislatures across the country schedule votes on the bill."
+      ],
+      "decision": "eligible",
+      "lane": "national",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "40e4bfed3993d7fd9b53e477",
+      "event": "Finance minister sees sustained growth",
+      "actor": "Nirmala Sitharaman",
+      "action_type": "Attributed economic assessment",
+      "india_exposure": "Indian public investment and businesses",
+      "mechanism": "Public spending and supply measures may support activity",
+      "reason": "No new indicator or instrument detailed",
+      "evidence": [
+        "Indian economy on a sustained growth path, says finance minister Nirmala Sitharaman",
+        "Finance Minister Nirmala Sitharaman said India’s economy remained robust, supported by public investment and supply-side measures."
+      ],
+      "decision": "reject",
+      "lane": "macro",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "2a5e621827e8eff2a2759cba",
+      "event": "Column considers debate under larger Lok Sabha",
+      "actor": "Hindustan Times columnist",
+      "action_type": "Opinion essay",
+      "india_exposure": "Parliament and constituents",
+      "mechanism": "House size could affect deliberation",
+      "reason": "No new procedural or legal action",
+      "evidence": [
+        "Just Like That| Will an expanded Parliament revive the endangered art of debate?",
+        "As the Lok Sabha prepares to expand from 543 to 850 seats, can India revive meaningful parliamentary debate, accountability and the art of listening?"
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "b43be7a158aa1dafc640beab",
+      "event": "Low-price stock suggestions and support levels published",
+      "actor": "Sumeet Bagadia",
+      "action_type": "Trading advice",
+      "india_exposure": "Indian retail investors",
+      "mechanism": "Technical thresholds shape trades",
+      "reason": "No domestic operating or economic decision",
+      "evidence": [
+        "Best 3 stocks to buy under ₹100: Sagility, Websol Energy, Lloyds Engineering by Sumeet Bagadia | Target, stop-loss",
+        "Stock market prediction: The immediate support for the Nifty 50 index is at 62,500–63,000, says Sumeet Bagadia of Choice Broking"
+      ],
+      "decision": "reject",
+      "lane": "macro",
+      "materiality": 0,
+      "confidence": "high"
+    },
+    {
+      "id": "819590b1e532fca1fef7993b",
+      "event": "Funds reported diversifying outside AI",
+      "actor": "Chinese fund managers",
+      "action_type": "Portfolio trend",
+      "india_exposure": "No India allocations disclosed",
+      "mechanism": "Sector rotation changes domestic portfolio risk",
+      "reason": "No route into Indian markets provided",
+      "evidence": [
+        "China’s Top Fund Managers Pivot Beyond AI After Painful Reversal",
+        "After a humbling year of AI booms and busts, China’s top-performing fund managers are spreading their bets while keeping faith that the technology will mint new winners."
+      ],
+      "decision": "reject",
+      "lane": "out-of-scope",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "69a94964abf74625b418d2bf",
+      "event": "Feature describes cross-border drama audience",
+      "actor": "Indian viewers and Pakistani producers",
+      "action_type": "Cultural trend",
+      "india_exposure": "Indian entertainment viewers",
+      "mechanism": "Audience interest can sustain distribution demand",
+      "reason": "No specific release, licensing move or audience metric",
+      "evidence": [
+        "The Pakistani dramas winning fans in India – despite the divide",
+        "Indian viewers are embracing Pakistani dramas, drawn by relatable stories despite growing political tensions."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "7c034848b060e3509cd97691",
+      "event": "Models reportedly identify cryptographic weaknesses",
+      "actor": "Anthropic and OpenAI",
+      "action_type": "Report of research finding",
+      "india_exposure": "Indian users’ direct exposure unspecified",
+      "mechanism": "Reported findings contextualise interest in research oversight",
+      "reason": "Underlying research differs from the oversight proposal and gives no Indian application",
+      "evidence": [
+        "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
+        "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online"
+      ],
+      "decision": "reject",
+      "lane": "out-of-scope",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "a65bad1856413930f0c6a93b",
+      "event": "Canadian miner secures emergency financing",
+      "actor": "Sherritt and creditors",
+      "action_type": "Financing agreement",
+      "india_exposure": "No Indian client or materials exposure identified",
+      "mechanism": "Liquidity can keep nickel and cobalt supply operating",
+      "reason": "No Indian financing or supply contract",
+      "evidence": [
+        "Sherritt Gets C$50 Million Lifeline to Survive Cuba Sanctions",
+        "Sherritt International Corp. struck a deal with creditors for C$50 million ($35 million) in emergency financing as the troubled Canadian nickel and cobalt producer battles a liquidity crisis worsened by US sanctions on Cuba."
+      ],
+      "decision": "reject",
+      "lane": "out-of-scope",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "de014c2c1976a10a4e52dd83",
+      "event": "Voluntary offer reminder gives country deadlines",
+      "actor": "Microsoft",
+      "action_type": "Existing programme calendar",
+      "india_exposure": "Eligible Microsoft India workers",
+      "mechanism": "Voluntary departures can change staffing",
+      "reason": "India deadline passed and offer was covered previously; no confirmed exits",
+      "evidence": [
+        "Microsoft’s voluntary buyout offer deadline nears end for US employees: What are financial benefits? Who is eligible?",
+        "Microsoft’s voluntary exit offer lets eligible employees in India, the US, UK and Canada leave with financial support and career-transition services. The potential pool is about 60,000, not confirmed job cuts. Deadlines are December 1 outside the US and December 9 in the US."
+      ],
+      "decision": "reject",
+      "lane": "tech",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "509bc4e9ad8e70313ac8d64e",
+      "event": "Congress plans independent UP campaign events",
+      "actor": "Congress and Samajwadi Party",
+      "action_type": "Campaign planning",
+      "india_exposure": "Uttar Pradesh constituencies",
+      "mechanism": "Separate events reflect unresolved coordination",
+      "reason": "No election result or seats agreed",
+      "evidence": [
+        "Congress to launch UP campaign without INDIA bloc; Rahul’s solo rally planned in Mathura",
+        "The party is holding the events independently while seat-sharing negotiations with the Samajwadi Party remain unresolved."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "0acd9ffdfb84f38043f33778",
+      "event": "Transcript story highlights unanswered questions",
+      "actor": "US House committees and Jensen Huang",
+      "action_type": "Document coverage",
+      "india_exposure": "No Indian company tied to interview",
+      "mechanism": "Legislative scrutiny can inform chip policy",
+      "reason": "Same transcript release without new oversight action",
+      "evidence": [
+        "‘I do not recall’ 138 times: Nvidia CEO Jensen Huang’s repeated memory lapses raise questions in US congressional probe",
+        "The over 250-page transcript of Jensen Huang's testimony was revealed on Friday (local time). The investigation is part of a congressional hearing into the national security implications of the company's business in advanced chips which powers AI data centres."
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "05bdfac3051e31adef3c0379",
+      "event_key": "rss-event-05bdfac3051e31adef3c0379",
+      "lane": "out-of-scope",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "584c80b778570c23f2e306d8",
+      "event": "Family dispute and Misha notice follow vote",
+      "actor": "RJD and Lalu Yadav family members",
+      "action_type": "Party and family reaction",
+      "india_exposure": "RJD parliamentary caucus",
+      "mechanism": "Internal process may affect MP standing",
+      "reason": "Same discipline thread without completed sanction",
+      "evidence": [
+        "Rohini ‘hurt’, RJD notice to Misha: Lalu Yadav family feud deepens amid cross-voting row",
+        "The allegations come in the backdrop of Rohini Acharya's criticism over the cross-voting by RJD MPs in Lok Sabha in favour of delimitation and women's quota."
+      ],
+      "decision": "duplicate",
+      "duplicate_of": "48f55bf97d262e47dc81f75a",
+      "event_key": "rss-event-48f55bf97d262e47dc81f75a",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "547c903ba5001754d3dbe4bf",
+      "event": "Two Indians arrested on narcotics allegations",
+      "actor": "Nepal police",
+      "action_type": "Arrest and seizure",
+      "india_exposure": "Indian nationals in Nepal",
+      "mechanism": "Custody initiates legal proceedings",
+      "reason": "No bilateral or enforcement policy change",
+      "evidence": [
+        "Two Indians arrested in Nepal for possessing narcotic drugs",
+        "Police recovered 350 grams of brown sugar from them, seized their motorcycle and sent the two accused into custody."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "8c42a26f1ac3e6efb9802b38",
+      "event": "Two suspects arrested in linked car theft cases",
+      "actor": "Delhi Police",
+      "action_type": "Arrest and investigation",
+      "india_exposure": "Delhi and Faridabad motorists",
+      "mechanism": "Video evidence may connect local cases",
+      "reason": "Single criminal investigation with no systemic action",
+      "evidence": [
+        "2 members of interstate 'Thak-Thak' gang arrested by Delhi Police; 15 Faridabad cases linked to them",
+        "The arrests were made following an analysis of the dashcam footage of a car theft in Faridabad that had gone viral on social media, they said."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "9b62bcfaf9c271f94cc6b6c5",
+      "event": "PM issues Hanukkah greetings",
+      "actor": "Narendra Modi",
+      "action_type": "Diplomatic courtesy",
+      "india_exposure": "Indian and global Jewish communities",
+      "mechanism": "Greeting signals public recognition",
+      "reason": "No policy or bilateral commitment",
+      "evidence": [
+        "PM Modi greets Jewish community on Hanukkah",
+        "“Warm wishes to the people of Israel and the Jewish community across the world on the joyous occasion of Hanukkah,” PM Modi said."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 0,
+      "confidence": "high"
+    },
+    {
+      "id": "36361c909da386bd2201e928",
+      "event": "Student death under preliminary investigation",
+      "actor": "IIT Madras and police",
+      "action_type": "Reported death and preliminary finding",
+      "india_exposure": "IIT Madras students",
+      "mechanism": "Investigation may inform campus response",
+      "reason": "No formal safety or institutional review reported",
+      "evidence": [
+        "Third-year IIT Madras student found dead in hostel, police say suicide",
+        "Preliminary investigation indicated that he had taken the extreme step himself, they added."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "7f42155da83775513117b108",
+      "event": "Possible iPhone price and specifications reported",
+      "actor": "Apple and unidentified leakers",
+      "action_type": "Unconfirmed product forecast",
+      "india_exposure": "Indian handset buyers",
+      "mechanism": "Price would affect premium handset competition",
+      "reason": "No confirmed launch date, price or feature set",
+      "evidence": [
+        "iPhone 18 India price tipped to approach ₹1 lakh but will its battery and A20 chip justify the cost? What we know so far",
+        "Apple's iPhone 18 could arrive in India in early 2027 with a price close to ₹1 lakh. Leaks point to a new A20 chip, better battery efficiency, upgraded cameras and more RAM, but will these changes justify the price?"
+      ],
+      "decision": "reject",
+      "lane": "tech",
+      "materiality": 1,
+      "confidence": "low"
+    },
+    {
+      "id": "512781764ffcac577df8f3f8",
+      "event": "Odisha launches economic vision monitoring unit",
+      "actor": "Odisha government and Vishal Kumar Dev",
+      "action_type": "Institutional launch",
+      "india_exposure": "Odisha administration, employers and residents",
+      "mechanism": "Targets and technical support can structure tracking of development programmes",
+      "reason": "A real unit was launched; output and economic targets remain prospective",
+      "evidence": [
+        "Odisha sets up monitoring unit to track $1.5 trillion economy goal by 2047",
+        "The Odisha government on Saturday launched a unit to monitor the state's ambitious efforts to build a USD 500 billion economy by 2036 and raise it to USD 1.5 trillion by 2047, alongside substantially improving the human development index, productivity and employment opportunities. The years carry their own significance. While 2036 would be the year Odisha marks 100 years since its formation, 2047 is the centenary year of India's Independence. Additional chief secretary in the energy, electronics and information technology department Vishal Kumar Dev said the Viksit Odisha Vision Monitoring Unit is being supported by the Gates Foundation, which has committed technical assistance through McKinsey India to support its establishment and operationalisation. In a statement, the government said the setting up of the unit was a significant step towards translating its long-term development aspirations into measurable outcomes. The initiative was launched at a high-level kick-off meeting .."
+      ],
+      "decision": "eligible",
+      "lane": "macro",
+      "materiality": 3,
+      "confidence": "high"
+    },
+    {
+      "id": "298e2cc905f62845e193d555",
+      "event": "MP alleges UP voter count manipulation",
+      "actor": "SP MP Prasad",
+      "action_type": "Political allegation",
+      "india_exposure": "UP electoral rolls",
+      "mechanism": "Verification could affect voter eligibility",
+      "reason": "No independent finding or roll correction documented",
+      "evidence": [
+        "SP MP accuses BJP over voter list manipulation in UP seats: ‘Increased overnight by up to 35,000’",
+        "Prasad said that Akhilesh Yadav was prepared to oppose the alleged manipulation and that party workers had been instructed to remain alert."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "low"
+    },
+    {
+      "id": "485a039a1a72b5a549d363f6",
+      "event": "MP criticises opposition coordination on bill",
+      "actor": "Chandra Shekhar Aazad",
+      "action_type": "Political reaction",
+      "india_exposure": "INDIA bloc and parliamentary debate",
+      "mechanism": "Competing positions weaken common floor strategy",
+      "reason": "No fresh vote or formal sanction",
+      "evidence": [
+        "Chandra Shekhar Aazad asks why Rahul Gandhi couldn’t keep INDIA bloc united against delimitation",
+        "At a press conference, Aazad also took strong exception to Gandhi accusing him of doing an about-turn on the voting on the bill in the Lok Sabha."
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "0d32104ab45f98830eba3dc2",
+      "event": "Minister urges firms to share profits via wages",
+      "actor": "Nirmala Sitharaman and employers",
+      "action_type": "Public appeal and wage assessment",
+      "india_exposure": "Indian wage earners and employers",
+      "mechanism": "Wage increases can raise household demand and employer costs",
+      "reason": "No mandatory wage-setting instrument or scale",
+      "evidence": [
+        "‘Better wages’: Sitharaman backs PM Modi's call, urges firms to share profits with staff",
+        "Sitharaman said that the wages had remained largely unchanged, prompting the prime minister to raise the issue with industry representatives."
+      ],
+      "decision": "eligible",
+      "lane": "macro",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "3235b28e3d01f6b26f1c39fb",
+      "event": "Minister calls for private resolution of dispute",
+      "actor": "Nirmala Sitharaman and Tata Sons stakeholders",
+      "action_type": "Public appeal",
+      "india_exposure": "Tata group governance",
+      "mechanism": "An extended dispute can unsettle leadership and brand decisions",
+      "reason": "No settlement, court order or listing decision",
+      "evidence": [
+        "Tata Sons row: Nirmala Sitharaman urges Parsi elders to help resolve dispute, says prolonged feud could hurt brand",
+        "Finance Minister Nirmala Sitharaman urged those involved in the Tata Sons dispute to settle their differences privately and swiftly, warning that a prolonged conflict could damage the Tata brand, as per an interview with Network18."
+      ],
+      "decision": "reject",
+      "lane": "macro",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "b6bc55d99d085e46726a253f",
+      "event": "Gold recovery story names December 8–9 Fed event",
+      "actor": "Federal Reserve and bullion traders",
+      "action_type": "Price recap and calendar",
+      "india_exposure": "Indian bullion exposure through world prices",
+      "mechanism": "Rates can change bullion demand and currency transmission",
+      "reason": "Same meeting calendar; clearer forward-looking India bullion story retained",
+      "evidence": [
+        "Gold, silver extend recovery from 15-month lows: Why the Fed’s next rate decision is crucial",
+        "Gold and silver extended their recovery from 15-month lows, supported by safe-haven demand and weak US jobs data. With gold near $3,793 an ounce and silver at $46.24, investors await the Fed's December 8-9 policy decision and US inflation data for cues on the rally's next move."
+      ],
+      "decision": "reject",
+      "lane": "macro",
+      "materiality": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "9d6ba00a0ab82b478a09230d",
+      "event": "Political leader alleges Bangladesh security threat",
+      "actor": "Suvendu Adhikari",
+      "action_type": "Political accusation",
+      "india_exposure": "Kolkata municipal security",
+      "mechanism": "Threat inquiry could assess credibility",
+      "reason": "Email mention does not establish cross-border attribution",
+      "evidence": [
+        "Bangladesh has become terror hub after Operation Sindoor, says Adhikari",
+        "This comes after the Kolkata Municipal Corporation (KMC) on Thursday received a threat email warning of a bomb blast at its headquarters"
+      ],
+      "decision": "reject",
+      "lane": "national",
+      "materiality": 1,
+      "confidence": "low"
+    },
+    {
+      "id": "c2bbc9e1b0c4b0412c92dc7e",
+      "event": "IOC approves ₹16649 crore for ammonia, refining and petrochemicals",
+      "actor": "Indian Oil Corporation board",
+      "action_type": "Board spending approval",
+      "india_exposure": "Indian energy and chemical production across four states",
+      "mechanism": "Approved capital can expand processing and low-carbon feedstock projects",
+      "reason": "Large board-approved package distinct from earlier shipping and fertilizer trial items",
+      "evidence": [
+        "Indian Oil approves ₹16,649 cr for ammonia, refining, petchem projects",
+        "Indian Oil Corporation's board has approved investments worth ₹16,649 crore in green ammonia, refining and petrochemical projects across four states"
+      ],
+      "decision": "select",
+      "lane": "macro",
+      "materiality": 5,
+      "confidence": "high",
+      "event_key": "ioc-board-ammonia-refining-petrochemicals-capex-december2026"
+    }
+  ]
+}

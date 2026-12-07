@@ -1,0 +1,156 @@
+{
+  "schema_version": 2,
+  "run_id": "20261207T030539Z-f7fddfe5",
+  "created_at": "2026-12-07T03:10:58.458676+00:00",
+  "date": "2026-12-07",
+  "issue": 47,
+  "hero": "Indian Oil approved new investments across four states as Adani Ports took over a Mumbai harbour terminal. Today’s edition also tracks changes to market closing and insolvency rules, a proposed shift in fintech lending, a new motor design and the Centre’s review of spending on women.",
+  "hero_card_ids": [
+    "c2bbc9e1b0c4b0412c92dc7e",
+    "544a9c551888995341079ed9",
+    "0b8cb6088f844bfc0eb5c932",
+    "95a5b141b3d6bd39bde2bd36",
+    "14917fb3b0769865b6ce5019",
+    "de1c09bcc034f737a084dd3d",
+    "a299f46ea419c072c2d799fc"
+  ],
+  "cards": [
+    {
+      "id": "c2bbc9e1b0c4b0412c92dc7e",
+      "lane": "macro",
+      "headline": "Indian Oil approves ₹16,649 cr for ammonia, refining, petchem projects",
+      "brief": "Indian Oil Corporation’s board approved investments worth ₹16,649 crore in green ammonia, refining and petrochemical projects across four states.",
+      "mechanism": "Approving capital across all three areas gives Indian Oil room to pursue new products alongside investment in its existing businesses.",
+      "watch": "Watch for project-level spending schedules and tender awards.",
+      "claims": [
+        {
+          "statement": "Indian Oil Corporation’s board approved investments worth ₹16,649 crore in green ammonia, refining and petrochemical projects across four states.",
+          "evidence": [
+            "Indian Oil Corporation's board has approved investments worth ₹16,649 crore in green ammonia, refining and petrochemical projects across four states"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "544a9c551888995341079ed9",
+      "lane": "macro",
+      "headline": "Adani Ports acquires Karanja Terminal for ₹682 cr, plans ₹2K cr investment",
+      "brief": "Adani Ports acquired the Karanja Terminal in Maharashtra for ₹682.01 crore through an insolvency resolution approved by the Mumbai bench of the National Company Law Tribunal. It plans to invest more than ₹2,000 crore over the next decade to double the terminal’s cargo-handling capacity.",
+      "mechanism": "Extra cargo capacity near the Jawaharlal Nehru Port Authority complex could give Mumbai-area shippers another routing option.",
+      "watch": "Watch for the first expansion contracts and a schedule for adding capacity.",
+      "claims": [
+        {
+          "statement": "Adani Ports acquired the Karanja Terminal in Maharashtra for ₹682.01 crore through an insolvency resolution approved by the Mumbai bench of the National Company Law Tribunal.",
+          "evidence": [
+            "Adani Ports and Special Economic Zone Ltd (APSEZ) has acquired the 5-million-tonne-a-year Karanja Terminal in Maharashtra for Rs 682.01 crore",
+            "The acquisition, approved by the Mumbai bench of the National Company Law Tribunal (NCLT) under the Corporate Insolvency Resolution Process (CIRP)"
+          ]
+        },
+        {
+          "statement": "It plans to invest more than ₹2,000 crore over the next decade to double the terminal’s cargo-handling capacity.",
+          "evidence": [
+            "plans to invest more than Rs 2,000 crore over the next decade to double its cargo-handling capacity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0b8cb6088f844bfc0eb5c932",
+      "lane": "macro",
+      "headline": "Stock market changes from December 7: Closing auction timings, derivatives trading and F&O settlement explained",
+      "brief": "Mint reported that changes from December 7 revise how eligible securities get their closing prices and set a separate method for calculating final settlement prices for expiring derivatives.",
+      "mechanism": "Distinct closing and settlement methods make pricing differences relevant for traders hedging positions across cash and derivatives markets.",
+      "watch": "Watch how cash closing prices and final settlement prices compare on the first affected expiry.",
+      "claims": [
+        {
+          "statement": "Mint reported that changes from December 7 revise how eligible securities get their closing prices and set a separate method for calculating final settlement prices for expiring derivatives.",
+          "evidence": [
+            "Stock market changes from December 7",
+            "The revised framework changes how the closing price of eligible securities is determined and establishes a separate methodology for calculating final settlement prices for expiring derivatives contracts."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "95a5b141b3d6bd39bde2bd36",
+      "lane": "macro",
+      "headline": "Amended IBC Section 12A rules won't cover earlier settlements: NCLAT",
+      "brief": "The National Company Law Appellate Tribunal held that the amended insolvency withdrawal rules apply prospectively. Settlement or withdrawal proposals filed before May 26, 2026 continue under the earlier rules.",
+      "mechanism": "The filing date determines which withdrawal route applies and can shape how creditors and debtors negotiate settlements.",
+      "watch": "Watch how tribunals apply the cutoff to pending withdrawal requests.",
+      "claims": [
+        {
+          "statement": "The National Company Law Appellate Tribunal held that the amended insolvency withdrawal rules apply prospectively.",
+          "evidence": [
+            "which restrict withdrawal of insolvency proceedings after issuance of the first invitation for resolution plans, will operate prospectively"
+          ]
+        },
+        {
+          "statement": "Settlement or withdrawal proposals filed before May 26, 2026 continue under the earlier rules.",
+          "evidence": [
+            "filed before May 26, 2026, will continue to be governed by the unamended Section 12A read with the then-prevailing Regulation 30A of the CIRP Regulations, 2016"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14917fb3b0769865b6ce5019",
+      "lane": "national",
+      "headline": "After women's reservation bill, Centre eyes 20-25% hike in gender budget",
+      "brief": "The Women and Child Development Ministry has asked departments to review their schemes and report relevant allocations as the Centre considers a 20 to 25 percent rise in the gender budget.",
+      "mechanism": "Department reviews can help distinguish added funding from existing spending counted toward gender priorities.",
+      "watch": "Watch for scheme-level allocations in the next budget documents.",
+      "claims": [
+        {
+          "statement": "The Women and Child Development Ministry has asked departments to review their schemes and report relevant allocations as the Centre considers a 20 to 25 percent rise in the gender budget.",
+          "evidence": [
+            "Centre eyes 20-25% hike in gender budget",
+            "The Women and Child Development Ministry has asked departments to review schemes and report relevant allocations."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de1c09bcc034f737a084dd3d",
+      "lane": "tech",
+      "headline": "Flipkart seeks RBI nod to hand its lending licence to PhonePe",
+      "brief": "YourStory reported that Flipkart asked the Reserve Bank of India to approve the transfer of its non-bank lending unit to PhonePe.",
+      "mechanism": "An approved transfer could combine PhonePe’s payments distribution with a regulated lending business inside the same group.",
+      "watch": "Watch for the central bank’s decision and how PhonePe describes its lending plans if approval comes through.",
+      "claims": [
+        {
+          "statement": "YourStory reported that Flipkart asked the Reserve Bank of India to approve the transfer of its non-bank lending unit to PhonePe.",
+          "evidence": [
+            "Walmart-backed Flipkart has asked the RBI to approve transferring its NBFC lending unit to Walmart-controlled PhonePe"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a299f46ea419c072c2d799fc",
+      "lane": "tech",
+      "headline": "Greaves to launch rare-earth-free electric two-wheeler within four months",
+      "brief": "Greaves Electric Mobility has developed and patented a rare-earth-free motor and plans to launch an electric two-wheeler using it within four months, Business Standard reported.",
+      "mechanism": "A motor design that avoids rare-earth inputs could reduce exposure to supply disruptions if Greaves can manufacture it at scale.",
+      "watch": "Watch for the launch and published performance and pricing for the first model.",
+      "claims": [
+        {
+          "statement": "Greaves Electric Mobility has developed and patented a rare-earth-free motor and plans to launch an electric two-wheeler using it within four months, Business Standard reported.",
+          "evidence": [
+            "Greaves to launch rare-earth-free electric two-wheeler within four months",
+            "Greaves Electric Mobility has developed and patented a rare-earth-free motor"
+          ]
+        }
+      ]
+    }
+  ],
+  "catalysts": [
+    {
+      "id": "5cbab4d6096edfeb93cb2459",
+      "date": "2026-12-08",
+      "text": "The US Federal Reserve’s December 8–9 policy meeting begins. Indian bullion investors are watching the meeting for rate guidance that could move gold prices.",
+      "evidence": "US Federal Reserve's December 8-9 policy meeting, which could determine the next major direction for bullion prices."
+    }
+  ],
+  "catalyst_review": "The Federal Reserve meeting begins December 8 and the RSS links it to Indian bullion; its two-day window does not establish a decision on the opening day. The Moga rally has a December 8 date but no concrete policy or seat-sharing deliverable. The Telangana summit spans December 7 to 9 without a December 8 investment announcement in the capture. Maharashtra and the four named states are considering delimitation on December 7, while Fibe, the SpiceJet flight suspension date and LIC applications point to later dates."
+}

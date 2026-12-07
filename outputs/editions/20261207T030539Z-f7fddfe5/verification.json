@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "verdict": "approved",
+  "reviewer": "Codex scheduled editorial session, second evidence pass",
+  "checked_at": "2026-12-07T03:11:29Z",
+  "input_hashes": {
+    "capture.json": "5cfed8747a2e6ea92ba1b9c559d565579b47563d3cd93e3b47b4fd1622225a19",
+    "history.json": "445b9ffc2a9cfd7404796ce77e1f71e84b7aa9ce1c3d8d93d39d9448146649b9",
+    "review.json": "154f9e2bf69d3402b8317ba05e739ca8b611b1db25d7dd759c90f0c412d8affc",
+    "edition.json": "cbeaa711bcd3e9db64bb04421f781dff33220dfbb89c064b77db4808984978c4",
+    "market.json": "07931f4050af8fc33d203933f74d188065d775aeb8a9606c9f3c34d9a32ebdfc"
+  },
+  "template_sha256": "214c7f5301b4e9d4503f24e1f356e6c33c8e55d292ef7f86920b674943de5af3",
+  "candidate_coverage": "Read all 213 title/summary pairs across six cursor batches (0, 40, 80, 120, 160, 200) ending at null, reviewed 256 history entries, and recorded 7 selects, 55 eligible, 42 explicit overlaps and 109 rejects. Compared the DGTR recommendations, SAIL labour forecast, SpiceJet audit, Canada talks and Trackk raise. Trade negotiation optimism adds no milestone to the earlier completed round, while expected state consent is still pending in the evidence.",
+  "hero": "The lead distinguishes Indian Oil board approval and the terminal acquisition. The overview maps to the framework, tribunal ruling, pending lending transfer, motor design and ministry review without introducing other outcomes.",
+  "catalysts": "Mint explicitly dates the US meeting December 8–9 and links it to bullion outcomes in an India-focused story. The module uses the opening date and gives no outcome or decision time. The Moga rally lacks a specified policy deliverable and the Telangana summit has no discrete December 8 milestone in the summaries. Fibe and LIC dates fall later and the reported state sessions fall on December 7.",
+  "cards": [
+    {
+      "id": "c2bbc9e1b0c4b0412c92dc7e",
+      "factual_support": "IOC board approval, amount, four-state scope and the three lines of investment are explicit in Business Standard’s summary; the brief makes no disbursement claim.",
+      "analysis": "The mechanism interprets the investment mix and tender awards or schedules would show conversion from approval to execution.",
+      "novelty": "The ledger’s Indian Oil vessel plan and sustainable aviation fuel supply approval cover different decisions; the fertilizer trial and ACME project are also distinct."
+    },
+    {
+      "id": "544a9c551888995341079ed9",
+      "factual_support": "Business Standard confirms the acquired terminal, exact consideration and Mumbai tribunal approval; the amount and capacity in the second sentence are explicitly planned.",
+      "analysis": "The routing benefit is conditional on delivered capacity; initial contracts and the capacity schedule are observable execution milestones.",
+      "novelty": "Four capture records describe the same closing, grouped under the fullest source; earlier ledger coverage of Mumbai telecom spectrum and other logistics deals is separate."
+    },
+    {
+      "id": "0b8cb6088f844bfc0eb5c932",
+      "factual_support": "Mint’s title supports the December 7 start and the summary explicitly distinguishes eligible cash securities from final settlement of expiring derivatives.",
+      "analysis": "The hedge comparison follows from use of separate methodologies and the first applicable expiry provides an observable test.",
+      "novelty": "The November edition on agricultural and non-agricultural commodity derivative margins covered collateral requirements; this framework concerns closing and settlement prices."
+    },
+    {
+      "id": "95a5b141b3d6bd39bde2bd36",
+      "factual_support": "Business Standard attributes prospective application to NCLAT and specifically places proposals filed before May 26 under the earlier framework.",
+      "analysis": "Pending withdrawals are an observable application of the date boundary; the brief avoids promising that earlier procedures guarantee withdrawal.",
+      "novelty": "The October Supreme Court item concerned attempts to withdraw an approved resolution plan after finances improved; NCLAT here addresses temporal applicability of amended withdrawal rules."
+    },
+    {
+      "id": "14917fb3b0769865b6ce5019",
+      "factual_support": "The Hindustan Times headline describes a contemplated 20 to 25 percent rise and its summary establishes the ministry’s department-level request; no increase is presented as approved.",
+      "analysis": "Reporting allocations may make incremental funds distinguishable from spending already classified as gender-related; the budget would provide observable amounts.",
+      "novelty": "Earlier editions covered Cabinet, Lok Sabha and Parliament steps on reservation and delimitation; this card reports a new administrative request about budget allocations."
+    },
+    {
+      "id": "de1c09bcc034f737a084dd3d",
+      "factual_support": "YourStory’s summary establishes that Flipkart applied to RBI to transfer its NBFC lending unit to PhonePe, without stating permission or transfer completion.",
+      "analysis": "The distribution and lending integration is conditional and the central bank’s decision is the identifiable next step.",
+      "novelty": "PhonePe’s prior appearance covered rebranding its app store and digital goods, while Flipkart’s earlier appearance concerned wholesale logistics; neither covered this application."
+    },
+    {
+      "id": "a299f46ea419c072c2d799fc",
+      "factual_support": "Business Standard’s headline supplies the launch target and the summary supports the already developed and patented motor; neither commits to market share or deliveries.",
+      "analysis": "Less dependence on rare-earth inputs is the plausible design consequence, conditional on manufacturing scale; published model data would show the commercial tradeoffs.",
+      "novelty": "Earlier Ultraviolette capacity and the E100 approval concerned distinct companies and technologies; no prior Greaves motor development or launch item appears in the ledger."
+    }
+  ]
+}

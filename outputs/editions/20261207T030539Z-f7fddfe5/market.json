@@ -1,0 +1,50 @@
+{
+  "fetched_at": "2026-12-07T03:05:51.467521+00:00",
+  "provider": "Yahoo Finance",
+  "quotes": {
+    "Brent": {
+      "change_pct": 1.4187526909582138,
+      "currency": "USD",
+      "current": 92.93000030517578,
+      "kind": "daily-bar-snapshot",
+      "observed_at": "2026-12-07T02:54:09+00:00",
+      "previous": 91.62999725341797,
+      "previous_at": "2026-12-04T05:00:00+00:00",
+      "symbol": "BZ=F"
+    },
+    "Nifty 50": {
+      "change_pct": 0.19650424245083453,
+      "currency": "INR",
+      "current": 25698.900390625,
+      "kind": "daily-bar-snapshot",
+      "observed_at": "2026-12-04T03:45:00+00:00",
+      "previous": 25648.5,
+      "previous_at": "2026-12-03T03:45:00+00:00",
+      "symbol": "^NSEI"
+    },
+    "Sensex": {
+      "change_pct": 0.5152739339049361,
+      "currency": "INR",
+      "current": 83796.9375,
+      "kind": "daily-bar-snapshot",
+      "observed_at": "2026-12-04T03:45:00+00:00",
+      "previous": 83367.3671875,
+      "previous_at": "2026-12-03T03:45:00+00:00",
+      "symbol": "^BSESN"
+    },
+    "USD/INR": {
+      "change_pct": 0.7696467040354094,
+      "currency": "INR",
+      "current": 92.95999908447266,
+      "kind": "daily-bar-snapshot",
+      "observed_at": "2026-12-07T03:03:54+00:00",
+      "previous": 92.25,
+      "previous_at": "2026-12-04T00:00:00+00:00",
+      "symbol": "INR=X"
+    }
+  },
+  "raw_path": "raw/market-fetch-030551467521.json",
+  "raw_sha256": "415a076a038bc07146141e91d2bbd57e0145fc0a10afa16c43f97e3ba5f1c46d",
+  "run_id": "20261207T030539Z-f7fddfe5",
+  "schema_version": 2
+}
