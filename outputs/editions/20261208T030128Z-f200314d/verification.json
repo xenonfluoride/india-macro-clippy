@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "verdict": "approved",
+  "reviewer": "Codex, separate December 8 evidence check in the editorial session",
+  "checked_at": "2026-12-08T03:10:47Z",
+  "input_hashes": {
+    "capture.json": "d326b83d0a612df407dd0d331c9e82f4aec1393f603773a1915ce7b1894e5b72",
+    "history.json": "593a3c079e7630c85695238ad3ddebc9890d8d8f0b2e4e796b4833708ecb1a4b",
+    "review.json": "cd9df6d7d65e3ef320922924bdf24181ab0e0fa5d6349bfb4a6e5a574e5c2412",
+    "edition.json": "e8fc5fe517264da8b7fc404b2545918641bd263a78e8eb363dd549a77726f705",
+    "market.json": "096849e42765f326ca791dfc9c3fbaea3eba3a649d8c6766165942e8fb026e05"
+  },
+  "template_sha256": "6583433953ba592a9a58f0e662228da78073cc14a1f04204d3d2197e60688f27",
+  "candidate_coverage": "All 312 captured title-summary pairs across 13 successful feeds were reviewed in eight consecutive pages through the null cursor, with 263 accepted history records checked. The review records 143 rejects, 113 eligible alternatives, 49 explicit overlaps, six selections and one update. Alternatives included the hospital share swap, transmission contract and reported installed power capacity. The earlier Indian Oil approval was excluded for repetition.",
+  "hero": "Each clause maps to one of the seven final cards. The hero separates economist forecasts from the actual hike, financing signatures from capital deployment, the ratification count from future votes, two warning installations from planned expansion, LG's plan from production and the Zydus agreement from market entry.",
+  "catalysts": "The sole item is the Bay of Bengal forecast, whose RSS title and summary specify intensification around December 9. The text preserves uncertainty and adds no claim about landfall, impacts or confirmed storm formation. Other previews either lack a dated India-relevant policy outcome for December 9 or concern routine products or foreign issuers.",
+  "cards": [
+    {
+      "id": "2fff338ee5c32052b3d37cd2",
+      "factual_support": "The Economic Times summary explicitly gives a completed 50-basis-point hike to 6%, the revised 6.50% peak forecasts and the three named forecasters. It does not establish a future RBI decision.",
+      "analysis": "The borrowing-cost effect is conditional on lender pass-through. Inflation and lending rates are prospective observations separate from the completed policy move.",
+      "novelty": "No previous accepted card contains this December post-hike forecast revision. The 6.25% February poll and HSBC pause call are separate forecasts and have not been merged into this card."
+    },
+    {
+      "id": "96e472791ccf44358eda05b6",
+      "factual_support": "The headline backs 20% growth in equity inflows to $42.33 billion. The summary separately supports 20.9% total growth to $60.91 billion and the three source jurisdictions.",
+      "analysis": "The mechanism distinguishes access to equity capital from net flows, and the signal asks whether more source countries contribute in a later release.",
+      "novelty": "September's previously covered RBI net FDI number measures a single month after outflows. This card uses the separate April–September equity and total inflow figures."
+    },
+    {
+      "id": "d8164fa9e637491ef866583c",
+      "factual_support": "The bank's press release as quoted in RSS supports the $1.25 billion signed aggregate, seven Indian counterparties, and the storage and transport scope. Signed financing does not establish disbursement.",
+      "analysis": "The channel is credit via Indian financial institutions. First project allocations are a later deployment signal and are not claimed as completed.",
+      "novelty": "No older card covers these seven agreements. Parallel AU and Union Bank coverage describes individual facilities and a broader $1.55 billion programme figure, which the card does not combine with this signed total."
+    },
+    {
+      "id": "df2733a063a922143f02998e",
+      "factual_support": "The title gives five completed state ratifications. The summary gives at least 13 expected considerations this week and identifies Maharashtra as tabled with a Tuesday vote expected.",
+      "analysis": "The mechanism describes the constitutional process without asserting changed seat counts now. The watch asks for completed votes among the expected considerations.",
+      "novelty": "December 4 recorded Parliament's passage. Five state ratifications are a new stage. State-session reports are grouped under this count, without treating Maharashtra as already ratified."
+    },
+    {
+      "id": "b295b60cbf8740d852cdb24b",
+      "factual_support": "The headline supports only two completed early-warning installations and a 195-lake target in three years. The summary names NDMA and says it will review the systems before expansion.",
+      "analysis": "The mechanism conditions evacuation time on local response and makes no claim of evacuation success. The watch names a review detail and the next coverage decisions.",
+      "novelty": "None of the earlier accepted cards covers these glacial-lake systems. Existing flood-zoning and infectious-disease warnings are separate programmes."
+    },
+    {
+      "id": "6ad889585b0868f175e9a7fc",
+      "factual_support": "The headline and summary identify LG Electronics India, Sri City, initial passenger-vehicle telematics and expected production and sales in 2028. These are company plans.",
+      "analysis": "Domestic sourcing is a possible effect of production. Construction and customer awards are observable milestones without claims that either has already occurred.",
+      "novelty": "The second Business Standard record describes the same plan and is linked as a duplicate. Historical automotive manufacturing and component projects involve other companies or products."
+    },
+    {
+      "id": "884b6bdc7f49d4753eeebba1",
+      "factual_support": "The headline names the planned global rights acquisition and the summary assigns global development and commercialization to Zydus with terms undisclosed. The reference drug's headline figure is not presented as deal value.",
+      "analysis": "The route to market is expressly conditional on development and regulatory steps. Market choices and filing plans are forward signals without an assumed approval or launch.",
+      "novelty": "The ledger contains other healthcare and pharmaceutical developments, including a Zydus Wellness claims notice, but no earlier account of the Richter biosimilar rights agreement."
+    }
+  ]
+}

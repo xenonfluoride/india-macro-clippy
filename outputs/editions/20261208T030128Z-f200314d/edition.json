@@ -1,0 +1,185 @@
+{
+  "schema_version": 2,
+  "run_id": "20261208T030128Z-f200314d",
+  "created_at": "2026-12-08T03:09:56.392881+00:00",
+  "date": "2026-12-08",
+  "issue": 48,
+  "hero": "Economists raised their peak-rate forecasts after the RBI hike, and new data showed stronger first-half foreign equity inflows. AIIB signed clean-energy financing deals, five states ratified the delimitation bill and two glacial lakes gained early warnings. LG India outlined a Sri City telematics facility, and Zydus agreed to take on global development and commercialization of a Richter biosimilar.",
+  "hero_card_ids": [
+    "2fff338ee5c32052b3d37cd2",
+    "96e472791ccf44358eda05b6",
+    "d8164fa9e637491ef866583c",
+    "df2733a063a922143f02998e",
+    "b295b60cbf8740d852cdb24b",
+    "6ad889585b0868f175e9a7fc",
+    "884b6bdc7f49d4753eeebba1"
+  ],
+  "cards": [
+    {
+      "id": "2fff338ee5c32052b3d37cd2",
+      "lane": "macro",
+      "headline": "RBI's jumbo hike makes economists lift their India peak rate forecasts",
+      "brief": "Some economists raised their peak repo-rate forecasts to 6.5% after the RBI lifted the rate by 50 basis points to 6%, The Economic Times reported. BofA Global Research, Capital Economics and Axis Bank expect further increases.",
+      "mechanism": "If lenders pass through the higher policy rate, households and businesses could face higher borrowing costs.",
+      "watch": "Watch the next inflation reading and whether banks raise their lending rates.",
+      "claims": [
+        {
+          "statement": "Some economists raised their peak repo-rate forecasts to 6.5% after the RBI lifted the rate by 50 basis points to 6%, The Economic Times reported.",
+          "evidence": [
+            "The RBI’s surprise 50-basis-point repo rate hike to 6% has prompted economists to raise their terminal rate forecasts to 6.50%"
+          ]
+        },
+        {
+          "statement": "BofA Global Research, Capital Economics and Axis Bank expect further increases.",
+          "evidence": [
+            "BofA Global Research, Capital Economics and Axis Bank expect further rate increases"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "96e472791ccf44358eda05b6",
+      "lane": "macro",
+      "headline": "FDI equity inflows rise 20% to $42.33 billion in April-Sept: Govt data",
+      "brief": "Foreign direct investment equity inflows rose 20% to $42.33 billion in April–September, according to government data reported by Business Standard. Total FDI reached $60.91 billion, up 20.9%, with higher investments from Mauritius, Japan and the United Arab Emirates supporting the equity figure.",
+      "mechanism": "Higher foreign equity inflows can broaden access to capital for Indian companies, while net flows also depend on money leaving the country.",
+      "watch": "Watch whether the next release shows gains from a wider set of source countries.",
+      "claims": [
+        {
+          "statement": "Foreign direct investment equity inflows rose 20% to $42.33 billion in April–September, according to government data reported by Business Standard.",
+          "evidence": [
+            "FDI equity inflows rise 20% to $42.33 billion in April-Sept: Govt data"
+          ]
+        },
+        {
+          "statement": "Total FDI reached $60.91 billion, up 20.9%, with higher investments from Mauritius, Japan and the United Arab Emirates supporting the equity figure.",
+          "evidence": [
+            "Total FDI grew 20.9 per cent to $60.91 billion in April-September, with equity inflows supported by higher investments from Mauritius, Japan and the United Arab Emirates"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d8164fa9e637491ef866583c",
+      "lane": "macro",
+      "headline": "AIIB signs $1.25 bn deals with 7 Indian institutions for green energy",
+      "brief": "The Asian Infrastructure Investment Bank signed $1.25 billion in financing agreements with seven Indian financial institutions for renewable energy and related investments. The bank said eligible uses include battery energy storage and sustainable transport.",
+      "mechanism": "Local lenders can use the financing to extend credit to eligible projects.",
+      "watch": "Watch for the lenders to announce their first project allocations under the agreements.",
+      "claims": [
+        {
+          "statement": "The Asian Infrastructure Investment Bank signed $1.25 billion in financing agreements with seven Indian financial institutions for renewable energy and related investments.",
+          "evidence": [
+            "has signed financing agreements totalling USD 1.25 billion with seven Indian financial institutions to support investments in renewable energy and related fields"
+          ]
+        },
+        {
+          "statement": "The bank said eligible uses include battery energy storage and sustainable transport.",
+          "evidence": [
+            "The AIIB financing will cover battery energy storage systems, sustainable transportation and other climate mitigation activities"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df2733a063a922143f02998e",
+      "lane": "national",
+      "headline": "Delimitation bill ratified by 5 states; more to follow",
+      "brief": "Five states have ratified the delimitation bill, Hindustan Times reported. At least 13 more states are expected to consider the bills this week.",
+      "mechanism": "Ratification advances the constitutional process for changing how seats are allocated.",
+      "watch": "Watch which of the expected state votes result in formal ratification.",
+      "claims": [
+        {
+          "statement": "Five states have ratified the delimitation bill, Hindustan Times reported.",
+          "evidence": [
+            "Delimitation bill ratified by 5 states; more to follow"
+          ]
+        },
+        {
+          "statement": "At least 13 more states are expected to consider the bills this week.",
+          "evidence": [
+            "At least 13 more states are expected to consider the bills this week."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b295b60cbf8740d852cdb24b",
+      "lane": "national",
+      "headline": "2 glacial lakes get early warning systems as NDMA sets 3-year target to cover 195 vulnerable lakes",
+      "brief": "Two glacial lakes have received early warning systems, and the National Disaster Management Authority is targeting coverage of 195 vulnerable lakes within three years, Hindustan Times reported. The authority will review the systems before expanding coverage.",
+      "mechanism": "Earlier warnings can give downstream communities more time to evacuate when local response plans work.",
+      "watch": "Watch for the review to specify how alerts reach people downstream and which lakes are covered next.",
+      "claims": [
+        {
+          "statement": "Two glacial lakes have received early warning systems, and the National Disaster Management Authority is targeting coverage of 195 vulnerable lakes within three years, Hindustan Times reported.",
+          "evidence": [
+            "2 glacial lakes get early warning systems as NDMA sets 3-year target to cover 195 vulnerable lakes",
+            "The National Disaster Management Authority will review the warning systems before it covers the remaining lakes"
+          ]
+        },
+        {
+          "statement": "The authority will review the systems before expanding coverage.",
+          "evidence": [
+            "The National Disaster Management Authority will review the warning systems before it covers the remaining lakes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6ad889585b0868f175e9a7fc",
+      "lane": "tech",
+      "headline": "LG Electronics India to set up automotive solutions facility at Sri City",
+      "brief": "LG Electronics India plans to set up an automotive facility at Sri City, initially focused on telematics for passenger vehicles. Production and sales are expected in 2028.",
+      "mechanism": "Local telematics manufacturing could give Indian vehicle makers a domestic source for connected-car components.",
+      "watch": "Watch for construction milestones and the first automaker supply agreements.",
+      "claims": [
+        {
+          "statement": "LG Electronics India plans to set up an automotive facility at Sri City, initially focused on telematics for passenger vehicles.",
+          "evidence": [
+            "LG Electronics India to set up automotive solutions facility at Sri City",
+            "LG Electronics India will initially focus on telematics solutions for passenger vehicles"
+          ]
+        },
+        {
+          "statement": "Production and sales are expected in 2028.",
+          "evidence": [
+            "production and sales at its Sri City manufacturing facility expected in 2028"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "884b6bdc7f49d4753eeebba1",
+      "lane": "tech",
+      "headline": "Zydus to acquire global rights to Richter's biosimilar of $1.5 billion drug",
+      "brief": "Zydus agreed to acquire the global rights to Richter’s biosimilar and will take charge of its development and commercialization, Business Standard reported. The financial terms were undisclosed.",
+      "mechanism": "Global rights give Zydus a route into additional markets if the biosimilar clears the required development and regulatory steps.",
+      "watch": "Watch for Zydus to name its first target markets and outline the filing timetable.",
+      "claims": [
+        {
+          "statement": "Zydus agreed to acquire the global rights to Richter’s biosimilar and will take charge of its development and commercialization, Business Standard reported.",
+          "evidence": [
+            "Zydus to acquire global rights to Richter's biosimilar",
+            "with Zydus taking charge of global development and commercialisation"
+          ]
+        },
+        {
+          "statement": "The financial terms were undisclosed.",
+          "evidence": [
+            "financial terms were not disclosed"
+          ]
+        }
+      ]
+    }
+  ],
+  "catalysts": [
+    {
+      "id": "c37d442dc6bf0cba0c179a31",
+      "date": "2026-12-09",
+      "text": "A Bay of Bengal depression is forecast to strengthen into a cyclonic storm around December 9.",
+      "evidence": "The system is likely to move west-southwestwards and further intensify into a cyclonic storm around December 9."
+    }
+  ],
+  "catalyst_review": "The Bay of Bengal forecast explicitly identifies December 9 as the likely intensification window. The OnePlus launch is a routine product release, Nvidia’s expected Wednesday filing has no specific India exposure in the capture, Maharashtra’s expected vote is Tuesday December 8, and the foreign tour and relevant IPO listings fall later. The Fed coverage mentions a pending decision without establishing a December 9 India-time release."
+}
