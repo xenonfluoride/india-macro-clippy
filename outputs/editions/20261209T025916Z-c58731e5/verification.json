@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "verdict": "approved",
+  "reviewer": "Codex newsletter editorial session, separate semantic pass",
+  "candidate_coverage": "Read all 317 titles and summaries across eight context pages at offsets 0–280 through a null cursor, including thin wire excerpts, apparent recaps, and all rejected alternatives. Reviewed the 270 prior ledger entries. The capture contains 13 successful feeds. The review records five selections, two updates, 135 eligible alternatives, 113 rejections and 62 duplicates attached to explicit representatives. The Khavda storage milestone, Canada investment request and Telangana health report were substantive alternatives. The e-way bill report was near the end of its freshness window.",
+  "hero": "The overview tracks all seven cards. The position change is attributed, Scotch clearance is provisional, the loan and ITI plans are secured and approved respectively, the Aravalli position is the panel's, and the content notice exception and TCS integration match their bounded claims.",
+  "catalysts": "The Mint Markets source was published Wednesday December 9 and places the rate decision early Thursday India time, establishing December 10. The copy omits the projected direction and magnitude of the decision. The December 7 issue's earlier catalyst was the start of the Fed meeting on December 8. The tour departure and Fibe IPO were dated alternatives, while the Kaani intensification forecast was for December 9 and the projected Maldives crossing about December 11.",
+  "cards": [
+    {
+      "id": "72f5bda251a849558014ab3e",
+      "factual_support": "The Mint headline gives up to $20 billion and its summary says intervention began to be reduced after the rupee rose about 3% in November. The evidence supports the magnitude as a reported upper bound.",
+      "analysis": "Expected forward-dollar availability is a plausible transmission channel from a smaller short position. A later position release and the offshore–onshore forward gap are observable tests.",
+      "novelty": "The accepted RBI story repriced peak repo expectations after the December policy hike. This report covers a distinct balance and intervention channel."
+    },
+    {
+      "id": "a0a3c4d2ef0c786a3e60fa06",
+      "factual_support": "The source dates the CBIC letter to December 7 and explicitly says Customs was directed to allow provisional clearance at the trade pact rate pending resolution.",
+      "analysis": "The capital tie-up channel is conditional on clearance and consistent with detentions described in RSS. The brief claims the direction was issued and the watch asks whether consignments are actually released.",
+      "novelty": "The November 19 and 25 entries covered the higher classification rate, detained consignments, and work to resolve the problem. December 7 brings a specific clearance direction from CBIC."
+    },
+    {
+      "id": "8dc41f30e94fb45238eb3473",
+      "factual_support": "The summary names Adani Urban Developers, HUDCO, Mumbai, ₹5,000 crore, the term loan and the first phase. It attributes future phased disbursement to the companies.",
+      "analysis": "A progress-linked release of funds is the channel connecting debt to construction. The first actual disbursement and funded work provide a distinct check.",
+      "novelty": "The ledger contains other Adani projects and transactions with separate counterparties, including the Karanja acquisition, and no Dharavi phase-one HUDCO term loan."
+    },
+    {
+      "id": "e3764c7bd696f130743f9b7c",
+      "factual_support": "The title supplies eight ITI clusters and six states. The summary supports ₹1,769.18 crore of approved PM-SETU plans and the brief stays at approval stage.",
+      "analysis": "Employer feedback is a plausible route from industry partnerships to course alignment. Named firms, funded courses and eventual placements would test implementation.",
+      "novelty": "The archived job-matching portal and shortage index cover national labour information. These approvals concern training investments at institutes."
+    },
+    {
+      "id": "8a13e9b72911d5354c63d0d0",
+      "factual_support": "The title supports landscape-wide protection, and the summary attributes the 100-metre objection and the concern about excluded land to a Supreme Court-appointed panel.",
+      "analysis": "Connected lower terrain is a potential protection channel, and the next observable decision is the court's treatment of the recommendation and boundaries.",
+      "novelty": "The ledger has no prior card on the Aravalli panel or this elevation-test recommendation. The draft attributes the policy position to the panel."
+    },
+    {
+      "id": "3a0a36b3fa7d8ead521fbfd6",
+      "factual_support": "The Hindustan Times headline supports the named ministry and the national security scope of the exemption. The summary describes the government's Section 69A blocking power. The brief makes no specific claim about a new rule number or timing.",
+      "analysis": "Information available to challenge a block could depend on notice. Later qualification and documentation guidance would clarify the exemption's practical reach.",
+      "novelty": "December 4 covered the ministry's general user-notification request. The current report identifies an exception for national-security-related blocks."
+    },
+    {
+      "id": "e40acfa811b74dfeea100118",
+      "factual_support": "The headline establishes selection and the first systems integrator role. The summary presents faster crash simulation and safety assessment as purposes of the collaboration.",
+      "analysis": "More simulations before physical testing constitute a possible engineering workflow gain. The first deployment and observed run time are follow-up evidence.",
+      "novelty": "Other accepted enterprise AI and engineering stories used different counterparties and applications. Parallel fresh coverage of TCS and Mistral is linked to this specific model selection."
+    }
+  ],
+  "input_hashes": {
+    "capture.json": "431cb07692068243e47c6ec995f6437dc993e84cf9a8a1a08a81c93733af65ca",
+    "history.json": "e3720d30685649173c48f74db26590612b1e7fc5f765f76df07f29da85e2098b",
+    "review.json": "00d4ea9fa36d226405ace5431b110408a0b53df44c28cc6e8f7e9af5ff7b2232",
+    "edition.json": "0e94d08a0db90b87a1a472780041c9eedd83ba9db0f446d4b7bac478ed292fad",
+    "market.json": "41f67e66eb4f3b9721c340748da7ac44b0495d4f4b8e8160f53c584be6e37bc4"
+  },
+  "template_sha256": "6583433953ba592a9a58f0e662228da78073cc14a1f04204d3d2197e60688f27",
+  "checked_at": "2026-12-09T03:07:22.375671+00:00"
+}

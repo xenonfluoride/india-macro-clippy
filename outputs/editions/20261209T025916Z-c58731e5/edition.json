@@ -1,0 +1,152 @@
+{
+  "schema_version": 2,
+  "run_id": "20261209T025916Z-c58731e5",
+  "created_at": "2026-12-09T03:06:33.937404+00:00",
+  "date": "2026-12-09",
+  "issue": 49,
+  "hero": "The RBI reportedly trimmed its offshore short dollar position, while Customs opened a provisional route for bulk Scotch imports. Mumbai’s Dharavi project secured a phased loan and the Skill Ministry cleared eight training plans. An Aravalli panel challenged the elevation test, MeitY carved out a national security exception to takedown notices, and TCS took on integration work for an automotive simulation model.",
+  "hero_card_ids": [
+    "72f5bda251a849558014ab3e",
+    "a0a3c4d2ef0c786a3e60fa06",
+    "8dc41f30e94fb45238eb3473",
+    "e3764c7bd696f130743f9b7c",
+    "8a13e9b72911d5354c63d0d0",
+    "3a0a36b3fa7d8ead521fbfd6",
+    "e40acfa811b74dfeea100118"
+  ],
+  "cards": [
+    {
+      "id": "72f5bda251a849558014ab3e",
+      "lane": "macro",
+      "headline": "RBI cuts offshore short dollar bets by up to $20 billion as rupee rebounds 3% in November",
+      "brief": "Mint reports that the Reserve Bank of India cut its offshore short dollar positions by up to $20 billion as the rupee recovered about 3% in November.",
+      "mechanism": "A smaller offshore short dollar position can change how much forward-dollar supply the market expects from the central bank.",
+      "watch": "Watch whether subsequent position data confirm the scale of the reduction and whether the gap between offshore and onshore rupee forward rates moves.",
+      "claims": [
+        {
+          "statement": "Mint reports that the Reserve Bank of India cut its offshore short dollar positions by up to $20 billion as the rupee recovered about 3% in November.",
+          "evidence": [
+            "RBI cuts offshore short dollar bets by up to $20 billion as rupee rebounds 3% in November",
+            "RBI has begun reducing its currency-market intervention after the rupee rose about 3% in November"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a0a3c4d2ef0c786a3e60fa06",
+      "lane": "macro",
+      "headline": "GTRI welcomes relief for bulk Scotch importers, seeks early resolution",
+      "brief": "In a December 7 letter, the Central Board of Indirect Taxes and Customs directed officers to allow provisional clearance of bulk Scotch whisky imports at the preferential India–UK trade pact rate while the classification dispute remains open.",
+      "mechanism": "Provisional clearance can get stock moving and reduce the capital importers have tied up in detained shipments.",
+      "watch": "Watch for the final tariff classification and whether Customs clears the consignments caught in the dispute.",
+      "claims": [
+        {
+          "statement": "In a December 7 letter, the Central Board of Indirect Taxes and Customs directed officers to allow provisional clearance of bulk Scotch whisky imports at the preferential India–UK trade pact rate while the classification dispute remains open.",
+          "evidence": [
+            "the Central Board of Indirect Taxes and Customs (CBIC), through a letter dated December 7, 2026, has directed Customs authorities to allow provisional clearance of consignments at the preferential tariff rate under the India-UK Comprehensive Economic and Trade Agreement (CETA), pending resolution of the classification dispute"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8dc41f30e94fb45238eb3473",
+      "lane": "macro",
+      "headline": "Adani secures ₹5,000 cr Hudco loan for first phase of Dharavi redevelopment",
+      "brief": "Adani Urban Developers secured a ₹5,000 crore term loan from HUDCO for the first phase of the Dharavi redevelopment in Mumbai. The companies said the loan would be disbursed in phases as work progresses.",
+      "mechanism": "Phased disbursement ties the availability of construction funding to progress on the ground.",
+      "watch": "Watch for the first disbursement and the housing or rehabilitation milestone it funds.",
+      "claims": [
+        {
+          "statement": "Adani Urban Developers secured a ₹5,000 crore term loan from HUDCO for the first phase of the Dharavi redevelopment in Mumbai.",
+          "evidence": [
+            "Adani Urban Developers Pvt Ltd (AUDPL)",
+            "has secured a Rs 5,000-crore term loan from state-owned Housing and Urban Development Corporation Ltd (HUDCO) to finance the first phase of the Dharavi Redevelopment Project in Mumbai"
+          ]
+        },
+        {
+          "statement": "The companies said the loan would be disbursed in phases as work progresses.",
+          "evidence": [
+            "The financing will be disbursed in phases as the project progresses, the companies said"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3764c7bd696f130743f9b7c",
+      "lane": "national",
+      "headline": "Skill ministry clears industry partnerships for 8 ITI clusters in 6 states",
+      "brief": "The Skill Ministry cleared industry partnerships for eight industrial training institute clusters across six states, approving ₹1,769.18 crore of investment plans under PM-SETU.",
+      "mechanism": "Industry partners can give industrial training institutes a clearer view of which technical skills local employers need.",
+      "watch": "Watch for named employer partners, courses funded under the plans and placement outcomes for the first trainees.",
+      "claims": [
+        {
+          "statement": "The Skill Ministry cleared industry partnerships for eight industrial training institute clusters across six states, approving ₹1,769.18 crore of investment plans under PM-SETU.",
+          "evidence": [
+            "Skill ministry clears industry partnerships for 8 ITI clusters in 6 states",
+            "The ministry approved eight investment plans worth ₹1,769.18 crore under the PM-SETU scheme"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8a13e9b72911d5354c63d0d0",
+      "lane": "national",
+      "headline": "Aravallis need landscape-wide protection, says Supreme Court panel",
+      "brief": "A Supreme Court-appointed panel recommended landscape-wide protection for the Aravallis and warned that a definition based on a 100-metre elevation threshold could leave large areas outside legal protection.",
+      "mechanism": "A definition that covers connected terrain could also bring lower-lying land into conservation and land-use reviews.",
+      "watch": "Watch whether the Supreme Court adopts the recommendation and which boundaries it sets for protected land.",
+      "claims": [
+        {
+          "statement": "A Supreme Court-appointed panel recommended landscape-wide protection for the Aravallis and warned that a definition based on a 100-metre elevation threshold could leave large areas outside legal protection.",
+          "evidence": [
+            "Aravallis need landscape-wide protection, says Supreme Court panel",
+            "A Supreme Court-appointed expert panel has recommended against defining the Aravalli hills as landforms with an elevation of 100 metres or above",
+            "outside the scope of appropriate conservation and legal protection"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3a0a36b3fa7d8ead521fbfd6",
+      "lane": "national",
+      "headline": "MeitY exempts national security-related content blocks from takedown notice rule",
+      "brief": "MeitY exempted national security-related content blocks from the takedown notice rule.",
+      "mechanism": "When users receive no notice, they may have less information to work out why their content became inaccessible and what remedy is available.",
+      "watch": "Watch for guidance on which orders qualify for the exemption and what platforms should document when applying it.",
+      "claims": [
+        {
+          "statement": "MeitY exempted national security-related content blocks from the takedown notice rule.",
+          "evidence": [
+            "MeitY exempts national security-related content blocks from takedown notice rule"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e40acfa811b74dfeea100118",
+      "lane": "tech",
+      "headline": "TCS selected as first systems integrator for Mistral's Crash Dynamics model",
+      "brief": "TCS was selected as the first systems integrator for Mistral’s Crash Dynamics model, in a collaboration aimed at speeding up vehicle crash simulations and assessing safety performance.",
+      "mechanism": "Faster simulations could let vehicle engineers compare more designs before deciding what to test physically.",
+      "watch": "Watch for the first automaker deployment and a measured change in simulation turnaround time.",
+      "claims": [
+        {
+          "statement": "TCS was selected as the first systems integrator for Mistral’s Crash Dynamics model, in a collaboration aimed at speeding up vehicle crash simulations and assessing safety performance.",
+          "evidence": [
+            "TCS selected as first systems integrator for Mistral's Crash Dynamics model",
+            "The collaboration will combine TCS' engineering expertise with Mistral's Physics AI model to accelerate crash simulations, assess safety performance and explore wider automotive applications"
+          ]
+        }
+      ]
+    }
+  ],
+  "catalysts": [
+    {
+      "date": "2026-12-10",
+      "text": "The US Federal Reserve is expected to announce its rate decision early Thursday India time. Watch its guidance for the path of US rates and the rupee’s response.",
+      "evidence": "The US Federal Reserve is widely expected to raise rates by 25 basis points early Thursday India time",
+      "id": "d3e856b68dea7e10de9a8f8d"
+    }
+  ],
+  "catalyst_review": "The December 9 Mint report places the Fed decision early Thursday India time, which is December 10. The decision and guidance matter for Indian currency and funding markets. Modi's trade tour also begins December 10 and Fibe opens its IPO that day. The published signing date for the EU deal is December 16 and the Ganga treaty expiration is December 12. Kaani's observed formation and latest intensification forecasts refer to December 8 or 9, with the Maldives crossing projected around December 11."
+}
