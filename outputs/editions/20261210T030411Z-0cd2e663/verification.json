@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "verdict": "approved",
+  "reviewer": "Codex scheduled editorial session, separate verification pass",
+  "checked_at": "2026-12-10T03:11:56.478989+00:00",
+  "input_hashes": {
+    "capture.json": "0b2dc9ea2270526ed2d628582a8a5b52b3138e5ee79a0aaa1a8c7a66e2cdde83",
+    "history.json": "0c8e5d216429b1b417bde6afebfcfa09fe6b138ec8c87b178441b7f791ffee33",
+    "review.json": "d826c77ab8c4177fdbb71b1bdef0abfb74aae7eae210690d59da1feffe264c52",
+    "edition.json": "9347d4c1ad38fb5930a887bb86760a4371c4dc4c3e96056e2d78f52a363346a3",
+    "market.json": "fb189e6e3e42b00e3d456c01dc9e97a8c8ac3f9f310a2e0821f5cff305e81178"
+  },
+  "template_sha256": "6583433953ba592a9a58f0e662228da78073cc14a1f04204d3d2197e60688f27",
+  "candidate_coverage": "Read 262 records across seven complete cursor pages through a null cursor and reviewed 277 history entries. Documented six selections, one update, 103 eligible alternatives, 107 rejections and 45 linked overlaps. Considered the SAIL sale, Jane Street tribunal order, PhonePe results, BCG capability-centre forecast, CPI poll and Tata Sons prospective IPO timetable. Both Business Standard URLs returned HTTP 403 on three attempts today; the previous successful live captures showed no recurring 403 for the two endpoints. The remaining eleven configured sources yielded evidence and the independent Yahoo snapshot supplied all four instruments.",
+  "hero": "Checked the seven mentions against the seven cards. The Fed rate move is completed, Sagarmala is approved, the Canadian pledge is sought, the conviction rule is a court holding, ratifications are state steps, Oolka raised capital, and the RBI report is open for feedback.",
+  "catalysts": "The exact IMD forecast describes crossing the Maldives on December 11 during morning to noon. The note keeps the expected location, time and uncertain status. It adds a specific projected crossing to the previously monitored regional cyclone. The Fed and Fibe dates are December 10, Ottawa is Saturday, and the CPI and WPI records are forecasts without a December 11 release date. One distinct candidate supplies the sole closing item.",
+  "cards": [
+    {
+      "id": "bdf1e8da07ef92a09a2df36e",
+      "factual_support": "The selected Mint RSS gives a unanimous 25 basis point move to 4.00–4.25 percent and further increases signalled next year. In this December 2026 record next year is 2027. The conflicting range in a separate US equities summary is excluded.",
+      "analysis": "Dollar funding and the rupee are a plausible transmission channel. The watch names yields and FX without asserting any immediate Indian market move.",
+      "novelty": "This is the realised December decision after the prior edition carried the upcoming meeting as a catalyst. It is distinct from previously reported RBI tightening."
+    },
+    {
+      "id": "d1f0bd5145acd50952e65f20",
+      "factual_support": "The Hindustan Times headline supports scheme approval and ten years, and the summary lists ports, islands, coastal communities and shipping. A second feed headline differs by one crore, so the factual bullets omit an amount and the original headline is preserved.",
+      "analysis": "The freight connection is prospective and the suggested project and funding list is a practical signal of implementation after programme clearance.",
+      "novelty": "This is the new national programme approval, distinct from the prior edition on the Karanja terminal acquisition and individual logistics projects."
+    },
+    {
+      "id": "385c9e54457960e52194c882",
+      "factual_support": "The headline attributes the investment request to an envoy, and the summary specifies better agricultural access and discussions of zero duties on Canadian lentils and yellow peas. It supplies no completed trade agreement or pledge.",
+      "analysis": "The pulse-import channel is conditional on lower duties, and the watch points to published tariff detail or an actual investment commitment.",
+      "novelty": "The concrete proposed investment-for-access exchange is new. The simultaneous headline about the bilateral trade target is grouped as related coverage, without adding its target to this card."
+    },
+    {
+      "id": "d9e4a418c7fe46788bab65d7",
+      "factual_support": "The RSS explicitly requires disclosure of every criminal conviction regardless of prison term or punishment. It also names Malhotra, the 2024 Vijaypur bypoll and Rawat as the declared winner after the prior decision was affirmed.",
+      "analysis": "Candidate scrutiny follows from fuller disclosure; possible Election Commission guidance is presented as a next signal and has no implied issuance.",
+      "novelty": "Earlier coverage concerned who can challenge false affidavits and the need for Election Commission sanction. This judgment specifies which convictions candidates must disclose."
+    },
+    {
+      "id": "8660458479111f88ee82d6bc",
+      "factual_support": "The headline supplies three northeastern states, and the summary gives Wednesday, the Constitution (132nd Amendment) Bill and nine total ratifications. The card uses the reported total without adding three to the five-state tally.",
+      "analysis": "The watch stays with additional state votes. The mechanism describes the approval process without implying that boundaries have changed or the measure has taken effect.",
+      "novelty": "The December 8 edition reported five state ratifications. This update records three further northeastern ratifications on Wednesday and the new reported total of nine."
+    },
+    {
+      "id": "5c92a9b3358b5bc51b1c6d1d",
+      "factual_support": "The Inc42 headline identifies the quantum-safety purpose, and its truncated summary still explicitly confirms report submission by the Q-SAFE committee and an RBI public-feedback request. No individual security requirement is asserted.",
+      "analysis": "Planning upgrades is a conditional benefit of common guidance. Any RBI milestones remain a prospective next step.",
+      "novelty": "The domestic committee report and feedback request are distinct from prior RBI guidance on breach recovery and earlier general security-audit coverage."
+    },
+    {
+      "id": "00ea85153f76c32916f942b7",
+      "factual_support": "Mint reports a $45 million raise, and names Dhruva, its credit and personal finance purpose and plans for India reach and partnerships. The brief keeps expansion prospective and does not assert new partnerships are signed.",
+      "analysis": "Institutional distribution is a plausible path to reach and the watch calls for named partners and evidence of actual use, without claiming credit outcomes.",
+      "novelty": "The Oolka round is a new financing event. The YourStory Series B report covers the same raise; Razorpay and PhonePe disclosures concern different companies and events."
+    }
+  ]
+}

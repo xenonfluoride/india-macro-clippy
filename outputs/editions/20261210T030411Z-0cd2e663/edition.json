@@ -1,0 +1,174 @@
+{
+  "schema_version": 2,
+  "run_id": "20261210T030411Z-0cd2e663",
+  "date": "2026-12-10",
+  "issue": 50,
+  "created_at": "2026-12-10T03:11:05.025754+00:00",
+  "hero": "The Fed raised rates by a quarter point and signalled more tightening in 2027. India approved Sagarmala 2.0 and sought a Canadian investment pledge in trade talks. The Supreme Court clarified election disclosures, while three more states ratified the delimitation-linked bill. Oolka raised capital for its financial assistant, and the RBI opened feedback on a report on quantum risks.",
+  "hero_card_ids": [
+    "bdf1e8da07ef92a09a2df36e",
+    "d1f0bd5145acd50952e65f20",
+    "385c9e54457960e52194c882",
+    "d9e4a418c7fe46788bab65d7",
+    "8660458479111f88ee82d6bc",
+    "5c92a9b3358b5bc51b1c6d1d",
+    "00ea85153f76c32916f942b7"
+  ],
+  "cards": [
+    {
+      "id": "bdf1e8da07ef92a09a2df36e",
+      "lane": "macro",
+      "headline": "Asia markets stage relief rally after US Fed rate hike; Sensex, Nifty in focus",
+      "brief": "The US Federal Reserve raised its policy rate by 25 basis points to a range of 4.00 to 4.25 percent in a unanimous decision. It signalled more rate increases in 2027.",
+      "claims": [
+        {
+          "statement": "The US Federal Reserve raised its policy rate by 25 basis points to a range of 4.00 to 4.25 percent in a unanimous decision.",
+          "evidence": [
+            "the US Federal Reserve lifted its policy rate by 25 bps to a 4.00% to 4.25% range in a unanimous decision"
+          ]
+        },
+        {
+          "statement": "It signalled more rate increases in 2027.",
+          "evidence": [
+            "signalled more increases next year"
+          ]
+        }
+      ],
+      "mechanism": "Higher US rates can raise dollar funding costs for Indian borrowers and put pressure on the rupee.",
+      "watch": "Watch how US Treasury yields and the rupee trade as investors digest the guidance."
+    },
+    {
+      "id": "d1f0bd5145acd50952e65f20",
+      "lane": "macro",
+      "headline": "Govt approves Sagarmala 2.0 scheme with outlay of ₹8,872 cr for 10 years",
+      "brief": "The government approved the Sagarmala 2.0 scheme for ten years. The scheme covers port-led development, islands, coastal communities and shipping.",
+      "claims": [
+        {
+          "statement": "The government approved the Sagarmala 2.0 scheme for ten years.",
+          "evidence": [
+            "Govt approves Sagarmala 2.0 scheme with outlay of ₹8,872 cr for 10 years"
+          ]
+        },
+        {
+          "statement": "The scheme covers port-led development, islands, coastal communities and shipping.",
+          "evidence": [
+            "will focus on port-led development, island development, coastal communities and shipping"
+          ]
+        }
+      ],
+      "mechanism": "Coordinating port and coastal investment could improve how freight moves between ports and the communities and businesses they serve.",
+      "watch": "Watch for the first list of projects approved under the scheme and the funding each receives."
+    },
+    {
+      "id": "385c9e54457960e52194c882",
+      "lane": "macro",
+      "headline": "India seeks Canada investment pledge in return for market access in trade deal, envoy says",
+      "brief": "India is seeking a major investment commitment from Canada in exchange for better access to its agricultural market, an envoy said. The two countries are discussing duty-free imports of Canadian lentils and yellow peas.",
+      "claims": [
+        {
+          "statement": "India is seeking a major investment commitment from Canada in exchange for better access to its agricultural market, an envoy said.",
+          "evidence": [
+            "India seeks Canada investment pledge in return for market access in trade deal, envoy says",
+            "India is seeking a significant investment commitment from Canada in exchange for better access to its agricultural market."
+          ]
+        },
+        {
+          "statement": "The two countries are discussing duty-free imports of Canadian lentils and yellow peas.",
+          "evidence": [
+            "The countries are also discussing zero-duty imports for Canadian lentils and yellow peas."
+          ]
+        }
+      ],
+      "mechanism": "Lower pulse duties could reduce import costs while exposing Indian growers to more competition.",
+      "watch": "Watch whether the negotiators publish an investment pledge or specific tariff terms for pulses."
+    },
+    {
+      "id": "d9e4a418c7fe46788bab65d7",
+      "lane": "national",
+      "headline": "Candidates contesting elections must disclose every conviction: Supreme Court",
+      "brief": "The Supreme Court held that election candidates must disclose every criminal conviction in their nomination affidavits, regardless of the prison term or type of punishment. The court upheld the decision to set aside Mukesh Malhotra’s 2024 Vijaypur bypoll win and declare Ramniwas Rawat the winner.",
+      "claims": [
+        {
+          "statement": "The Supreme Court held that election candidates must disclose every criminal conviction in their nomination affidavits, regardless of the prison term or type of punishment.",
+          "evidence": [
+            "A candidate contesting elections must disclose every criminal conviction, irrespective of the period of imprisonment or the nature of punishment, in their nomination affidavit, the Supreme Court held on Wednesday"
+          ]
+        },
+        {
+          "statement": "The court upheld the decision to set aside Mukesh Malhotra’s 2024 Vijaypur bypoll win and declare Ramniwas Rawat the winner.",
+          "evidence": [
+            "it affirmed the decision to set aside Congress leader Mukesh Malhotra’s election in the 2024 Vijaypur assembly bypoll and declare Bharatiya Janata Party (BJP) candidate Ramniwas Rawat the winner"
+          ]
+        }
+      ],
+      "mechanism": "The ruling gives voters a fuller basis to assess candidates and sets a clearer standard for challenges to incomplete affidavits.",
+      "watch": "Watch for Election Commission guidance to nomination officers on how to apply the ruling."
+    },
+    {
+      "id": "8660458479111f88ee82d6bc",
+      "lane": "national",
+      "headline": "Three more northeastern states ratify bill linked to delimitation",
+      "brief": "Three more northeastern states ratified the delimitation-linked Constitution (132nd Amendment) Bill on Wednesday, taking the reported total to nine states.",
+      "claims": [
+        {
+          "statement": "Three more northeastern states ratified the delimitation-linked Constitution (132nd Amendment) Bill on Wednesday, taking the reported total to nine states.",
+          "evidence": [
+            "Three more northeastern states ratify bill linked to delimitation",
+            "With the addition of the three states on Wednesday, the total number of states that ratified the Constitution (132nd Amendment) Bill has reached nine."
+          ]
+        }
+      ],
+      "mechanism": "Each additional ratification advances the bill through the state approval process that precedes changes to electoral representation.",
+      "watch": "Watch which state legislatures vote next and whether they add to the tally."
+    },
+    {
+      "id": "5c92a9b3358b5bc51b1c6d1d",
+      "lane": "tech",
+      "headline": "RBI Panel Submits Report To Make India’s Financial Sector Quantum-Safe",
+      "brief": "The Reserve Bank of India sought public feedback on a report submitted by its Q-SAFE expert committee on preparing India’s financial sector for quantum risks.",
+      "claims": [
+        {
+          "statement": "The Reserve Bank of India sought public feedback on a report submitted by its Q-SAFE expert committee on preparing India’s financial sector for quantum risks.",
+          "evidence": [
+            "RBI Panel Submits Report To Make India’s Financial Sector Quantum-Safe",
+            "The Reserve Bank of India (RBI) has sought public feedback on a report, submitted by its Q-SAFE expert committee"
+          ]
+        }
+      ],
+      "mechanism": "A common approach could help financial institutions plan upgrades to systems whose encryption may become vulnerable as quantum computing advances.",
+      "watch": "Watch whether the RBI follows the consultation with milestones for financial institutions to assess and upgrade their systems."
+    },
+    {
+      "id": "00ea85153f76c32916f942b7",
+      "lane": "tech",
+      "headline": "Oolka raises $45 million led by Bessemer Venture and Prosus to expand AI-led financial services",
+      "brief": "Oolka raised $45 million to expand its AI-led financial services. Oolka plans to use the money to expand Dhruva, its AI agent for credit and personal finance, and grow its reach and institutional partnerships in India.",
+      "claims": [
+        {
+          "statement": "Oolka raised $45 million to expand its AI-led financial services.",
+          "evidence": [
+            "Oolka raises $45 million led by Bessemer Venture and Prosus to expand AI-led financial services",
+            "expanding its reach and institutional partnerships in India"
+          ]
+        },
+        {
+          "statement": "Oolka plans to use the money to expand Dhruva, its AI agent for credit and personal finance, and grow its reach and institutional partnerships in India.",
+          "evidence": [
+            "The funding will help the startup scale its AI agent Dhruva, which aims to guide users across credit and personal finance, while expanding its reach and institutional partnerships in India."
+          ]
+        }
+      ],
+      "mechanism": "Partnerships with financial institutions could bring the assistant to more customers who need help navigating credit options.",
+      "watch": "Watch for named institutional partners and evidence that customers are using Dhruva for credit decisions."
+    }
+  ],
+  "catalysts": [
+    {
+      "date": "2026-12-11",
+      "text": "Cyclone Kaani is forecast to cross the Maldives between morning and noon on December 11, according to the India Meteorological Department.",
+      "evidence": "The IMD said ‘severe’ Cyclone Kaani is likely to intensify further, move west-southwestwards till December 10 morning and then very likely to move west-northwestwards, and cross Maldives between latitude 1.5°N and 3.0°N during morning to noon of December 11.",
+      "id": "b0b99fc0486969a2d2b3af78"
+    }
+  ],
+  "catalyst_review": "The December 11 crossing is explicitly dated and adds a projected location and time to the regional storm watch, with no claim of expected Indian landfall. The Fed decision, Fibe bidding start and Modi tour start occur on December 10 in India. The Ottawa meeting is Saturday, party meetings are December 13, the equity consultation closes December 15 and other hearing, launch and delivery previews are later or undated. Neither inflation forecast establishes a release date."
+}
