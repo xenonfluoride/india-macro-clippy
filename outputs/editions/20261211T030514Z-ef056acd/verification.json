@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "reviewer": "Codex current editorial session, separate semantic pass",
+  "verdict": "approved",
+  "candidate_coverage": "Read all 311 captured titles and summaries from the eight bounded context pages ending at offset 280 with a null next cursor. Checked the history event ledger and compared prior entries for EU trade timing, ratification, Scotch, zinc, voting and rules related to selected developments. The review has five selections, two source-supported updates, 122 eligible alternatives, 116 rejections and 66 overlaps linked to representatives. Compared the Czech trade target, Tata Sons submission, court detention order, Andhra Pradesh medicine pact, SpiceJet rescue request and Ultrahuman ruling before settling the slate.",
+  "hero": "The overview covers each of the seven cards and keeps the EU authorisation, the energy partnership launch, the highway model, state ratification and the Telangana response separate. It describes the SIM reversal as a proposal being dropped and the Canton integration as a plan, consistent with the briefs.",
+  "catalysts": "Kept the forecast that Himachal Pradesh conditions are expected to ease from December 12, after the RSS account documents road and transformer disruptions. The forecast supports monitoring conditions without asserting reopening or restoration. The Canada dates apply to the visit, with no day specified for the potential accord. December 11 bidding and tribunal items and December 16–18 events do not support a second December 12 signal.",
+  "cards": [
+    {
+      "id": "2ce9968716e7f81b06f2dbf8",
+      "factual_support": "Business Standard attributes the authorisation to the Council and specifies December 16 in Brussels; the summary places submission for parliamentary consent after the signing.",
+      "analysis": "Planning for market access is a conditional exporter implication, and signature and the consent timetable are observable next steps. No tariff effects or entry into force are claimed.",
+      "novelty": "The earlier ambassador item discussed possible entry into force and a Commission proposal. Council authorisation and a December 16 signature date are new, and the two alternate signing stories are grouped with this card."
+    },
+    {
+      "id": "a3020a05781341e3b0dbfee8",
+      "factual_support": "The RSS summary gives a formal launch on Thursday and names the four pillars, explicitly describing critical minerals as newly added. It refers to earlier leader discussions without treating them as the launch.",
+      "analysis": "Diversification follows as a possible benefit of a dedicated bilateral channel; named projects or contracts would be subsequent evidence of progress.",
+      "novelty": "The NDTV feed identifies an earlier announcement and the same formal launch. The history contains a domestic minerals scheme and clean-energy financing, distinct from this bilateral launch."
+    },
+    {
+      "id": "454dacc4f448a4365785ec86",
+      "factual_support": "The title specifies highways with low traffic and the summary identifies the toll-cum-annuity model, extra annuities of 25 percent of project cost and the existing 40 percent VGF cap.",
+      "analysis": "Annuities can ease financing exposure to toll uncertainty; route tenders and bidding participation would show use of the model. The brief gives neither a project award nor a construction start.",
+      "novelty": "The earlier highway ledger entry was mandatory review of unusually low bids. Today's financing design is a different instrument, with no matching accepted announcement."
+    },
+    {
+      "id": "accda9219e7ec98fab39d064",
+      "factual_support": "Half of 28 states is fourteen; the Hindustan Times title explicitly says presidential assent is the next step, and the brief presents the ratifications as complete.",
+      "analysis": "The representation effect remains prospective and the next signal is presidential assent followed by a potential timetable for boundaries.",
+      "novelty": "The previous issue had nine state ratifications. The new count clears the reported hurdle, while individual state votes and a scheduled session remain supporting overlap."
+    },
+    {
+      "id": "655ddc51c16788828247485d",
+      "factual_support": "The BBC feed explicitly reports at least five deaths and nearly 700 quarantined in Telangana. The brief preserves attribution and both qualifiers.",
+      "analysis": "The monitoring workload is a consequence inferred from the scale of quarantine; public bulletins provide a next signal without a spread projection or inference from the separate test tally.",
+      "novelty": "Hindustan Times coverage refers to the same outbreak. The previous infectious disease surveillance entry concerns a network launch, with no accepted story on this Telangana outbreak."
+    },
+    {
+      "id": "bb29db40ede7391b6e2ec694",
+      "factual_support": "Mint reports the withdrawal of the proposal to disable messaging apps after SIM removal and a government request for a graded approach following industry concerns.",
+      "analysis": "Reduced risk of an automatic cutoff refers only to the proposal described. Platform coverage and affected account actions are posed as questions for future guidance.",
+      "novelty": "Inc42 reports the same withdrawal and is linked to this card. Earlier platform coverage concerns user notice for blocking and takedown, a different policy."
+    },
+    {
+      "id": "05586f4414be98a13d36653e",
+      "factual_support": "Business Standard identifies CCIL, Digital Asset's Canton Network, institutional on-chain settlement in India and privacy and regulatory controls as intended features.",
+      "analysis": "Reconciliation gains are framed conditionally, and a future pilot is the next observable signal. The cited evidence gives no production date, pilot result or transaction volumes.",
+      "novelty": "The ledger includes cash settlement netting, auction settlement and state bond switching. This network integration plan covers a separate piece of settlement infrastructure."
+    }
+  ],
+  "checked_at": "2026-12-11T03:13:02Z",
+  "input_hashes": {
+    "capture.json": "4fafe5dfcc64739dcc2b83861c6801cabfd054771c12e5fd81e6f1c9ec08d191",
+    "history.json": "727d0684bde88ebe83d3d615c8d4556fdf103778a13fecbbacf571f5cbf73c4a",
+    "review.json": "b8fb2a1e425bb7e62d8cfabe8ae06502ae1e3103fc6aedb359e013714a2c9df6",
+    "edition.json": "13df9f29137e14f298760a472cdf4ced61ca47c8198f1b808af524a10c51dd1f",
+    "market.json": "55019105338fc3b2a989c97f2ff43c117cd461ef19a8f77d8ecd0e948456cf47"
+  },
+  "template_sha256": "6583433953ba592a9a58f0e662228da78073cc14a1f04204d3d2197e60688f27"
+}

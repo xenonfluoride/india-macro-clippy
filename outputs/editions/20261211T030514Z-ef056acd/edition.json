@@ -1,0 +1,167 @@
+{
+  "schema_version": 2,
+  "run_id": "20261211T030514Z-ef056acd",
+  "date": "2026-12-11",
+  "issue": 51,
+  "hero": "The EU Council authorised the signing of the trade deal with India, and India and the United States launched an energy partnership that includes critical minerals. A new annuity model targets highways with low traffic. Half of India's states have ratified the delimitation bill, and Telangana has quarantined nearly 700 people amid a Nipah outbreak. India dropped its mandatory SIM-binding proposal for messaging apps, and CCIL plans to bring a shared ledger into institutional settlement.",
+  "cards": [
+    {
+      "id": "2ce9968716e7f81b06f2dbf8",
+      "lane": "macro",
+      "headline": "EU Council clears India-EU FTA signing ahead of Modi's visit to Brussels",
+      "claims": [
+        {
+          "statement": "The Council of the EU authorised the signing of the free trade agreement with India on December 16 in Brussels.",
+          "evidence": [
+            "The Council of the EU has authorised the signing of the India-EU FTA on December 16 in Brussels"
+          ]
+        },
+        {
+          "statement": "The deal is due to go to the European Parliament for consent after signing.",
+          "evidence": [
+            "ahead of its submission to the European Parliament for consent to the trade agreement"
+          ]
+        }
+      ],
+      "mechanism": "A signed agreement would give Indian exporters a clearer basis to plan for changes to market access.",
+      "watch": "Watch for the signature in Brussels and the timetable for parliamentary consent.",
+      "brief": "The Council of the EU authorised the signing of the free trade agreement with India on December 16 in Brussels. The deal is due to go to the European Parliament for consent after signing."
+    },
+    {
+      "id": "a3020a05781341e3b0dbfee8",
+      "lane": "macro",
+      "headline": "Critical minerals in focus as India, US launch energy security alliance",
+      "claims": [
+        {
+          "statement": "India and the United States formally launched their Energy Security Partnership on Thursday.",
+          "evidence": [
+            "India and the United States on Thursday formally launched an Energy Security Partnership"
+          ]
+        },
+        {
+          "statement": "The partnership covers oil and gas, power, emerging fuels and technologies, and a new critical minerals pillar.",
+          "evidence": [
+            "The partnership will cover four areas - oil and gas, power, emerging fuels and technologies, and a newly added critical minerals pillar"
+          ]
+        }
+      ],
+      "mechanism": "The new minerals pillar gives India another channel for diversifying supplies used in manufacturing and energy projects.",
+      "watch": "Watch whether the minerals talks produce named projects, supply agreements or investment commitments.",
+      "brief": "India and the United States formally launched their Energy Security Partnership on Thursday. The partnership covers oil and gas, power, emerging fuels and technologies, and a new critical minerals pillar."
+    },
+    {
+      "id": "454dacc4f448a4365785ec86",
+      "lane": "macro",
+      "headline": "Govt unveils new highway PPP model for projects with low traffic density",
+      "claims": [
+        {
+          "statement": "The government unveiled a toll-and-annuity model for highway projects with low traffic.",
+          "evidence": [
+            "Govt unveils new highway PPP model for projects with low traffic density",
+            "The new BOT Toll-cum-Annuity model"
+          ]
+        },
+        {
+          "statement": "The model offers developers annuities equal to an additional 25 percent of project cost beyond the existing 40 percent viability gap funding cap.",
+          "evidence": [
+            "offers developers an additional 25 per cent of the project cost as risk-free annuities beyond the existing 40 per cent VGF cap"
+          ]
+        }
+      ],
+      "mechanism": "Annuity payments can make projects easier to finance when toll revenue is uncertain.",
+      "watch": "Watch which routes are tendered under the model and whether they draw multiple bids.",
+      "brief": "The government unveiled a toll-and-annuity model for highway projects with low traffic. The model offers developers annuities equal to an additional 25 percent of project cost beyond the existing 40 percent viability gap funding cap."
+    },
+    {
+      "id": "accda9219e7ec98fab39d064",
+      "lane": "national",
+      "headline": "50% of states ratify delimitation bill, over to President Murmu now for final assent",
+      "claims": [
+        {
+          "statement": "Fourteen of India's 28 states have ratified the delimitation bill, clearing a key hurdle before presidential assent.",
+          "evidence": [
+            "half of India’s 28 states have ratified the bill, clearing a key hurdle",
+            "over to President Murmu now for final assent"
+          ]
+        }
+      ],
+      "mechanism": "The state votes clear a prerequisite for changes that could reshape how constituencies are represented.",
+      "watch": "Watch for presidential assent and any subsequent timetable for drawing constituency boundaries.",
+      "brief": "Fourteen of India's 28 states have ratified the delimitation bill, clearing a key hurdle before presidential assent."
+    },
+    {
+      "id": "655ddc51c16788828247485d",
+      "lane": "national",
+      "headline": "Indian state races to fight spread of deadly Nipah virus",
+      "claims": [
+        {
+          "statement": "At least five people have died from Nipah virus and nearly 700 people have been quarantined in Telangana, the BBC reported.",
+          "evidence": [
+            "Indian state races to fight spread of deadly Nipah virus",
+            "At least five people have died from the virus and nearly 700 have been quarantined in Telangana state."
+          ]
+        }
+      ],
+      "mechanism": "A large quarantine adds to the workload for local public health teams monitoring the outbreak.",
+      "watch": "Watch Telangana's public health bulletins for changes in reported case counts and quarantine totals.",
+      "brief": "At least five people have died from Nipah virus and nearly 700 people have been quarantined in Telangana, the BBC reported."
+    },
+    {
+      "id": "bb29db40ede7391b6e2ec694",
+      "lane": "tech",
+      "headline": "India drops mandatory SIM-binding plan for WhatsApp, other messaging apps amid Meta's opposition",
+      "claims": [
+        {
+          "statement": "India dropped a proposal that would have stopped messaging apps such as WhatsApp from working when users removed their registered SIM cards, Mint reported.",
+          "evidence": [
+            "India has dropped its proposal to stop WhatsApp and other messaging apps from working when a registered SIM card is removed."
+          ]
+        },
+        {
+          "statement": "The government asked platforms to adopt a graded approach to SIM binding after Meta and other companies raised concerns.",
+          "evidence": [
+            "The government has instead asked platforms to adopt a graded approach to SIM binding, following concerns raised by Meta and other companies."
+          ]
+        }
+      ],
+      "mechanism": "Dropping the automatic cutoff avoids one proposed source of disruption for users who remove or swap their SIMs.",
+      "watch": "Watch for guidance on which services and account actions would be covered by the graded approach.",
+      "brief": "India dropped a proposal that would have stopped messaging apps such as WhatsApp from working when users removed their registered SIM cards, Mint reported. The government asked platforms to adopt a graded approach to SIM binding after Meta and other companies raised concerns."
+    },
+    {
+      "id": "05586f4414be98a13d36653e",
+      "lane": "tech",
+      "headline": "CCIL to integrate Canton Network for onchain settlement in financial mkts",
+      "claims": [
+        {
+          "statement": "CCIL plans to integrate Digital Asset's Canton Network for on-chain settlement in India's institutional financial markets while maintaining privacy and regulatory controls.",
+          "evidence": [
+            "CCIL will integrate Digital Asset's Canton Network to enable on-chain settlement across institutional financial markets in India while maintaining privacy and regulatory controls"
+          ]
+        }
+      ],
+      "mechanism": "A shared ledger could reduce settlement reconciliation if participating institutions can use it within existing controls.",
+      "watch": "Watch for a pilot naming the participants and instruments covered.",
+      "brief": "CCIL plans to integrate Digital Asset's Canton Network for on-chain settlement in India's institutional financial markets while maintaining privacy and regulatory controls."
+    }
+  ],
+  "catalysts": [
+    {
+      "id": "0ece444595e3b9a24c4c4d1d",
+      "date": "2026-12-12",
+      "text": "Weather conditions in Himachal Pradesh are expected to ease from December 12 after snow and rain blocked roads and disrupted power.",
+      "evidence": "The weather has blocked 183 roads, including two national highways, and disrupted 348 power transformers. Conditions are expected to ease from December 12."
+    }
+  ],
+  "catalyst_review": "The Himachal forecast identifies a change from December 12 with direct consequences for blocked roads and power restoration. The India–Canada visit spans December 11 and 12, but the captured report does not assign the prospective classified-information accord to either day. The Atomberg bidding preview and SpiceJet tribunal hearing point to December 11, the EU signing is December 16, the airline's scheduled suspension runs through December 17 and the Bengal welfare hearing is December 18. The Madurai festivities span several days with no separate December 12 development.",
+  "created_at": "2026-12-11T03:12:22Z",
+  "hero_card_ids": [
+    "2ce9968716e7f81b06f2dbf8",
+    "a3020a05781341e3b0dbfee8",
+    "454dacc4f448a4365785ec86",
+    "accda9219e7ec98fab39d064",
+    "655ddc51c16788828247485d",
+    "bb29db40ede7391b6e2ec694",
+    "05586f4414be98a13d36653e"
+  ]
+}
