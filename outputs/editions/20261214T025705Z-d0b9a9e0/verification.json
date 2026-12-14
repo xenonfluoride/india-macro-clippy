@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "verdict": "approved",
+  "reviewer": "Codex current editorial session, separate evidence-check pass",
+  "candidate_coverage": "Read all titles and summaries from offsets 0, 40, 80, 120, 160, 200 and 240 through the null cursor and checked 291 prior entries. All 251 candidate IDs have authored decisions: four selects, three updates, 75 alternatives, 102 rejections and 67 linked duplicate angles. Retained India's swap repricing, the DGCA continuity request, the Maruti production disruption and PepsiCo investment plans as real alternatives. Kept the reported air cancellation counts and differently framed Canadian dollar figures separate. All thirteen configured feeds responded successfully, with Mongabay returning no fresh records.",
+  "hero": "The overview covers the seven selected events and preserves their distinct action status: completed Canada negotiations, Reliance's agreement to pay, extended sugar imports, a rejection of wage-rule objections, amended Tamil Nadu rules, a survey procurement award and a dated requirement for new accounts.",
+  "catalysts": "NDTV expressly dates the Miami summit December 14 and 15, so the second day is supported for the December 15 closing module. The watch language asks what is announced and does not predict a communiqué or India–US deal. Shriram's December 15 deposit repricing is firm but has narrower reach. The Delhi holiday, bail hearing, seat-sharing deadline and proposed doctors' strike fall on other dates.",
+  "cards": [
+    {
+      "id": "2c4ffe84a0eabccf2ba3ccd5",
+      "factual_support": "The Economic Times names December 12 as the conclusion of negotiations, expects signing and implementation in 2027 after legal review, gives 97.77 percent of tariff lines and describes Canada's commitment as promotion of over US$100 billion.",
+      "analysis": "The cost-competitiveness implication is conditional on preferences taking effect, and the watch identifies final text and timing without promising a shipment, realized investment or tariff outcome.",
+      "novelty": "The December 10 card recorded India's request during negotiations. The December 12 conclusion and specified tariff coverage and promotion commitment are genuinely new even though the underlying CEPA is the same."
+    },
+    {
+      "id": "726efd9601f9495eeaa28423",
+      "factual_support": "Business Standard supports the government as recipient of the agreed ₹16,371 crore figure and attributes gas migration to ONGC's allegation about the adjacent block. The copy makes no claim that Reliance has already paid.",
+      "analysis": "A one-off government receipt is explicitly conditional on payment. The next signal is confirmation of timing or collection.",
+      "novelty": "Compared with the earlier upstream exploration rule changes and Indian Oil project approvals. The history contains no accepted card for this ONGC and Reliance settlement."
+    },
+    {
+      "id": "7287b4914b711e6edcbdcd5f",
+      "factual_support": "Mint's summary establishes a duty-free extension until July 2027, easing of restrictions and the stated supply and price aims. Copy adds no quota, daily import volume or current price claim.",
+      "analysis": "The supply and competition mechanisms are conditional on imports reaching the domestic market. Monthly arrival counts and wholesale prices would test whether the policy changes market conditions.",
+      "novelty": "October history established December 31 as the previous deadline. The July 2027 extension and reported restriction easing materially change the timeline and policy."
+    },
+    {
+      "id": "7a7a70eeafa706dfb012582b",
+      "factual_support": "Mint attributes the rejection and compliance-cost rationale to the US Department of Labor and says the rule would raise wage minimums for H-1B holders. The edition avoids unsupported thresholds and effective dates.",
+      "analysis": "A possible increase in on-site staffing cost follows from a higher wage floor. The card treats hiring and changes in delivery as signals rather than actions companies have already taken.",
+      "novelty": "The publication ledger contains US–India trade and energy developments, but no prior record of the labor department's rejection of Nasscom's wage-rule objections."
+    },
+    {
+      "id": "631dc96607411da60747972b",
+      "factual_support": "Hindustan Times supports the completed amendment for panchayat voting machines and all four listed areas of procedural change. It gives no actual voting or rollout date.",
+      "analysis": "Preparing machines and administering revised nominations are concrete implementation needs, and the next election notice is an observable source of guidance.",
+      "novelty": "Earlier cards covered nationwide delimitation and electoral rolls; this is a distinct Tamil Nadu panchayat rule amendment."
+    },
+    {
+      "id": "bf7cb89a4cd2fa99d2e32e97",
+      "factual_support": "Mint identifies January 1, 2027 for the new-account mandate and says existing users will face automated verification with possible restrictions or logout. Eligibility and action status stay distinct by cohort.",
+      "analysis": "The card frames sign-up and recovery consequences as possibilities and watches platform help procedures rather than positing an announced verification or enforcement deadline for existing accounts.",
+      "novelty": "The previous report addressed app stoppage when a registered SIM was removed and described a graded approach. The new reporting adds an explicit mandate and date for onboarding and a separate existing-account process."
+    },
+    {
+      "id": "4aff23acb773e3ee2519ea36",
+      "factual_support": "Business Standard's headline establishes the contracting parties and award. The summary gives ₹23.36 crore and a workflow from questionnaire preparation to data release, without stating the platform is live.",
+      "analysis": "Workflow standardization is a potential benefit of a common platform. Identifying the first survey to roll out and its release timetable would provide observable evidence of implementation.",
+      "novelty": "Compared with prior official-statistics releases and procurement-rule cards. No previous card covered CSM's MoSPI national survey platform award."
+    }
+  ],
+  "input_hashes": {
+    "capture.json": "89c03e539cc97eff3323dac81b36d3389b6fcc53d7ead32e114a94bbffae26a5",
+    "history.json": "cc8295376eb906690a4fb0ee4d203654678f93b48a008eb854295b8d52e272cb",
+    "review.json": "dcad0c78f419159117ec6e428bd399a30525530fe5c63a915b921ef3b87407d9",
+    "edition.json": "3a04e65c0e5401f325dcc0a67cccbc1a69cf09cd722f8c6bb2046ca4fb1aa2fd",
+    "market.json": "8bfb61581a049819c5fdf37a38cfba2dfa1bf9992611046e9a15c46a5f8d0d07"
+  },
+  "template_sha256": "6583433953ba592a9a58f0e662228da78073cc14a1f04204d3d2197e60688f27",
+  "checked_at": "2026-12-14T03:05:30Z"
+}

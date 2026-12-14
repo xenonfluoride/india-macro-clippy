@@ -1,0 +1,168 @@
+{
+  "issue": 52,
+  "hero": "India and Canada concluded trade talks, and Reliance agreed to pay the Indian government to settle its gas dispute with ONGC. India extended duty-free raw sugar imports, while the US Labor Department rejected Nasscom’s objections to higher H-1B wage floors. Tamil Nadu revised its rural election rules, India’s statistics ministry awarded a national survey platform contract, and messaging apps face a January SIM-binding requirement for new accounts.",
+  "cards": [
+    {
+      "claims": [
+        {
+          "statement": "India and Canada announced that they concluded trade negotiations on December 12, with signing and implementation expected in 2027 after legal review.",
+          "evidence": [
+            "India and Canada announced that negotiations on their trade pact had concluded on December 12, 2026.",
+            "The pact is expected to be signed and implemented in 2027, after legal review of its negotiated text."
+          ]
+        },
+        {
+          "statement": "Under the negotiated terms, Canada would eliminate tariffs on 97.77% of tariff lines and has pledged to promote more than US$100 billion in investment.",
+          "evidence": [
+            "Canada will remove tariffs on 97.77 per cent of tariff lines, covering nearly all trade value.",
+            "Canada's pledge to promote over USD 100 billion in Indian investment."
+          ]
+        }
+      ],
+      "mechanism": "Preferential tariffs could make covered Indian exports more competitive in Canada once the agreement takes effect.",
+      "watch": "Watch for the legally reviewed text and the schedule for tariff cuts.",
+      "id": "2c4ffe84a0eabccf2ba3ccd5",
+      "lane": "macro",
+      "headline": "India-Canada trade agreement highlights: Tariff cuts, $100 billion investment plan and more",
+      "brief": "India and Canada announced that they concluded trade negotiations on December 12, with signing and implementation expected in 2027 after legal review. Under the negotiated terms, Canada would eliminate tariffs on 97.77% of tariff lines and has pledged to promote more than US$100 billion in investment."
+    },
+    {
+      "claims": [
+        {
+          "statement": "Reliance Industries agreed to pay the Indian government ₹16,371 crore to settle a dispute over gas that ONGC alleged had migrated from its Krishna–Godavari basin fields into an adjoining Reliance-operated block.",
+          "evidence": [
+            "alleging that natural gas from its Krishna-Godavari basin fields was migrating into an adjoining block operated by the private-sector major",
+            "Reliance agreeing to pay the government Rs 16,371 crore to settle the dispute."
+          ]
+        }
+      ],
+      "mechanism": "The agreed payment would turn a long-running legal exposure for Reliance into a one-off government receipt.",
+      "watch": "Watch for a payment date or confirmation that the government has received the money.",
+      "id": "726efd9601f9495eeaa28423",
+      "lane": "macro",
+      "headline": "From election-day petition to settlement: ONGC's 13 yr gas dispute ends",
+      "brief": "Reliance Industries agreed to pay the Indian government ₹16,371 crore to settle a dispute over gas that ONGC alleged had migrated from its Krishna–Godavari basin fields into an adjoining Reliance-operated block."
+    },
+    {
+      "claims": [
+        {
+          "statement": "India’s government extended duty-free raw sugar imports until July 2027 and eased import restrictions in an effort to boost domestic supplies and contain prices.",
+          "evidence": [
+            "The government extended duty-free raw sugar imports until July 2027 and relaxed import restrictions to boost domestic supplies and contain prices."
+          ]
+        }
+      ],
+      "mechanism": "A longer duty-free window can ease shortages if more shipments arrive, while adding competition for domestic mills.",
+      "watch": "Track monthly raw sugar arrivals and wholesale prices to see whether the extension eases supply pressure.",
+      "id": "7287b4914b711e6edcbdcd5f",
+      "lane": "macro",
+      "headline": "Sugar stocks in focus: India extends duty-free imports; should investors watch Balrampur Chini, EID Parry on Monday?",
+      "brief": "India’s government extended duty-free raw sugar imports until July 2027 and eased import restrictions in an effort to boost domestic supplies and contain prices."
+    },
+    {
+      "claims": [
+        {
+          "statement": "The US Department of Labor rejected Nasscom’s objections to a rule that would raise minimum wages for H-1B visa holders.",
+          "evidence": [
+            "US Department of Labor has rejected Nasscom's objections to a rule that would significantly raise minimum wages for H-1B visa holders"
+          ]
+        },
+        {
+          "statement": "The department argued that the benefits outweigh employers’ compliance costs.",
+          "evidence": [
+            "arguing that the benefits outweigh employers' compliance costs."
+          ]
+        }
+      ],
+      "mechanism": "Higher US wage floors could raise on-site staffing costs for Indian technology service firms.",
+      "watch": "Watch for the effective date and any changes Indian firms make to their US hiring and delivery plans.",
+      "id": "7a7a70eeafa706dfb012582b",
+      "lane": "macro",
+      "headline": "US labor department dismisses nasscom’s H-1B wage increase objections",
+      "brief": "The US Department of Labor rejected Nasscom’s objections to a rule that would raise minimum wages for H-1B visa holders. The department argued that the benefits outweigh employers’ compliance costs."
+    },
+    {
+      "claims": [
+        {
+          "statement": "Tamil Nadu amended its rural local election rules to incorporate electronic voting machines in panchayat elections.",
+          "evidence": [
+            "The Tamil Nadu government has amended the rules governing rural local body elections to incorporate electronic voting machines for panchayat elections"
+          ]
+        },
+        {
+          "statement": "The amendments also revise security deposits, nomination hours, procedures for objections to nominations and forms for appointing election and polling agents.",
+          "evidence": [
+            "overhaul the protocols of security deposits, nomination hours, the procedure for objecting to nominations and the forms for appointing election and polling agents"
+          ]
+        }
+      ],
+      "mechanism": "Electoral officials will have to prepare voting machines and administer the revised nomination procedures for rural polls.",
+      "watch": "Look for the next panchayat election notice and the accompanying instructions on machines and nominations.",
+      "id": "631dc96607411da60747972b",
+      "lane": "national",
+      "headline": "TN amends rules to bring in EVMs for rural local body polls",
+      "brief": "Tamil Nadu amended its rural local election rules to incorporate electronic voting machines in panchayat elections. The amendments also revise security deposits, nomination hours, procedures for objections to nominations and forms for appointing election and polling agents."
+    },
+    {
+      "claims": [
+        {
+          "statement": "Mint reports that the government has mandated SIM binding for new messaging accounts from January 1, 2027.",
+          "evidence": [
+            "The government has mandated SIM binding for new messaging app accounts from 1 January 2027."
+          ]
+        },
+        {
+          "statement": "Existing users will undergo automated verification and could face phased restrictions or logout for non-compliance.",
+          "evidence": [
+            "Existing users will undergo automated verification, with phased restrictions and possible logout for non-compliance."
+          ]
+        }
+      ],
+      "mechanism": "Linking an account to its registered SIM can change how users sign up and how they recover access after changing phones or numbers.",
+      "watch": "Watch for platform guidance on how to verify an account and restore access if verification fails.",
+      "id": "bf7cb89a4cd2fa99d2e32e97",
+      "lane": "tech",
+      "headline": "SIM binding mandatory for new WhatsApp, other messaging app accounts from Jan 1; existing users face phased logout",
+      "brief": "Mint reports that the government has mandated SIM binding for new messaging accounts from January 1, 2027. Existing users will undergo automated verification and could face phased restrictions or logout for non-compliance."
+    },
+    {
+      "claims": [
+        {
+          "statement": "CSM Technologies won a ₹23.36 crore contract from the Ministry of Statistics and Programme Implementation to build a common platform covering national surveys from questionnaire preparation to data release.",
+          "evidence": [
+            "CSM Technologies wins MoSPI contract to build national survey platform",
+            "The ₹23.36 crore contract involves developing a common digital platform to manage the entire lifecycle of national surveys, from questionnaire preparation to data dissemination"
+          ]
+        }
+      ],
+      "mechanism": "A shared platform could standardize survey workflows across the teams that design questionnaires, collect responses and release data.",
+      "watch": "Watch for the first national survey named for rollout and whether its release timetable changes.",
+      "id": "4aff23acb773e3ee2519ea36",
+      "lane": "tech",
+      "headline": "CSM Technologies wins MoSPI contract to build national survey platform",
+      "brief": "CSM Technologies won a ₹23.36 crore contract from the Ministry of Statistics and Programme Implementation to build a common platform covering national surveys from questionnaire preparation to data release."
+    }
+  ],
+  "catalysts": [
+    {
+      "date": "2026-12-15",
+      "text": "The two-day G20 Leaders’ Summit in Miami is scheduled to conclude on December 15. Watch for the leaders’ statement and any separate announcements from India’s meetings.",
+      "evidence": "In Miami, PM Modi will attend the 21st G20 Leaders' Summit on December 14 and 15, at the invitation of US President Donald Trump.",
+      "id": "c2236421367faa4345404d97"
+    }
+  ],
+  "catalyst_review": "NDTV explicitly dates the G20 leaders’ summit December 14 and 15, making the second day the strongest dated catalyst. Coverage of possible India–US trade progress supplies no confirmed announcement or fixed day, so the catalyst does not predict a deal. Shriram Finance’s new deposit rates are effective December 15 but affect one issuer, so they were left out in favor of the summit. The Delhi holiday is December 14, the Supreme Court bail hearing December 16, the UP seat-sharing request December 17 and the proposed Keralam doctors’ strike December 18. The SIM requirement starts in January and the CEPA has only a 2027 signing expectation in the source.",
+  "schema_version": 2,
+  "run_id": "20261214T025705Z-d0b9a9e0",
+  "created_at": "2026-12-14T03:04:37.886753+00:00",
+  "date": "2026-12-14",
+  "hero_card_ids": [
+    "2c4ffe84a0eabccf2ba3ccd5",
+    "726efd9601f9495eeaa28423",
+    "7287b4914b711e6edcbdcd5f",
+    "7a7a70eeafa706dfb012582b",
+    "631dc96607411da60747972b",
+    "bf7cb89a4cd2fa99d2e32e97",
+    "4aff23acb773e3ee2519ea36"
+  ]
+}
