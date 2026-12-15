@@ -1,0 +1,169 @@
+{
+  "schema_version": 2,
+  "run_id": "20261215T030258Z-b19196f4",
+  "created_at": "2026-12-15T07:34:52.263Z",
+  "date": "2026-12-15",
+  "issue": 53,
+  "hero": "India and the US signed a joint statement on interim trade talks as India’s November goods deficit widened and retail inflation stayed above 6%. QatarEnergy cut Petronet’s contracted LNG volumes for 2027, and Rajasthan’s Assembly passed a Uniform Civil Code bill. Nvidia agreed to acquire a stake in LTN Compute, while an Azure outage forced IndiGo to cancel flights.",
+  "hero_card_ids": [
+    "204363ebe232dd4249648a98",
+    "d276d82c021a40c7cbcac11a",
+    "a6f9c996b3aab8e417bb27cb",
+    "a1a61f375ced509f24ad6f72",
+    "7c85e0d312507c4cc428e718",
+    "db8386021f46ad2e7a863c23",
+    "f5b3ab1b6bfc3e1f178f67de"
+  ],
+  "cards": [
+    {
+      "id": "204363ebe232dd4249648a98",
+      "lane": "macro",
+      "headline": "India, US sign interim trade pact statement, target $500 bn trade by 2030",
+      "brief": "India and the US announced that first-phase trade negotiations were substantially complete, and Commerce Minister Piyush Goyal and US Trade Representative Jamieson Greer signed a joint statement. Both countries still have domestic legal procedures to complete, and the statement leaves tariffs subject to the outcome of the US Section 301 investigation.",
+      "mechanism": "Indian exporters can price shipments under the deal once the final tariff schedules and effective dates give them a firm basis for quoting US buyers.",
+      "watch": "Watch for the Section 301 decision and publication of the final tariff schedules.",
+      "claims": [
+        {
+          "statement": "India and the US announced that first-phase trade negotiations were substantially complete, and Commerce Minister Piyush Goyal and US Trade Representative Jamieson Greer signed a joint statement.",
+          "evidence": [
+            "announced a \"substantial conclusion\" of negotiations for the first phase of the bilateral trade agreement",
+            "Commerce Minister Piyush Goyal and US Trade Representative Jamieson Greer signed the joint statement"
+          ]
+        },
+        {
+          "statement": "Both countries still have domestic legal procedures to complete, and the statement leaves tariffs subject to the outcome of the US Section 301 investigation.",
+          "evidence": [
+            "US and Indian officials will work for completion of domestic legal procedures to implement the pact.",
+            "Monday's statement does not mention any tariffs which are subject to the outcome of the Section 301 investigation regarding excess capacity."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d276d82c021a40c7cbcac11a",
+      "lane": "macro",
+      "headline": "Retail inflation stays above RBI's 6% ceiling for 2nd month at 6.17% in Nov",
+      "brief": "India’s retail inflation rose to 6.17% in November from 6.09% in October, its second month above the Reserve Bank of India’s 6% ceiling. Higher food prices helped drive the increase, and prices rose across 10 of the 12 consumer price index divisions.",
+      "mechanism": "A broader rise in prices gives the central bank less room to look through food volatility when it sets borrowing costs.",
+      "watch": "Watch whether the next inflation release shows price increases narrowing to fewer categories.",
+      "claims": [
+        {
+          "statement": "India’s retail inflation rose to 6.17% in November from 6.09% in October, its second month above the Reserve Bank of India’s 6% ceiling.",
+          "evidence": [
+            "Retail inflation stays above RBI's 6% ceiling for 2nd month at 6.17% in Nov",
+            "Retail inflation rose to 6.17 per cent in November from 6.09 per cent in October"
+          ]
+        },
+        {
+          "statement": "Higher food prices helped drive the increase, and prices rose across 10 of the 12 consumer price index divisions.",
+          "evidence": [
+            "driven by higher food prices and a broad-based increase across 10 of 12 CPI divisions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a6f9c996b3aab8e417bb27cb",
+      "lane": "macro",
+      "headline": "India's imports jump 45% to $91.7 bn in Nov, driven by higher oil imports",
+      "brief": "India’s merchandise trade deficit widened to $49.63 billion in November from $25 billion a year earlier. Imports rose 45% to $91.7 billion, driven by higher oil imports, while exports grew 11.2% year on year to $42.08 billion.",
+      "mechanism": "A larger goods deficit increases the foreign currency that importers need after accounting for exporters’ earnings from goods shipments.",
+      "watch": "Watch whether the next trade release shows a smaller oil import bill taking pressure off the goods deficit.",
+      "claims": [
+        {
+          "statement": "India’s merchandise trade deficit widened to $49.63 billion in November from $25 billion a year earlier.",
+          "evidence": [
+            "the trade deficit widened to $49.63 billion from $25 billion a year ago"
+          ]
+        },
+        {
+          "statement": "Imports rose 45% to $91.7 billion, driven by higher oil imports, while exports grew 11.2% year on year to $42.08 billion.",
+          "evidence": [
+            "India's imports jump 45% to $91.7 bn in Nov, driven by higher oil imports",
+            "India's merchandise exports rose 11.2 per cent year-on-year to $42.08 billion in November"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1a61f375ced509f24ad6f72",
+      "lane": "macro",
+      "headline": "Petronet LNG's Qatar supply contract faces 33% volume reduction for 2027",
+      "brief": "QatarEnergy cut Petronet LNG’s contracted volumes for 2027 by a third, citing damage to production facilities and shipping disruptions.",
+      "mechanism": "If Petronet has to replace contracted cargoes on the spot market, its costs will become more sensitive to short-term LNG prices.",
+      "watch": "Watch for Petronet to disclose how it plans to replace the missing cargoes.",
+      "claims": [
+        {
+          "statement": "QatarEnergy cut Petronet LNG’s contracted volumes for 2027 by a third, citing damage to production facilities and shipping disruptions.",
+          "evidence": [
+            "QatarEnergy has reduced Petronet LNG's contracted volumes for 2027 by a third, citing damage to production facilities amid regional hostilities and shipping disruptions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7c85e0d312507c4cc428e718",
+      "lane": "national",
+      "headline": "Rajasthan house approves Uniform Civil Code bill; 5th state to do so",
+      "brief": "Rajasthan’s Assembly passed the Uniform Civil Code bill, making Rajasthan the fifth state to pass such a bill, according to Hindustan Times.",
+      "mechanism": "The eventual commencement and implementing rules will determine when households and officials have to apply the new civil code.",
+      "watch": "Watch for assent and publication of a commencement timetable.",
+      "claims": [
+        {
+          "statement": "Rajasthan’s Assembly passed the Uniform Civil Code bill, making Rajasthan the fifth state to pass such a bill, according to Hindustan Times.",
+          "evidence": [
+            "Rajasthan house approves Uniform Civil Code bill; 5th state to do so"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "db8386021f46ad2e7a863c23",
+      "lane": "tech",
+      "headline": "NVIDIA To Pick Up 14% Stake In L&T’s AI Infra Arm For ₹219 Cr",
+      "brief": "Nvidia signed an agreement to acquire up to 14.04% of LTN Compute, the AI infrastructure business of L&T. Inc42 reported the deal value at ₹219 crore.",
+      "mechanism": "An equity stake can give Nvidia a direct financial interest in the growth of its Indian AI infrastructure partner.",
+      "watch": "Watch for confirmation that the stake purchase has closed.",
+      "claims": [
+        {
+          "statement": "Nvidia signed an agreement to acquire up to 14.04% of LTN Compute, the AI infrastructure business of L&T.",
+          "evidence": [
+            "has signed an agreement to acquire up to a 14.04% stake in LTN Compute",
+            "NVIDIA To Pick Up 14% Stake In L&T’s AI Infra Arm For ₹219 Cr"
+          ]
+        },
+        {
+          "statement": "Inc42 reported the deal value at ₹219 crore.",
+          "evidence": [
+            "NVIDIA To Pick Up 14% Stake In L&T’s AI Infra Arm For ₹219 Cr"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f5b3ab1b6bfc3e1f178f67de",
+      "lane": "tech",
+      "headline": "Microsoft restores Azure services after global outage cancels 297 IndiGo flights, rules out cyberattack",
+      "brief": "Microsoft restored Azure services after a global outage led IndiGo to cancel 297 flights, according to Mint.",
+      "mechanism": "Reliance on a shared cloud service can turn an upstream outage into widespread airline cancellations.",
+      "watch": "Watch for IndiGo to disclose which passenger and airport workflows can run when its cloud connection fails.",
+      "claims": [
+        {
+          "statement": "Microsoft restored Azure services after a global outage led IndiGo to cancel 297 flights, according to Mint.",
+          "evidence": [
+            "Microsoft restores Azure services after global outage cancels 297 IndiGo flights, rules out cyberattack"
+          ]
+        }
+      ]
+    }
+  ],
+  "catalysts": [
+    {
+      "id": "5308591a638c12b8fdd89ce1",
+      "date": "2026-12-16",
+      "text": "The State Election Commission is due to file an affidavit by December 16 setting out a schedule for elections to Bengaluru’s five municipal corporations. Watch for the dates the commission commits to in its filing.",
+      "evidence": "The bench directed the SEC to file an affidavit by December 16, spelling out a comprehensive schedule for conducting the elections to Bengaluru’s five municipal corporations"
+    }
+  ],
+  "catalyst_review": "The Bengaluru affidavit is the explicit December 16 deliverable in the fresh capture. The weekly policy preview mentions the India–EU signing without specifying a day, although the December 11 edition recorded the earlier Council authorisation for December 16. The SpiceJet dues deadline and tentative Lalbaba listing are December 17, while the Telangana toddy review and CM Kamal application launch are December 15. The relative-date market calls and Jammu and Kashmir results lack a qualifying December 16 policy event."
+}

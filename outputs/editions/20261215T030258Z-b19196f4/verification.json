@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "verdict": "approved",
+  "reviewer": "Current scheduled Codex editorial session, separate evidence check",
+  "checked_at": "2026-12-15T07:35:31.825Z",
+  "input_hashes": {
+    "capture.json": "a22cc16e152e33bcd834ac90e4846025687270f2d644f0b150ee150c2e47d6c1",
+    "history.json": "7d7ec50b7468e958a908f7a011ff3069e2855e3cf77599f36e9065ebdb69ca08",
+    "review.json": "9003ee308fa236db80be4d5043e15a885913263dcc010efa399b1f9cbab56c5f",
+    "edition.json": "0b45199fb0a157e9d15b07b8e36de21bf86e0c1f6eb413385807a60751eb0314",
+    "market.json": "439a312ba270bb58cbdcba9df600aedc0ad770853c188b917e031e15762a7547"
+  },
+  "template_sha256": "6583433953ba592a9a58f0e662228da78073cc14a1f04204d3d2197e60688f27",
+  "candidate_coverage": "Reviewed all 333 captured candidate titles and summaries from 13 successful feeds across nine context pages, including trading-shaped reports with actual corporate or regulatory evidence. Compared 298 history entries, grouped 108 overlaps and chose one documented update. Considered the new WPI print, Midwest's inaugurated magnet plant, the mine investigation, the specialised charge-sheet ruling, ixigo's acquisition and the ElevenLabs office as distinct alternatives. Kept the Kotak bank recovery separate from the earlier Azure airline outage and did not infer a shared cause.",
+  "hero": "Read the overview against all seven linked cards. It identifies a signed joint statement, November trade and CPI readings, a contractual LNG volume reduction, assembly passage, Nvidia's signed stake agreement and the IndiGo cancellations without advancing any underlying action beyond the RSS evidence.",
+  "catalysts": "The Hindustan Times summary explicitly gives December 16 as the SEC affidavit deadline and refers to a schedule covering five Bengaluru municipal corporations. The catalyst text describes a filing deadline and its deliverable. The weekly EU FTA item lacks a day in current RSS, and the December 17 SpiceJet deadline and Lalbaba listing fall after tomorrow. The December 15 Telangana review and CM Kamal opening are earlier. The edition contains one closing catalyst.",
+  "cards": [
+    {
+      "id": "204363ebe232dd4249648a98",
+      "factual_support": "Business Standard names Goyal and Greer as signing a joint statement after substantial conclusion of talks. It specifically refers to pending domestic procedures and Section 301 and omits a final tariff. The original headline labels $500 billion by 2030 as a target.",
+      "analysis": "Final rates and effective dates would allow exporters to quote buyers with confidence. The next signal calls for observable tariff decisions and schedules and does not forecast a duty rate.",
+      "novelty": "The December 3 history entry described the completion of a three-day negotiating round. This update is supported by the signed summit statement and announcement of substantial conclusion."
+    },
+    {
+      "id": "d276d82c021a40c7cbcac11a",
+      "factual_support": "The headline gives the second month above the 6% ceiling. The summary confirms 6.17% versus 6.09%, a food contribution and increases across ten of twelve divisions.",
+      "analysis": "The claim about monetary-policy room is interpretation, with no decision or future rate assumed. The next release offers a separate measure of the breadth of inflation.",
+      "novelty": "The November release is a new observation after the October CPI story in history. The contemporary wholesale price reading measures a different index and was left out of this card."
+    },
+    {
+      "id": "a6f9c996b3aab8e417bb27cb",
+      "factual_support": "The source title supports the 45% import increase to $91.7 billion and its oil driver. The summary supports the $49.63 billion deficit versus $25 billion and the export increase of 11.2% to $42.08 billion.",
+      "analysis": "Net goods payments provide a direct foreign-currency channel without asserting a rupee price move. The watch sentence identifies whether a subsequent oil bill changes the deficit.",
+      "novelty": "The November official-period observation follows the separate October goods release in history. The multiple November articles were grouped under the same event."
+    },
+    {
+      "id": "a1a61f375ced509f24ad6f72",
+      "factual_support": "Business Standard identifies QatarEnergy, Petronet, 2027 and a one-third reduction in contracted volumes. Production damage and shipping disruption are stated reasons attributed to the supplier.",
+      "analysis": "Spot price exposure requires replacement on the spot market. The company’s replacement sourcing is an observable signal distinct from the reduction already reported.",
+      "novelty": "The earlier India crude mix and oil import bill stories concern different fuels and datasets. The history check found no earlier Petronet contract decision for the 2027 volume reduction."
+    },
+    {
+      "id": "7c85e0d312507c4cc428e718",
+      "factual_support": "Hindustan Times confirms the Rajasthan Assembly vote and describes Rajasthan as the fifth state to pass such a bill. The brief claims legislative passage and gives no operative date or provisions.",
+      "analysis": "Commencement and implementing rules govern application to households and officials. Assent and publication provide concrete further procedural signals.",
+      "novelty": "No Rajasthan Uniform Civil Code passage appears in the ledger. The second Rajasthan walkout report is linked to the same Assembly vote."
+    },
+    {
+      "id": "db8386021f46ad2e7a863c23",
+      "factual_support": "Inc42’s summary specifies a signed agreement and a ceiling of 14.04% of LTN Compute. The headline identifies L&T’s AI arm and gives the ₹219 crore value. The card describes the signing, with closing still a watch item.",
+      "analysis": "The ownership mechanism explains the investor's financial interest in its local infrastructure partner. Closing is the observable corporate event to follow.",
+      "novelty": "An earlier Vyoma AI story described deployment of more Nvidia GPUs at an L&T group Chennai data centre. A minority stake agreement in LTN Compute is a distinct financing event."
+    },
+    {
+      "id": "f5b3ab1b6bfc3e1f178f67de",
+      "factual_support": "Mint specifically reports Azure restoration and 297 IndiGo cancellations. The card attributes the count to Mint and gives no cause for the separate Kotak and Meta outages or the later Microsoft 365 disruption.",
+      "analysis": "An upstream cloud outage is a plausible common dependency behind cancellations. The question about workflows that can run without cloud access is a continuity signal without asserting current capabilities.",
+      "novelty": "The ledger had no earlier record of the global Azure interruption that caused the latest IndiGo cancellations. Earlier and later reporting on this same Azure storage incident was grouped."
+    }
+  ]
+}
