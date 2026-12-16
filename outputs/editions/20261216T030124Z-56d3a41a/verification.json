@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "verdict": "approved",
+  "reviewer": "Codex current editorial session, separate evidence pass",
+  "checked_at": "2026-12-16T05:42:31Z",
+  "input_hashes": {
+    "capture.json": "da9a57e38abc6b6ac5d5f026e8c6705e6f2f263eca47372815acd66648b02abe",
+    "history.json": "a233d119782832320c7d41ccee849a2dc772d576e80a5d032c8ac26984e2f056",
+    "review.json": "6c0516e52f924c431de13da549fe93407acc2b9a9cfbccdc17eb0e70d3e467c9",
+    "edition.json": "45bfdbcb10f95c250bd4c9123e0c868e8c87cd2f1bdd04523d70aa8caa4a2fa1",
+    "market.json": "25b8f5d275a1ccdd226637ee47c3e1265fb6fca22aea71b1d4644c6b05cd9ed1"
+  },
+  "template_sha256": "6583433953ba592a9a58f0e662228da78073cc14a1f04204d3d2197e60688f27",
+  "candidate_coverage": "Read the 342 RSS title and summary pairs through offsets 0, 40, 80, 120, 160, 200, 240, 280 and 320 to the null cursor; each has a hand-authored assessment and 70 overlaps link to reviewed representatives. Checked the 305-entry ledger. Strong alternatives included the Gujarat expressway alignment, Telangana river-link consent, the J&K Assembly nominations, the IndiGo restoration, the Wockhardt antibiotic launch, SpiceJet cancellations, UltraTech capacity and the Pakistan–Bangladesh farm trade agreement. Reviewed operating evidence even in trading headlines, including Dhanlaxmi succession and Lokesh Machines results. Two short action labels were made precise before reading the final artifacts.",
+  "hero": "The overview ties each selected subject to its supported status: monthly survey easing, tank congestion, separate investment talks delayed, drought support announced, judicial hearing protections, data centre filing rules and a planned robotics facility. All seven IDs match the cards. It does not imply completed spending, completed treaty signature, or a lower year-over-year national unemployment rate.",
+  "catalysts": "The Business Standard summary explicitly gives December 17 anchor bidding ahead of the December 18 opening and separates up to ₹925 crore of fresh proceeds from the secondary sale. Manufacturing facilities and captive rough-diamond production equipment are stated uses of proceeds. This is one distinct financing milestone with no guarantee of bidding outcome or disbursement. The EU signing and mine response team arrival are December 16. Shareholder bonus eligibility and the continuing fog advisory are less informative for December 17.",
+  "cards": [
+    {
+      "id": "78f14783290363c1c2510e9d",
+      "factual_support": "The PLFS summary identifies the survey and 15-plus age group, cites 4.9% in October and 4.7% in November, and gives the rural and urban November rates of 3.9% and 6.3%. The monthly wording avoids implying a year-over-year national decline.",
+      "analysis": "Lower measured joblessness in both areas supports a bounded slack inference; the watch makes the next reading conditional on a rise in labour force entry rather than alleging that hiring or participation mechanically caused the change.",
+      "novelty": "November is newly released survey evidence after the accepted October monthly report and the July–September quarterly series, and two same-release reports are linked to this representative."
+    },
+    {
+      "id": "46f5e9e3438a9809b956ce23",
+      "factual_support": "The captured Reuters summary names three industry sources and says India and the EU failed to agree on key terms, delaying a pact Brussels hoped to conclude this week. The headline distinguishes the investment pact from the Brussels trade deal.",
+      "analysis": "The unresolved investment protections are the mechanism. A new timetable or joint statement is a checkable future sign; the copy avoids asserting cancellation of talks or a completed FTA.",
+      "novelty": "Prior EU cards concern preferential trade timing and the Council’s authorisation to sign the FTA. This specifically reports a delay in negotiations on a separate investment instrument."
+    },
+    {
+      "id": "4993bc1e61780705a3c169e7",
+      "factual_support": "The RSS summary directly states excess imports relative to storage, dozens of ships waiting, November inventory of 1.36 million tonnes and storage pressure at Kandla and Haldia. It does not claim a shortage at retail.",
+      "analysis": "The revised analysis ties potentially higher costs to waiting after arrival. Time at anchor or published queue information at the two ports can show whether the storage constraint has eased.",
+      "novelty": "Explicitly updates the Issue 045 November edible oil mix card, adding the new inventory figure, delayed unloading and the identified port storage bottleneck."
+    },
+    {
+      "id": "a7cb8e5014e70e60c20bff51",
+      "factual_support": "The headline supports the ₹57,757 crore announced package. The summary separately attributes a full ₹69,450 crore farm electricity dues waiver to Fadnavis during the drought debate. The figures remain separate announcements.",
+      "analysis": "The cash flow and electricity collection effects are inferred rather than booked outcomes; state orders on coverage and accounting offer the next implementation test.",
+      "novelty": "Prior ledger drought entries describe crop allocation, output forecasts and tractor demand. They do not document this Maharashtra relief package or the announced electricity dues waiver."
+    },
+    {
+      "id": "561fde461b887d732ca49251",
+      "factual_support": "The summary records the Supreme Court holding about a missed portal button and its standards for AI and technological tools used in adjudication. The copy describes the specific right to a hearing without generalising it to every digital dispute.",
+      "analysis": "Protecting a hearing despite a missing input creates a workflow requirement; future tax guidance would establish how officials make and record the opportunity to be heard.",
+      "novelty": "Earlier rights and technology cards covered different procedures, such as mandatory takedown notices, caller identification or Aadhaar alternatives, with no same taxpayer hearing decision."
+    },
+    {
+      "id": "1bce94c538e8b7af6a3af8a4",
+      "factual_support": "The Business Standard headline names CBDT and the excerpt identifies foreign exemption claimants, operators of specified domestic centres, annual disclosure and December 14 effectiveness. No new tax rate, benefit amount or penalty is asserted.",
+      "analysis": "An annual requirement gives authorities a regular record for checking relief claims. Filing instructions would establish what documentation claimants need from operating partners.",
+      "novelty": "Earlier Indian data centre stories covered capacity, corporate transactions and buildouts. This is a distinct administrative rule for annual disclosure by exemption claimants and specified operators."
+    },
+    {
+      "id": "1415e0fffd1d74d92bb6bbbe",
+      "factual_support": "The company release as captured reports an acquisition of 10 acres, an estimated ₹1,000 crore over five years in Uttar Pradesh and ₹500 crore over the first two years. Acquired land is distinct from spending or completed facility.",
+      "analysis": "Potential local supplier development follows from co-located manufacturing and research; contract or equipment announcements would offer evidence of execution. Proposed jobs are excluded from the brief.",
+      "novelty": "The October UP industrial approvals card names a government robotics park within a larger package. Today's source establishes a specific company’s acquired site and medical robotics project with its own staged amounts."
+    }
+  ]
+}

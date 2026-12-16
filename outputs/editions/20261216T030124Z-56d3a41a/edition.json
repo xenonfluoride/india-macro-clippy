@@ -1,0 +1,175 @@
+{
+  "schema_version": 2,
+  "run_id": "20261216T030124Z-56d3a41a",
+  "created_at": "2026-12-16T05:41:13.184244+00:00",
+  "date": "2026-12-16",
+  "issue": 54,
+  "hero": "November unemployment eased across rural and urban India, while edible oil cargoes waited for tank space and an investment pact with the European Union slipped. Maharashtra announced drought support, the Supreme Court protected taxpayers’ hearing rights, and new data centre filings and a planned surgical robotics facility put the focus on how rules and investment plans are carried out.",
+  "hero_card_ids": [
+    "78f14783290363c1c2510e9d",
+    "46f5e9e3438a9809b956ce23",
+    "4993bc1e61780705a3c169e7",
+    "a7cb8e5014e70e60c20bff51",
+    "561fde461b887d732ca49251",
+    "1bce94c538e8b7af6a3af8a4",
+    "1415e0fffd1d74d92bb6bbbe"
+  ],
+  "cards": [
+    {
+      "id": "78f14783290363c1c2510e9d",
+      "lane": "macro",
+      "headline": "India's unemployment rate eases to 4.7% in November, shows govt data",
+      "claims": [
+        {
+          "statement": "India’s unemployment rate for people aged 15 and older fell to 4.7% in November from 4.9% in October, according to the government’s Periodic Labour Force Survey.",
+          "evidence": [
+            "India's overall unemployment rate (UR) among people aged 15 years and above declined to 4.7 per cent in November from 4.9 per cent in October",
+            "According to the latest Periodic Labour Force Survey (PLFS) bulletin released by Ministry of Statistics and Programme Implementation"
+          ]
+        },
+        {
+          "statement": "Rural unemployment fell to 3.9% and urban unemployment to 6.3% over the same period.",
+          "evidence": [
+            "the rural UR decreased from 4.2 per cent to 3.9 per cent and urban UR fell from 6.7 per cent to 6.3 per cent in November as compared to the previous month."
+          ]
+        }
+      ],
+      "mechanism": "A lower unemployment rate in both rural and urban areas points to less labour-market slack in the survey month.",
+      "watch": "Watch whether unemployment stays lower in the next survey if more people enter the labour force.",
+      "brief": "India’s unemployment rate for people aged 15 and older fell to 4.7% in November from 4.9% in October, according to the government’s Periodic Labour Force Survey. Rural unemployment fell to 3.9% and urban unemployment to 6.3% over the same period."
+    },
+    {
+      "id": "46f5e9e3438a9809b956ce23",
+      "lane": "macro",
+      "headline": "India and EU fail to conclude investment pact ahead of trade deal signing in Brussels",
+      "claims": [
+        {
+          "statement": "India and the EU failed to agree on key terms of a separate investment protection pact, three industry sources told Reuters, delaying an agreement Brussels had hoped to conclude this week.",
+          "evidence": [
+            "India and EU fail to conclude investment pact ahead of trade deal signing in Brussels",
+            "India and the European Union have failed to agree on key terms of an investment protection pact, delaying a deal Brussels had hoped to conclude this week, three industry sources briefed on the matter told Reuters."
+          ]
+        }
+      ],
+      "mechanism": "The delay leaves investors without clarity on the protections the two sides might agree while the trade track proceeds separately.",
+      "watch": "Watch for a new negotiating date or a joint account of which investment terms remain open.",
+      "brief": "India and the EU failed to agree on key terms of a separate investment protection pact, three industry sources told Reuters, delaying an agreement Brussels had hoped to conclude this week."
+    },
+    {
+      "id": "4993bc1e61780705a3c169e7",
+      "lane": "macro",
+      "headline": "India’s rush to avert edible oil shortage leaves ships stranded",
+      "claims": [
+        {
+          "statement": "Dozens of ships are waiting to unload edible oil at Indian ports after imports exceeded storage capacity, the Economic Times reports.",
+          "evidence": [
+            "India’s edible oil imports have exceeded storage capacity, leaving dozens of ships waiting at ports to unload their cargoes."
+          ]
+        },
+        {
+          "statement": "The report puts November inventories at 1.36 million tonnes and says storage at Kandla and Haldia is filling rapidly.",
+          "evidence": [
+            "Inventory rose to 1.36 million tonnes in November",
+            "storage at Kandla and Haldia is filling rapidly."
+          ]
+        }
+      ],
+      "mechanism": "Limited tank space can delay delivery and raise storage or shipping costs after cargoes have reached port.",
+      "watch": "Watch whether unloading queues at Kandla and Haldia shorten as storage space becomes available.",
+      "brief": "Dozens of ships are waiting to unload edible oil at Indian ports after imports exceeded storage capacity, the Economic Times reports. The report puts November inventories at 1.36 million tonnes and says storage at Kandla and Haldia is filling rapidly."
+    },
+    {
+      "id": "a7cb8e5014e70e60c20bff51",
+      "lane": "national",
+      "headline": "Maharashtra govt announces ₹57,757 crore drought relief package for farmers",
+      "claims": [
+        {
+          "statement": "Maharashtra announced a ₹57,757 crore drought relief package for farmers, Hindustan Times reports.",
+          "evidence": [
+            "Maharashtra govt announces ₹57,757 crore drought relief package for farmers"
+          ]
+        },
+        {
+          "statement": "Fadnavis also announced a full waiver of ₹69,450 crore in pending farm electricity dues during a debate on the drought.",
+          "evidence": [
+            "Replying to a debate on drought situation in the state, Fadnavis also announced a full waiver of ₹69,450 crore in pending farm electricity dues"
+          ]
+        }
+      ],
+      "mechanism": "Relief can ease farm cash pressure while the arrears waiver changes what electricity utilities can collect.",
+      "watch": "Watch for the state orders spelling out eligibility, disbursement timing and how utilities will account for the waiver.",
+      "brief": "Maharashtra announced a ₹57,757 crore drought relief package for farmers, Hindustan Times reports. Fadnavis also announced a full waiver of ₹69,450 crore in pending farm electricity dues during a debate on the drought."
+    },
+    {
+      "id": "561fde461b887d732ca49251",
+      "lane": "national",
+      "headline": "SC: No algorithm or software can override a person’s legal rights",
+      "claims": [
+        {
+          "statement": "The Supreme Court ruled that taxpayers cannot lose their right to a hearing for failing to click a button on the e-filing portal, Hindustan Times reports.",
+          "evidence": [
+            "the Supreme Court held on Tuesday, while ruling that taxpayers cannot be denied a hearing for failing to click a button on the e-filing portal."
+          ]
+        },
+        {
+          "statement": "The court also said that use of AI and technology in adjudication must be assessed against fairness and protection of rights.",
+          "evidence": [
+            "Artificial intelligence (AI) and technological tools used in adjudication must be tested against fairness and protection of rights"
+          ]
+        }
+      ],
+      "mechanism": "If the hearing right survives a missed click, tax authorities need a way to preserve it within the digital workflow.",
+      "watch": "Watch for guidance on how tax officers should offer or record a hearing when a portal step was missed.",
+      "brief": "The Supreme Court ruled that taxpayers cannot lose their right to a hearing for failing to click a button on the e-filing portal, Hindustan Times reports. The court also said that use of AI and technology in adjudication must be assessed against fairness and protection of rights."
+    },
+    {
+      "id": "1bce94c538e8b7af6a3af8a4",
+      "lane": "tech",
+      "headline": "CBDT mandates disclosures for foreign firms seeking data centre tax relief",
+      "claims": [
+        {
+          "statement": "The Central Board of Direct Taxes requires foreign companies claiming data centre tax exemptions and operators of specified Indian centres to file annual disclosures under rules effective December 14, Business Standard reports.",
+          "evidence": [
+            "CBDT mandates disclosures for foreign firms seeking data centre tax relief",
+            "Foreign companies claiming data centre tax exemptions and Indian operators of specified centres must file annual disclosures under the new rules effective from December 14"
+          ]
+        }
+      ],
+      "mechanism": "Annual filings make it easier for tax authorities to check claims and give data centre operators a recurring reporting obligation.",
+      "watch": "Watch for filing instructions specifying what records companies need from their Indian data centre partners.",
+      "brief": "The Central Board of Direct Taxes requires foreign companies claiming data centre tax exemptions and operators of specified Indian centres to file annual disclosures under rules effective December 14, Business Standard reports."
+    },
+    {
+      "id": "1415e0fffd1d74d92bb6bbbe",
+      "lane": "tech",
+      "headline": "SS Innovations to invest ₹1,000 cr in medical robotics facility in UP",
+      "claims": [
+        {
+          "statement": "SS Innovations International said it has acquired 10 acres at the Medical Device Park in Uttar Pradesh and plans to invest an estimated ₹1,000 crore over five years in a medical robotics manufacturing and research facility.",
+          "evidence": [
+            "Medical technology firm SS Innovations International has announced an estimated investment of Rs 1,000 crore over the next five years to set up an integrated medical robotics manufacturing and R&D facility in Uttar Pradesh",
+            "The company has acquired 10 acres of land at the Medical Device Park in Sector 28"
+          ]
+        },
+        {
+          "statement": "Its first phase calls for ₹500 crore over two years to establish the facility.",
+          "evidence": [
+            "The first phase involves an investment of Rs 500 crore over two years to establish the facility"
+          ]
+        }
+      ],
+      "mechanism": "Bringing production and research together could help the company develop local suppliers for surgical robotics components.",
+      "watch": "Watch for first-phase construction contracts or equipment orders that show spending has begun.",
+      "brief": "SS Innovations International said it has acquired 10 acres at the Medical Device Park in Uttar Pradesh and plans to invest an estimated ₹1,000 crore over five years in a medical robotics manufacturing and research facility. Its first phase calls for ₹500 crore over two years to establish the facility."
+    }
+  ],
+  "catalysts": [
+    {
+      "id": "65d15c561e1f74d2e666d606",
+      "date": "2026-12-17",
+      "text": "Anjali Labtech is scheduled to take anchor bids on December 17 for an IPO that includes up to ₹925 crore of fresh equity. The company plans to use fresh proceeds in part to expand manufacturing and install equipment to grow rough lab diamonds in-house.",
+      "evidence": "The public issue will comprise a fresh issue of equity shares aggregating up to Rs 925 crore and an offer for sale (OFS) of shares worth up to Rs 175 crore. The IPO will close on December 22, while bidding for anchor investors will take place on December 17, according to a public announcement on Tuesday. Proceeds from the fresh issue will be utilised to fund capital expenditure for manufacturing facilities and the captive installation of Microwave Plasma Chemical Vapour Deposition (MPCVD) machines to facilitate in-house growing of rough lab-grown diamonds."
+    }
+  ],
+  "catalyst_review": "The December 17 anchor book is a scheduled financing milestone for manufacturing capex. The public issue itself starts December 18. Choice’s December 17 purchase cutoff is routine shareholder eligibility. Brussels signing, the mine rescue team arrival and the Dipke summons are in the December 16 window. The fog advisory spans days without a discrete Thursday development. The January delimitation hearing and December 31 airline and franchise dates fall later."
+}
