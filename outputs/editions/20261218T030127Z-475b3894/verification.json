@@ -1,0 +1,61 @@
+{
+  "candidate_coverage": "Read all 325 captured title and summary pairs from the 13 feeds through the null cursor and compared the slate with the 312-entry publication history. Reviewed routine trading coverage for underlying operational news, retained 103 substantive alternatives, and linked 81 overlapping reports. The Asansol rescue had overlapping accounts with varying casualties. The customs enforcement proposals, repair-related partnerships and reported spectrum request each received case-specific decisions.",
+  "hero": "All seven topics correspond to the selected cards. It describes a stated EU next step, actual export-duty and taxonomy actions, tabling rather than spending in Uttar Pradesh, a signed Venezuelan contract, applications to intervene, and a domestic programme launch.",
+  "catalysts": "Reviewed the Saturday December 19 window against capture timestamps and stated dates. December 17 Atomberg coverage points to December 18, the documentary explicitly lists December 18, the prospective phone price increase is December 23, and submission of FTA paperwork is described as Thursday. The mine's four-day forensic window sets no December 19 decision. Retained the single empty closing module.",
+  "cards": [
+    {
+      "id": "11dd34fe4df4ab0ff503ca9e",
+      "factual_support": "The Hindustan Times headline establishes the early-2027 ambition and the summary identifies Šefčovič, Thursday, and transmission to the European Parliament. Future tense accurately preserves the source status.",
+      "analysis": "The mechanism explains timing for preferential terms. The request to watch for Parliament's timetable names a different, observable act without implying consent is secured.",
+      "novelty": "The ledger's Council authorization described the approval to sign, and the November estimate was mid-2027. This is the trade commissioner's new procedural timing and early-2027 target. The separate investment pact delay remains a separate event."
+    },
+    {
+      "id": "a183f003c16b900bd66fb677",
+      "factual_support": "The Business Standard headline gives ₹0.50 per litre for diesel exports and removal of the ATF levy. The summary confirms both are export duties and identifies refiners as exposed.",
+      "analysis": "The per-litre export realization is the incidence mechanism. Volumes by fuel provide an observable test without adding a claim about domestic prices.",
+      "novelty": "December 1 coverage gave ₹8 for diesel and ₹7.50 for ATF for the next fortnight. The new rate and repeal are specific changes from the last published measure."
+    },
+    {
+      "id": "8db7e5c21a403e07394478de",
+      "factual_support": "The NDTV headline supplies adaptation and mitigation. The RSS summary explicitly names the Department of Economic Affairs as the releasing authority and cites the 2024–25 Budget announcement.",
+      "analysis": "Common classification explains comparability of lender and investor choices, and the observable is whether financiers use the taxonomy in eligibility criteria. No money disbursed is inferred.",
+      "novelty": "The prior AIIB story covered financing with seven organizations. This card covers a domestic classification framework release distinct from financing commitments or the earlier budget announcement."
+    },
+    {
+      "id": "82c9fbeb81e1acf617016e9b",
+      "factual_support": "The Business Standard summary gives the exact ₹80,446.96 crore demand and identifies the ₹60,325 crore department total and ₹60,000 crore for implementing the scheme. The brief retains the Assembly presentation status.",
+      "analysis": "Concentration supports the execution-timing mechanism. Approval and first releases would provide subsequent evidence of conversion from demands into spending.",
+      "novelty": "Earlier fiscal coverage included state deficit analysis and Odisha supplemental demands. This is the new second Uttar Pradesh FY27 demand, with the alternate report linked to it."
+    },
+    {
+      "id": "23ce216f706e8749969b3b49",
+      "factual_support": "The Mint summary explicitly records a signed operating contract, names the three partners and Petróleos de Venezuela, and identifies Carabobo-1. Output and investment aspirations from alternative reports were excluded.",
+      "analysis": "Exposure via project execution is framed as conditional economics. Capital commitments and the development timetable are observable without asserting current production or a delivery date.",
+      "novelty": "The ledger's Reliance and ONGC Krishna–Godavari gas settlement concerned an Indian dispute. This is a separate contract with ONGC Videsh and Repsol for a Venezuelan oil asset."
+    },
+    {
+      "id": "ff15f5fc3163285370953d5e",
+      "factual_support": "The Hindustan Times headline identifies all four applicants, ANI's appeal and the Delhi High Court. The summary establishes the applications and their stated business and statutory-rights arguments.",
+      "analysis": "Possible music rights-holder participation explains the legal exposure. Court permission is an observable new step and the wording preserves pending intervention.",
+      "novelty": "Earlier coverage concerned OpenAI's challenge over applicability of Indian copyright law. The four named music groups' intervention filings add a distinct procedural step in the litigation."
+    },
+    {
+      "id": "7db983b6b85574b4c5a165e7",
+      "factual_support": "Mint Technology directly supports both India launches and access by individuals and independent shops to parts, tools and manuals for supported devices.",
+      "analysis": "Access to components explains how independent repairs could expand. Checking price and availability tests that mechanism without promising savings or complete device coverage.",
+      "novelty": "Prior Apple-related coverage concerned HSBC's Apple Pay rollout. This separate domestic repair distribution launch includes the otherwise overlapping Apple and Servify coverage."
+    }
+  ],
+  "schema_version": 2,
+  "verdict": "approved",
+  "reviewer": "Codex editorial session, separate semantic pass",
+  "checked_at": "2026-12-18T03:08:29.593893+00:00",
+  "input_hashes": {
+    "capture.json": "b400f7e5a7a7c60cc0cbd62176fd10b576e0720e52cb5e64067be5a701f7abe9",
+    "history.json": "a2704ee364af1033197c78b7daaf7829b4deab7f7c19574c5af66f5e578ae2ee",
+    "review.json": "60f699fb143a87f6a0fd6f14bd6d11b6e98bb423e926c8688c74838859610895",
+    "edition.json": "7c5d540bd2d389d03343141596b0b76ef6f2023446a639c86cdd83cae7bc24d5",
+    "market.json": "7d8e699585701239d650860ab52fc4b8ea345ab3456a266542440eb08a366df0"
+  },
+  "template_sha256": "6583433953ba592a9a58f0e662228da78073cc14a1f04204d3d2197e60688f27"
+}

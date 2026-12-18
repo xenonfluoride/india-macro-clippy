@@ -1,0 +1,148 @@
+{
+  "schema_version": 2,
+  "run_id": "20261218T030127Z-475b3894",
+  "created_at": "2026-12-18T03:07:31.385207+00:00",
+  "date": "2026-12-18",
+  "issue": 55,
+  "hero": "The EU trade commissioner set out the next step for India’s trade pact, and Delhi eased fuel export duties and released its climate finance taxonomy. Uttar Pradesh tabled a supplementary budget, two Indian oil companies signed onto a Venezuelan project, music labels sought to join the OpenAI appeal, and Apple expanded access to genuine parts for device repairs.",
+  "cards": [
+    {
+      "id": "11dd34fe4df4ab0ff503ca9e",
+      "lane": "macro",
+      "headline": "Efforts underway to ensure India-EU FTA comes into effect early 2027: EU trade commissioner",
+      "brief": "EU trade commissioner Maroš Šefčovič said documentation would be sent to the European Parliament on Thursday to begin the ratification process. He said efforts were underway for the agreement to enter into force in early 2027.",
+      "claims": [
+        {
+          "statement": "EU trade commissioner Maroš Šefčovič said documentation would be sent to the European Parliament on Thursday to begin the ratification process.",
+          "evidence": [
+            "Maroš Šefčovič said the process for implementing the FTA would begin on Thursday by sending documentation to European Parliament for the deal’s ratification."
+          ]
+        },
+        {
+          "statement": "He said efforts were underway for the agreement to enter into force in early 2027.",
+          "evidence": [
+            "Efforts underway to ensure India-EU FTA comes into effect early 2027: EU trade commissioner"
+          ]
+        }
+      ],
+      "mechanism": "The timetable matters to Indian exporters because the parliamentary process determines when they can start using the preferential terms.",
+      "watch": "Watch for the European Parliament to publish a consent timetable."
+    },
+    {
+      "id": "a183f003c16b900bd66fb677",
+      "lane": "macro",
+      "headline": "Govt slashes diesel export duty to ₹0.50 per litre, removes levy on ATF",
+      "brief": "The government cut the diesel export duty to ₹0.50 per litre and removed the export levy on aviation turbine fuel, Business Standard reported.",
+      "claims": [
+        {
+          "statement": "The government cut the diesel export duty to ₹0.50 per litre and removed the export levy on aviation turbine fuel, Business Standard reported.",
+          "evidence": [
+            "Govt slashes diesel export duty to ₹0.50 per litre, removes levy on ATF",
+            "The reduction in export duties is expected to benefit refiners, particularly pure-play exporters of diesel and aviation turbine fuel, without affecting domestic fuel prices"
+          ]
+        }
+      ],
+      "mechanism": "A lower levy can improve the net price refiners earn on each litre exported.",
+      "watch": "Watch whether refiners increase overseas shipments of either fuel."
+    },
+    {
+      "id": "8db7e5c21a403e07394478de",
+      "lane": "macro",
+      "headline": "Centre Releases Climate Finance Taxonomy To Boost Adaptation, Mitigation Aid",
+      "brief": "The Department of Economic Affairs released India’s climate finance taxonomy for adaptation and mitigation, following the announcement in the 2024–25 Union Budget.",
+      "claims": [
+        {
+          "statement": "The Department of Economic Affairs released India’s climate finance taxonomy for adaptation and mitigation, following the announcement in the 2024–25 Union Budget.",
+          "evidence": [
+            "Centre Releases Climate Finance Taxonomy To Boost Adaptation, Mitigation Aid",
+            "The framework, released by the Department of Economic Affairs (DEA), follows the announcement made in the Union Budget 2024-25."
+          ]
+        }
+      ],
+      "mechanism": "A shared classification can help lenders and investors compare which projects they count as climate finance.",
+      "watch": "Watch for lenders to reference the taxonomy in eligibility criteria for project financing."
+    },
+    {
+      "id": "82c9fbeb81e1acf617016e9b",
+      "lane": "national",
+      "headline": "UP govt presents 2nd supplementary budget demand of ₹80,447 cr for FY27",
+      "brief": "Uttar Pradesh presented a second set of supplementary demands for FY27 totalling ₹80,446.96 crore. The Women and Child Welfare Department’s ₹60,325 crore allocation includes ₹60,000 crore to implement the CM Kamal Yojana.",
+      "claims": [
+        {
+          "statement": "Uttar Pradesh presented a second set of supplementary demands for FY27 totalling ₹80,446.96 crore.",
+          "evidence": [
+            "The Uttar Pradesh government on Thursday presented second supplementary budget demands of Rs 80,446.96 crore for 2026-27 in the state Assembly"
+          ]
+        },
+        {
+          "statement": "The Women and Child Welfare Department’s ₹60,325 crore allocation includes ₹60,000 crore to implement the CM Kamal Yojana.",
+          "evidence": [
+            "The Women and Child Welfare Department has been allocated Rs 60,325 crore, including Rs 60,000 crore for the implementation of the CM Kamal Yojana"
+          ]
+        }
+      ],
+      "mechanism": "The concentration in one programme makes the pace of its rollout important for how quickly the additional budget translates into spending.",
+      "watch": "Watch for Assembly approval and the first release of funds for the scheme."
+    },
+    {
+      "id": "23ce216f706e8749969b3b49",
+      "lane": "macro",
+      "headline": "Reliance taps into Venezuela, with OVL and Repsol as partners",
+      "brief": "Reliance Industries, ONGC Videsh and Repsol signed a contract with Petróleos de Venezuela to operate the Carabobo-1 oil project, Mint reported.",
+      "claims": [
+        {
+          "statement": "Reliance Industries, ONGC Videsh and Repsol signed a contract with Petróleos de Venezuela to operate the Carabobo-1 oil project, Mint reported.",
+          "evidence": [
+            "Reliance Industries, along with ONGC Videsh and Repsol, has signed a contract with Petróleos de Venezuela to operate the Carabobo-1 oil project."
+          ]
+        }
+      ],
+      "mechanism": "The contract gives the Indian partners direct exposure to whether a Venezuelan upstream project can deliver commercially viable production.",
+      "watch": "Watch for a development timetable and the partners’ capital commitments."
+    },
+    {
+      "id": "ff15f5fc3163285370953d5e",
+      "lane": "tech",
+      "headline": "Sony, Warner, Universal and T-Series seek to join ANI’s appeal against OpenAI in the Delhi High Court",
+      "brief": "Sony, Warner, Universal and T-Series applied to join ANI’s appeal against OpenAI in the Delhi High Court, arguing that the outcome could directly affect their businesses and statutory rights.",
+      "claims": [
+        {
+          "statement": "Sony, Warner, Universal and T-Series applied to join ANI’s appeal against OpenAI in the Delhi High Court, arguing that the outcome could directly affect their businesses and statutory rights.",
+          "evidence": [
+            "Sony, Warner, Universal and T-Series seek to join ANI’s appeal against OpenAI in the Delhi High Court",
+            "The intervention applications argued that the issues and findings in the case would directly affect their business interests and statutory rights."
+          ]
+        }
+      ],
+      "mechanism": "Their participation could bring the interests of music rights holders into arguments over the use of copyrighted material for AI training.",
+      "watch": "Watch whether the Delhi High Court grants the intervention applications."
+    },
+    {
+      "id": "7db983b6b85574b4c5a165e7",
+      "lane": "tech",
+      "headline": "Apple launches Self Service Repair programme in India: Users can now buy genuine iPhone, iPad and Mac parts",
+      "brief": "Apple launched Self Service Repair and Genuine Parts Distributor in India, giving individuals and independent repair businesses access to genuine parts, tools and manuals for supported devices.",
+      "claims": [
+        {
+          "statement": "Apple launched Self Service Repair and Genuine Parts Distributor in India, giving individuals and independent repair businesses access to genuine parts, tools and manuals for supported devices.",
+          "evidence": [
+            "Apple has launched its Self Service Repair and Genuine Parts Distributor programmes in India, allowing individuals and independent repair businesses to access genuine parts, tools and manuals for supported iPhone, iPad, Mac and Studio Display models."
+          ]
+        }
+      ],
+      "mechanism": "Direct access to genuine components could help independent shops compete for repairs on supported devices.",
+      "watch": "Watch how parts prices and availability affect the repairs independent shops can offer."
+    }
+  ],
+  "hero_card_ids": [
+    "11dd34fe4df4ab0ff503ca9e",
+    "a183f003c16b900bd66fb677",
+    "8db7e5c21a403e07394478de",
+    "82c9fbeb81e1acf617016e9b",
+    "23ce216f706e8749969b3b49",
+    "ff15f5fc3163285370953d5e",
+    "7db983b6b85574b4c5a165e7"
+  ],
+  "catalysts": [],
+  "catalyst_review": "No December 19 item establishes a distinct decision or release. Atomberg’s relative tomorrow is December 18 based on the December 17 timestamp, the Netflix release explicitly falls on December 18, and Nothing’s price increase starts December 23. The EU commissioner names Thursday for sending documents and gives early 2027 for the hoped-for effect, with no Saturday milestone."
+}
