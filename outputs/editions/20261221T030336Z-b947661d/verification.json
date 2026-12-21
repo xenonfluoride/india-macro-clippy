@@ -1,0 +1,61 @@
+{
+  "candidate_coverage": "Reviewed all 245 RSS titles and summaries in seven bounded cursor pages through null. The review records seven selections, eighty eligible alternatives, 115 rejections and 43 explicit duplicate links. Compared 319 accepted history records, including prior IDBI approval, prior GST collections and clarifications, Kharif output and the first HTT-40 deliveries. Considered concrete alternatives embedded in trading stories, including the Patanjali buyback pause and BSE fee revision.",
+  "hero": "The lead accurately describes the SBI figures as an estimate, the disinvestment figures as receipts and GST as a proposal agenda. Each remaining clause corresponds to one actual selected card, including the future ration pilot and the completed Nagpur gateway inauguration.",
+  "catalysts": "Mint explicitly dates the SEBI board discussion to December 22 and the wording preserves discussion status. HT explicitly dates HTT-40 induction to December 22, a different milestone from the earlier delivery of trainers. Both candidate IDs are outside the card slate. The Egypt story only fixes the visit span, the fog detail fixes December 21 and the CMAT deadline falls on December 23.",
+  "cards": [
+    {
+      "id": "7afb9a30ef79b24b472c6207",
+      "factual_support": "The summary attributes 38 million tonnes overall and 29 million tonnes during rabi to SBI Research, and the brief carries both as estimates.",
+      "analysis": "Tighter food supply and lower farm receipts are conditional transmission channels. Official estimates provide a separable check on scale and location.",
+      "novelty": "This private study estimates foodgrain losses with a rabi breakout. The earlier government Kharif story estimated production for a different season."
+    },
+    {
+      "id": "65dd21ba5a21102f005dfd6a",
+      "factual_support": "Business Standard reports ₹60,262 crore disinvestment, ₹6,367 crore monetisation, and combined receipts of about 83% of an ₹80,000 crore target. The brief carries no claimed IDBI closing.",
+      "analysis": "Non-debt financing is the fiscal mechanism. Closing and further receipts are observable rather than implied by the headline.",
+      "novelty": "The receipts tally covers collected funds across transactions. The previously reported IDBI approval and separate court ruling concerned a particular proposed sale."
+    },
+    {
+      "id": "250f1267f8ac781bc61fee1a",
+      "factual_support": "HT gives three GST bills due for introduction and lists prosecution thresholds, penalties and officer powers. The brief preserves the reported future action and proposal status.",
+      "analysis": "Enforcement risk is the supported channel and the text of the introduced bills would establish the practical scope.",
+      "novelty": "Earlier GST entries concern collection releases and registration clarifications. This sitting has a distinct enforcement bill agenda."
+    },
+    {
+      "id": "de381ee786c21d4f6d5de4a7",
+      "factual_support": "Officials establish Bhopal and Indore, February 1, 2027, and alternative QR or voucher authentication for subsidised rations. The brief preserves the pilot scope.",
+      "analysis": "Access when biometric checks fail is a conditional benefit. Failed collection rates and voucher handling test it directly.",
+      "novelty": "The ledger has other authentication changes for identity and messaging, but no QR ration pilot for Bhopal and Indore."
+    },
+    {
+      "id": "c7218e1b2c5717e11eeb3909",
+      "factual_support": "The chief justice's direction covers letter requests for extra time to file affidavits or additional documents and puts those requests before the relevant benches.",
+      "analysis": "Judicial control of scheduling follows from the change in channel, and treatment of extra-time applications is an observable check.",
+      "novelty": "Existing Supreme Court entries cover substantive judgments and other case-specific procedure. They do not cover these adjournment requests."
+    },
+    {
+      "id": "8852142494bef5500cefd4f1",
+      "factual_support": "YourStory establishes that DPIIT revised the scheme and retained up to ₹20 crore per borrower. The brief omits unreported changes to eligibility and terms.",
+      "analysis": "Reduced lender risk is a guarantee mechanism. Future terms and wider offers are watch items with no claim of actual disbursement.",
+      "novelty": "Previous government credit coverage concerned Stand-Up India and MUDRA. The selected report describes a different scheme revision for startups."
+    },
+    {
+      "id": "1bd692f86c4e2348a84ed7d0",
+      "factual_support": "Business Standard reports inauguration of the Umargaon replacement for Khapari. The brief attributes 33% more sorting capacity and 27% more PIN code coverage to Delhivery’s expectations.",
+      "analysis": "The mechanism concerns physical sorting and geographic reach, supporting a macro assignment. Actual shipment volume and service coverage are separate observed outcomes.",
+      "novelty": "The same opening appears in candidate 198, linked as a duplicate. The history does not cover this Nagpur gateway opening."
+    }
+  ],
+  "input_hashes": {
+    "capture.json": "f243c1a0d260bbcc1663c316cfde6165d1a3e2594c8fcac2ec70d759dc5bddb8",
+    "history.json": "118af740be1ff5640f907083eb0621eb8333b541f8995b6f5eb482e0fca4f4b7",
+    "review.json": "15819e6c568b63435194978352a78d9692a31462fe2ddb001fd90470297ce174",
+    "edition.json": "ab6398b1afe2c1495ce15cced51ba4e700dd8c6a4b47e09eaca923ebee0e6d57",
+    "market.json": "433f1721c666892b7d9eeec7f2b77f4b7e6f880599d63a9ce88b6afcf2bc0012"
+  },
+  "template_sha256": "6583433953ba592a9a58f0e662228da78073cc14a1f04204d3d2197e60688f27",
+  "schema_version": 2,
+  "verdict": "approved",
+  "reviewer": "Codex scheduled editorial session, separate evidence pass",
+  "checked_at": "2026-12-21T03:09:12Z"
+}

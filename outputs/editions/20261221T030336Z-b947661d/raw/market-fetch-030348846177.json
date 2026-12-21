@@ -1,0 +1,719 @@
+{
+  "fetched_at": "2026-12-21T03:03:48.846177+00:00",
+  "provider": "Yahoo Finance",
+  "results": {
+    "Brent": {
+      "errors": [],
+      "payload": {
+        "chart": {
+          "error": null,
+          "result": [
+            {
+              "indicators": {
+                "adjclose": [
+                  {
+                    "adjclose": [
+                      89.69999694824219,
+                      90.18000030517578,
+                      84.7699966430664,
+                      84.77999877929688,
+                      83.16999816894531,
+                      86.18000030517578,
+                      89.66000366210938,
+                      90.0199966430664,
+                      88.2699966430664
+                    ]
+                  }
+                ],
+                "quote": [
+                  {
+                    "close": [
+                      89.69999694824219,
+                      90.18000030517578,
+                      84.7699966430664,
+                      84.77999877929688,
+                      83.16999816894531,
+                      86.18000030517578,
+                      89.66000366210938,
+                      90.0199966430664,
+                      88.2699966430664
+                    ],
+                    "high": [
+                      91.41000366210938,
+                      90.8499984741211,
+                      89.52999877929688,
+                      86.16999816894531,
+                      85.20999908447266,
+                      86.69999694824219,
+                      89.72000122070312,
+                      90.66000366210938,
+                      88.5
+                    ],
+                    "low": [
+                      89.2300033569336,
+                      88.93000030517578,
+                      83.73999786376953,
+                      84.44000244140625,
+                      82.5999984741211,
+                      83.08000183105469,
+                      86.38999938964844,
+                      88.47000122070312,
+                      87.86000061035156
+                    ],
+                    "open": [
+                      90.80999755859375,
+                      90.0999984741211,
+                      89.44000244140625,
+                      84.5,
+                      84.44000244140625,
+                      83.37000274658203,
+                      86.51000213623047,
+                      89.0999984741211,
+                      88.43000030517578
+                    ],
+                    "volume": [
+                      25078,
+                      25055,
+                      36277,
+                      18209,
+                      20124,
+                      18030,
+                      22781,
+                      22781,
+                      1308
+                    ]
+                  }
+                ]
+              },
+              "meta": {
+                "chartPreviousClose": 89.7,
+                "currency": "USD",
+                "currentTradingPeriod": {
+                  "post": {
+                    "end": 1797829140,
+                    "gmtoffset": -18000,
+                    "start": 1797829140,
+                    "timezone": "EST"
+                  },
+                  "pre": {
+                    "end": 1797742800,
+                    "gmtoffset": -18000,
+                    "start": 1797742800,
+                    "timezone": "EST"
+                  },
+                  "regular": {
+                    "end": 1797829140,
+                    "gmtoffset": -18000,
+                    "start": 1797742800,
+                    "timezone": "EST"
+                  }
+                },
+                "dataGranularity": "1d",
+                "exchangeName": "NYM",
+                "exchangeTimezoneName": "America/New_York",
+                "fiftyTwoWeekHigh": 126.1,
+                "fiftyTwoWeekLow": 59.45,
+                "firstTradeDate": 1185768000,
+                "fullExchangeName": "NY Mercantile",
+                "fulldayChange": 0.47,
+                "fulldayChangePercent": 0.535,
+                "fulldayPrice": 88.27,
+                "gmtoffset": -18000,
+                "hasPrePostMarketData": false,
+                "instrumentType": "FUTURE",
+                "isCMEFuture": true,
+                "longName": "Brent Crude Oil Last Day Financial Futures",
+                "priceHint": 2,
+                "range": "10d",
+                "regularMarketChangePercent": 0.535,
+                "regularMarketDayHigh": 88.5,
+                "regularMarketDayLow": 87.86,
+                "regularMarketPrice": 88.27,
+                "regularMarketTime": 1797821476,
+                "regularMarketVolume": 1308,
+                "shortName": "Brent Crude Oil Last Day Financ",
+                "symbol": "BZ=F",
+                "timezone": "EST",
+                "validRanges": [
+                  "1d",
+                  "5d",
+                  "1mo",
+                  "3mo",
+                  "6mo",
+                  "1y",
+                  "2y",
+                  "5y",
+                  "10y",
+                  "ytd",
+                  "max"
+                ]
+              },
+              "timestamp": [
+                1796792400,
+                1796878800,
+                1796965200,
+                1797224400,
+                1797310800,
+                1797397200,
+                1797483600,
+                1797570000,
+                1797821476
+              ]
+            }
+          ]
+        }
+      },
+      "quote": {
+        "change_pct": -1.944012514173754,
+        "currency": "USD",
+        "current": 88.2699966430664,
+        "kind": "daily-bar-snapshot",
+        "observed_at": "2026-12-21T02:51:16+00:00",
+        "previous": 90.0199966430664,
+        "previous_at": "2026-12-18T05:00:00+00:00",
+        "symbol": "BZ=F"
+      },
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?range=10d&interval=1d"
+    },
+    "Nifty 50": {
+      "errors": [],
+      "payload": {
+        "chart": {
+          "error": null,
+          "result": [
+            {
+              "indicators": {
+                "adjclose": [
+                  {
+                    "adjclose": [
+                      25921.19921875,
+                      25935.349609375,
+                      25963.349609375,
+                      25719.44921875,
+                      25921.80078125,
+                      25931.5,
+                      25900.599609375,
+                      25666.69921875,
+                      25660.25,
+                      25728.55078125
+                    ]
+                  }
+                ],
+                "quote": [
+                  {
+                    "close": [
+                      25921.19921875,
+                      25935.349609375,
+                      25963.349609375,
+                      25719.44921875,
+                      25921.80078125,
+                      25931.5,
+                      25900.599609375,
+                      25666.69921875,
+                      25660.25,
+                      25728.55078125
+                    ],
+                    "high": [
+                      25921.19921875,
+                      26142.05078125,
+                      26041.849609375,
+                      26008.25,
+                      25953.900390625,
+                      26046.400390625,
+                      26050.19921875,
+                      25880.400390625,
+                      25679.650390625,
+                      25819.599609375
+                    ],
+                    "low": [
+                      25677.0,
+                      25873.94921875,
+                      25840.19921875,
+                      25704.400390625,
+                      25549.900390625,
+                      25798.099609375,
+                      25815.25,
+                      25637.0,
+                      25455.900390625,
+                      25543.30078125
+                    ],
+                    "open": [
+                      25726.900390625,
+                      25885.150390625,
+                      25937.900390625,
+                      25891.150390625,
+                      25590.349609375,
+                      25989.150390625,
+                      26017.19921875,
+                      25791.150390625,
+                      25596.19921875,
+                      25709.599609375
+                    ],
+                    "volume": [
+                      247100,
+                      358600,
+                      370800,
+                      306400,
+                      295600,
+                      236100,
+                      267900,
+                      262900,
+                      261800,
+                      409300
+                    ]
+                  }
+                ]
+              },
+              "meta": {
+                "chartPreviousClose": 25921.2,
+                "currency": "INR",
+                "currentTradingPeriod": {
+                  "post": {
+                    "end": 1797847200,
+                    "gmtoffset": 19800,
+                    "start": 1797847200,
+                    "timezone": "IST"
+                  },
+                  "pre": {
+                    "end": 1797824700,
+                    "gmtoffset": 19800,
+                    "start": 1797824700,
+                    "timezone": "IST"
+                  },
+                  "regular": {
+                    "end": 1797847200,
+                    "gmtoffset": 19800,
+                    "start": 1797824700,
+                    "timezone": "IST"
+                  }
+                },
+                "dataGranularity": "1d",
+                "exchangeName": "NSI",
+                "exchangeTimezoneName": "Asia/Kolkata",
+                "fiftyTwoWeekHigh": 26373.2,
+                "fiftyTwoWeekLow": 22179.9,
+                "firstTradeDate": 1190000700,
+                "fullExchangeName": "NSE",
+                "fulldayChange": 61.852,
+                "fulldayChangePercent": 0.241,
+                "fulldayPrice": 25728.55,
+                "gmtoffset": 19800,
+                "hasPrePostMarketData": false,
+                "instrumentType": "INDEX",
+                "isCMEFuture": false,
+                "longName": "NIFTY 50",
+                "priceHint": 2,
+                "range": "10d",
+                "regularMarketChangePercent": 0.241,
+                "regularMarketDayHigh": 25819.6,
+                "regularMarketDayLow": 25543.3,
+                "regularMarketPrice": 25728.55,
+                "regularMarketTime": 1797588680,
+                "regularMarketVolume": 0,
+                "shortName": "NIFTY 50",
+                "symbol": "^NSEI",
+                "timezone": "IST",
+                "validRanges": [
+                  "1d",
+                  "5d",
+                  "1mo",
+                  "3mo",
+                  "6mo",
+                  "1y",
+                  "2y",
+                  "5y",
+                  "10y",
+                  "ytd",
+                  "max"
+                ]
+              },
+              "timestamp": [
+                1796615100,
+                1796701500,
+                1796787900,
+                1796874300,
+                1796960700,
+                1797219900,
+                1797306300,
+                1797392700,
+                1797479100,
+                1797565500
+              ]
+            }
+          ]
+        }
+      },
+      "quote": {
+        "change_pct": 0.2661734833058871,
+        "currency": "INR",
+        "current": 25728.55078125,
+        "kind": "daily-bar-snapshot",
+        "observed_at": "2026-12-18T03:45:00+00:00",
+        "previous": 25660.25,
+        "previous_at": "2026-12-17T03:45:00+00:00",
+        "symbol": "^NSEI"
+      },
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEI?range=10d&interval=1d"
+    },
+    "Sensex": {
+      "errors": [],
+      "payload": {
+        "chart": {
+          "error": null,
+          "result": [
+            {
+              "indicators": {
+                "adjclose": [
+                  {
+                    "adjclose": [
+                      84478.1328125,
+                      84406.9375,
+                      84512.453125,
+                      83839.7734375,
+                      84605.1875,
+                      84602.546875,
+                      84459.90625,
+                      83537.3203125,
+                      83586.546875,
+                      83654.3984375
+                    ]
+                  }
+                ],
+                "quote": [
+                  {
+                    "close": [
+                      84478.1328125,
+                      84406.9375,
+                      84512.453125,
+                      83839.7734375,
+                      84605.1875,
+                      84602.546875,
+                      84459.90625,
+                      83537.3203125,
+                      83586.546875,
+                      83654.3984375
+                    ],
+                    "high": [
+                      84505.0390625,
+                      85230.96875,
+                      84925.6875,
+                      84804.7265625,
+                      84708.390625,
+                      84980.453125,
+                      84984.4375,
+                      84334.640625,
+                      83669.7890625,
+                      83987.296875
+                    ],
+                    "low": [
+                      83694.59375,
+                      84325.90625,
+                      84222.15625,
+                      83792.7109375,
+                      83317.453125,
+                      84098.3203125,
+                      84212.796875,
+                      83449.8125,
+                      82946.71875,
+                      83170.21875
+                    ],
+                    "open": [
+                      83941.6328125,
+                      84438.34375,
+                      84692.28125,
+                      84600.5078125,
+                      83547.3984375,
+                      84916.2421875,
+                      84907.7109375,
+                      84124.5703125,
+                      83407.5703125,
+                      83694.2734375
+                    ],
+                    "volume": [
+                      12400,
+                      14000,
+                      12100,
+                      18600,
+                      10200,
+                      17400,
+                      12200,
+                      9300,
+                      13800,
+                      10600
+                    ]
+                  }
+                ]
+              },
+              "meta": {
+                "chartPreviousClose": 84478.13,
+                "currency": "INR",
+                "currentTradingPeriod": {
+                  "post": {
+                    "end": 1797847200,
+                    "gmtoffset": 19800,
+                    "start": 1797847200,
+                    "timezone": "IST"
+                  },
+                  "pre": {
+                    "end": 1797824700,
+                    "gmtoffset": 19800,
+                    "start": 1797824700,
+                    "timezone": "IST"
+                  },
+                  "regular": {
+                    "end": 1797847200,
+                    "gmtoffset": 19800,
+                    "start": 1797824700,
+                    "timezone": "IST"
+                  }
+                },
+                "dataGranularity": "1d",
+                "exchangeName": "BSE",
+                "exchangeTimezoneName": "Asia/Kolkata",
+                "fiftyTwoWeekHigh": 85883.5,
+                "fiftyTwoWeekLow": 71292.88,
+                "firstTradeDate": 867728700,
+                "fullExchangeName": "BSE",
+                "fulldayChange": 117.102,
+                "fulldayChangePercent": 0.14,
+                "fulldayPrice": 83654.4,
+                "gmtoffset": 19800,
+                "hasPrePostMarketData": false,
+                "instrumentType": "INDEX",
+                "isCMEFuture": false,
+                "longName": "S&P BSE SENSEX",
+                "priceHint": 2,
+                "range": "10d",
+                "regularMarketChangePercent": 0.14,
+                "regularMarketDayHigh": 83987.3,
+                "regularMarketDayLow": 83170.22,
+                "regularMarketPrice": 83654.4,
+                "regularMarketTime": 1797588741,
+                "regularMarketVolume": 0,
+                "shortName": "S&P BSE SENSEX",
+                "symbol": "^BSESN",
+                "timezone": "IST",
+                "validRanges": [
+                  "1d",
+                  "5d",
+                  "1mo",
+                  "3mo",
+                  "6mo",
+                  "1y",
+                  "2y",
+                  "5y",
+                  "10y",
+                  "ytd",
+                  "max"
+                ]
+              },
+              "timestamp": [
+                1796615100,
+                1796701500,
+                1796787900,
+                1796874300,
+                1796960700,
+                1797219900,
+                1797306300,
+                1797392700,
+                1797479100,
+                1797565500
+              ]
+            }
+          ]
+        }
+      },
+      "quote": {
+        "change_pct": 0.08117521902355485,
+        "currency": "INR",
+        "current": 83654.3984375,
+        "kind": "daily-bar-snapshot",
+        "observed_at": "2026-12-18T03:45:00+00:00",
+        "previous": 83586.546875,
+        "previous_at": "2026-12-17T03:45:00+00:00",
+        "symbol": "^BSESN"
+      },
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?range=10d&interval=1d"
+    },
+    "USD/INR": {
+      "errors": [],
+      "payload": {
+        "chart": {
+          "error": null,
+          "result": [
+            {
+              "indicators": {
+                "adjclose": [
+                  {
+                    "adjclose": [
+                      92.72730255126953,
+                      92.54229736328125,
+                      92.49759674072266,
+                      92.74600219726562,
+                      92.38099670410156,
+                      92.18289947509766,
+                      92.01000213623047,
+                      92.09519958496094,
+                      92.29509735107422,
+                      92.29499816894531
+                    ]
+                  }
+                ],
+                "quote": [
+                  {
+                    "close": [
+                      92.72730255126953,
+                      92.54229736328125,
+                      92.49759674072266,
+                      92.74600219726562,
+                      92.38099670410156,
+                      92.18289947509766,
+                      92.01000213623047,
+                      92.09519958496094,
+                      92.29509735107422,
+                      92.29499816894531
+                    ],
+                    "high": [
+                      92.74369812011719,
+                      92.71179962158203,
+                      92.8490982055664,
+                      92.7697982788086,
+                      92.47350311279297,
+                      92.2343978881836,
+                      92.26699829101562,
+                      92.45670318603516,
+                      92.50189971923828,
+                      92.30999755859375
+                    ],
+                    "low": [
+                      92.45809936523438,
+                      92.27130126953125,
+                      92.43699645996094,
+                      92.1614990234375,
+                      92.0031967163086,
+                      91.86620330810547,
+                      91.87920379638672,
+                      92.09510040283203,
+                      92.16059875488281,
+                      92.29499816894531
+                    ],
+                    "open": [
+                      92.72730255126953,
+                      92.54229736328125,
+                      92.49759674072266,
+                      92.74600219726562,
+                      92.38099670410156,
+                      92.18289947509766,
+                      92.01000213623047,
+                      92.09519958496094,
+                      92.29509735107422,
+                      92.29499816894531
+                    ],
+                    "volume": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ]
+                  }
+                ]
+              },
+              "meta": {
+                "chartPreviousClose": 92.7273,
+                "currency": "INR",
+                "currentTradingPeriod": {
+                  "post": {
+                    "end": 1797897540,
+                    "gmtoffset": 0,
+                    "start": 1797897540,
+                    "timezone": "GMT"
+                  },
+                  "pre": {
+                    "end": 1797811200,
+                    "gmtoffset": 0,
+                    "start": 1797811200,
+                    "timezone": "GMT"
+                  },
+                  "regular": {
+                    "end": 1797897540,
+                    "gmtoffset": 0,
+                    "start": 1797811200,
+                    "timezone": "GMT"
+                  }
+                },
+                "dataGranularity": "1d",
+                "exchangeName": "CCY",
+                "exchangeTimezoneName": "Europe/London",
+                "fiftyTwoWeekHigh": 97.0541,
+                "fiftyTwoWeekLow": 85.8629,
+                "firstTradeDate": 1070236800,
+                "fullExchangeName": "CCY",
+                "fulldayChange": 0.0,
+                "fulldayChangePercent": 0.0,
+                "fulldayPrice": 92.295,
+                "gmtoffset": 0,
+                "hasPrePostMarketData": false,
+                "instrumentType": "CURRENCY",
+                "isCMEFuture": false,
+                "longName": "USD/INR",
+                "priceHint": 4,
+                "range": "10d",
+                "regularMarketChangePercent": 0.0,
+                "regularMarketDayHigh": 92.31,
+                "regularMarketDayLow": 92.295,
+                "regularMarketPrice": 92.295,
+                "regularMarketTime": 1797817464,
+                "regularMarketVolume": 0,
+                "shortName": "USD/INR",
+                "symbol": "INR=X",
+                "timezone": "GMT",
+                "validRanges": [
+                  "1d",
+                  "5d",
+                  "1mo",
+                  "3mo",
+                  "6mo",
+                  "1y",
+                  "2y",
+                  "5y",
+                  "10y",
+                  "ytd",
+                  "max"
+                ]
+              },
+              "timestamp": [
+                1796688000,
+                1796774400,
+                1796860800,
+                1796947200,
+                1797206400,
+                1797292800,
+                1797379200,
+                1797465600,
+                1797552000,
+                1797817464
+              ]
+            }
+          ]
+        }
+      },
+      "quote": {
+        "change_pct": -0.00010746196900113247,
+        "currency": "INR",
+        "current": 92.29499816894531,
+        "kind": "daily-bar-snapshot",
+        "observed_at": "2026-12-21T01:44:24+00:00",
+        "previous": 92.29509735107422,
+        "previous_at": "2026-12-18T00:00:00+00:00",
+        "symbol": "INR=X"
+      },
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/INR%3DX?range=10d&interval=1d"
+    }
+  }
+}

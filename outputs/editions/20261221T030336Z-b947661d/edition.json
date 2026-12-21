@@ -1,0 +1,132 @@
+{
+  "schema_version": 2,
+  "run_id": "20261221T030336Z-b947661d",
+  "issue": 56,
+  "date": "2026-12-21",
+  "created_at": "2026-12-21T03:08:47.690136+00:00",
+  "hero": "A winter crop-loss estimate and fresh disinvestment figures put food supply and public finances in view as Parliament prepares to take up GST proposals. The edition also tracks a ration-authentication pilot, the Supreme Court’s adjournment direction, startup credit guarantees and Delhivery’s expanded Nagpur gateway.",
+  "hero_card_ids": [
+    "7afb9a30ef79b24b472c6207",
+    "65dd21ba5a21102f005dfd6a",
+    "250f1267f8ac781bc61fee1a",
+    "de381ee786c21d4f6d5de4a7",
+    "c7218e1b2c5717e11eeb3909",
+    "8852142494bef5500cefd4f1",
+    "1bd692f86c4e2348a84ed7d0"
+  ],
+  "cards": [
+    {
+      "id": "7afb9a30ef79b24b472c6207",
+      "lane": "macro",
+      "headline": "Foodgrain output loss estimated at 38 million tonnes; Maharashtra sees over 40% of crop loss value: SBI Research",
+      "brief": "SBI Research estimates foodgrain losses of 38 million tonnes, including 29 million tonnes during rabi.",
+      "mechanism": "A shortfall concentrated in the winter harvest could tighten supplies while reducing farm receipts in affected regions.",
+      "watch": "Watch official rabi production estimates for the size and geographic spread of the shortfall.",
+      "claims": [
+        {
+          "statement": "SBI Research estimates foodgrain losses of 38 million tonnes, including 29 million tonnes during rabi.",
+          "evidence": "SBI Research estimates 38 million tonnes in foodgrain losses, including 29 million tonnes during rabi."
+        }
+      ]
+    },
+    {
+      "id": "65dd21ba5a21102f005dfd6a",
+      "lane": "macro",
+      "headline": "PSU disinvestment hits 8-year high at ₹60,262 crore, IDBI Bank sale leads",
+      "brief": "Business Standard reported ₹60,262 crore in disinvestment receipts and ₹6,367 crore from asset monetisation, together about 83% of the fiscal year’s ₹80,000 crore target for miscellaneous capital receipts.",
+      "mechanism": "Receipts from selling or monetising public assets can fund current expenditure without new borrowing but depend on transactions closing.",
+      "watch": "Watch the next receipts disclosure for the remaining gap and whether the proposed IDBI Bank transaction has closed.",
+      "claims": [
+        {
+          "statement": "Business Standard reported ₹60,262 crore in disinvestment receipts and ₹6,367 crore from asset monetisation, together about 83% of the fiscal year’s ₹80,000 crore target for miscellaneous capital receipts.",
+          "evidence": "The government has mobilised more than 83 per cent of its Rs 80,000-crore budgeted target for miscellaneous capital receipts in 2026-27, which includes proceeds from disinvestment and asset monetisation, as it steps up efforts to shore up non-debt capital receipts amid mounting expenditure pressures. In addition to the Rs 60,262 crore raised through disinvestment, the government has garnered another Rs 6,367 crore through asset monetisation, taking combined receipts to Rs 66,629 crore, or about 83 per cent of the annual target."
+        }
+      ]
+    },
+    {
+      "id": "250f1267f8ac781bc61fee1a",
+      "lane": "macro",
+      "headline": "Frayed Opposition seeks to dig in as Parliament resumes",
+      "brief": "Hindustan Times reported that the finance minister would introduce three GST bills proposing changes to prosecution thresholds, penalties and the powers of GST officers.",
+      "mechanism": "Changes to enforcement thresholds and officer powers could alter how firms manage the risks of a GST dispute.",
+      "watch": "Watch the introduced bill texts for the proposed thresholds and the scope of officers’ powers.",
+      "claims": [
+        {
+          "statement": "Hindustan Times reported that the finance minister would introduce three GST bills proposing changes to prosecution thresholds, penalties and the powers of GST officers.",
+          "evidence": "The sitting will also see the finance minister introduce three GST bills proposing changes to prosecution thresholds, penalties and the powers of GST officers."
+        }
+      ]
+    },
+    {
+      "id": "de381ee786c21d4f6d5de4a7",
+      "lane": "national",
+      "headline": "Two MP cities to join QR code-based ration delivery pilot project from February",
+      "brief": "Officials told Hindustan Times that Bhopal and Indore would join a public ration pilot on February 1, 2027, allowing beneficiaries to collect subsidised rations with a QR code or digital voucher instead of biometric authentication.",
+      "mechanism": "An alternate credential could help beneficiaries collect entitlements when biometric authentication fails.",
+      "watch": "Watch whether participating shops report fewer failed collections and how they handle lost or inaccessible vouchers.",
+      "claims": [
+        {
+          "statement": "Officials told Hindustan Times that Bhopal and Indore would join a public ration pilot on February 1, 2027, allowing beneficiaries to collect subsidised rations with a QR code or digital voucher instead of biometric authentication.",
+          "evidence": "From February 1, 2027, Bhopal and Indore will join a pilot project for the Centre’s Public Distribution System (PDS) that allows beneficiaries to use a QR code or digital voucher instead of biometric authentication for getting their subsidised rations, officials said"
+        }
+      ]
+    },
+    {
+      "id": "c7218e1b2c5717e11eeb3909",
+      "lane": "national",
+      "headline": "CJI tightens adjournment norms to check delays in SC",
+      "brief": "Chief Justice Surya Kant directed Supreme Court lawyers to seek adjournments for filing affidavits or additional documents before the benches hearing their cases instead of circulating letters for that purpose.",
+      "mechanism": "Putting these requests before the hearing bench gives judges direct control over whether document filings justify a delay.",
+      "watch": "Watch how benches handle requests for more filing time on the next set of listed matters.",
+      "claims": [
+        {
+          "statement": "Chief Justice Surya Kant directed Supreme Court lawyers to seek adjournments for filing affidavits or additional documents before the benches hearing their cases instead of circulating letters for that purpose.",
+          "evidence": "Chief Justice of India (CJI) Surya Kant has directed that lawyers in the Supreme Court cannot delay hearings in their cases by circulating letters seeking adjournments on the ground of filing affidavits or additional documents, mandating that all such requests be made on the judicial side before the benches concerned"
+        }
+      ]
+    },
+    {
+      "id": "8852142494bef5500cefd4f1",
+      "lane": "tech",
+      "headline": "DPIIT updates loan guarantee scheme for startups, keeps Rs 20 crore cap",
+      "brief": "YourStory reported that DPIIT revised the startup credit guarantee scheme, retaining coverage of up to ₹20 crore per borrower.",
+      "mechanism": "A guarantee can make lenders more willing to extend credit when young firms have limited collateral or borrowing history.",
+      "watch": "Watch for the revised eligibility terms and whether lenders extend offers to a broader set of startups.",
+      "claims": [
+        {
+          "statement": "YourStory reported that DPIIT revised the startup credit guarantee scheme, retaining coverage of up to ₹20 crore per borrower.",
+          "evidence": "DPIIT has revised its startup credit guarantee scheme, retaining coverage of up to Rs 20 crore per borrower to make debt funding more accessible."
+        }
+      ]
+    },
+    {
+      "id": "1bd692f86c4e2348a84ed7d0",
+      "lane": "macro",
+      "headline": "Delhivery adds 2.35 lakh sq ft Nagpur facility to expand logistics network",
+      "brief": "Delhivery announced the inauguration of a replacement Nagpur gateway at Umargaon and said the new facility would raise sorting capacity by 33% and add 27% more PIN code coverage across central India.",
+      "mechanism": "A larger regional sorting hub can handle more parcels and improve access for merchants outside major cities.",
+      "watch": "Watch actual throughput and service coverage as Delhivery shifts volumes to Umargaon.",
+      "claims": [
+        {
+          "statement": "Delhivery announced the inauguration of a replacement Nagpur gateway at Umargaon and said the new facility would raise sorting capacity by 33% and add 27% more PIN code coverage across central India.",
+          "evidence": "Logistics firm Delhivery on Saturday announced the expansion of its Nagpur gateway in Maharashtra with the inauguration of a new facility, which will enhance its sorting capacity by 33 per cent and add 27 per cent more pincode coverage across central India. The latest facility at Umargaon, which replaces Delhivery's earlier gateway at Khapari and is the largest in Nagpur, is built to handle rising logistics demand across central India, the company said."
+        }
+      ]
+    }
+  ],
+  "catalysts": [
+    {
+      "id": "38d0e13f0d978ad0aae35569",
+      "date": "2026-12-22",
+      "text": "SEBI is scheduled to discuss SME IPO rules, foreign portfolio investor rules and other market reforms at its December 22 board meeting.",
+      "evidence": "Sebi to discuss ₹1 lakh SME IPO limit, easier FPI rules and 2 other market reforms at Dec 22 board meet"
+    },
+    {
+      "id": "8fd68f5d2b8e2be9e8c4a5ce",
+      "date": "2026-12-22",
+      "text": "The Indian Air Force is scheduled to induct the indigenous HTT-40 trainer on December 22.",
+      "evidence": "Indian Air Force to induct indigenous HTT-40 trainer aircraft 'Ankur' on December 22"
+    }
+  ],
+  "catalyst_review": "Mint dates the SEBI board agenda to December 22 and the HT headline gives that date for induction of the HTT-40, a distinct step after previously covered deliveries. The Egypt visit spans December 21–22 without a timed December 22 deliverable and the Saturday 'tomorrow' preview points to December 21. The fog summary specifically dates its prediction to December 21, the CMAT deadline is December 23, and the weekly IPO calendar does not identify a distinct December 22 milestone."
+}
