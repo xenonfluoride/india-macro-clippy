@@ -1,0 +1,167 @@
+{
+  "schema_version": 2,
+  "run_id": "20261222T030257Z-93a0f778",
+  "issue": 57,
+  "date": "2026-12-22",
+  "created_at": "2026-12-22T03:08:25.004171+00:00",
+  "hero": "November core sector growth slowed as the Centre asked Parliament to authorise additional spending and tabled three GST bills. Immigration rules and fertility-clinic enforcement changed, while BharatPe received payment permissions and upGrad backed a clinical evidence startup.",
+  "hero_card_ids": [
+    "b8ed0de5db814a2971e4b8a2",
+    "3c0175800068d3d092614d24",
+    "5c42243a197f1786ef217911",
+    "4bc7b438a0f66894f824eb94",
+    "36c454434f7448dcfdc55d7b",
+    "198bc76a41d18a04446cf747",
+    "eebb46dce2101f10afff9479"
+  ],
+  "cards": [
+    {
+      "id": "b8ed0de5db814a2971e4b8a2",
+      "lane": "macro",
+      "headline": "Govt seeks Parliamentary nod for additional spending of ₹1.10 trn for FY27",
+      "brief": "Nirmala Sitharaman tabled the first supplementary demands for FY27 in the Lok Sabha, seeking parliamentary approval for ₹1,10,426.60 crore in net additional cash spending.",
+      "mechanism": "If Parliament approves the request, the net cash component would add spending authority beyond the original budget.",
+      "watch": "Watch the Lok Sabha vote on the supplementary demands.",
+      "claims": [
+        {
+          "statement": "Nirmala Sitharaman tabled the first supplementary demands for FY27 in the Lok Sabha, seeking parliamentary approval for ₹1,10,426.60 crore in net additional cash spending.",
+          "evidence": [
+            "The Centre on Monday sought Parliamentary nod for additional expenditure of Rs 1,10,426.60 crore for the current financial year, which includes over Rs 21,700 crore towards fertiliser subsidy and other requirements. Finance Minister Nirmala Sitharaman tabled the first batch of Supplementary Demands for Grants for 2026-27 in the Lok Sabha. Approval of Parliament is sought to authorise gross additional expenditure of Rs 1,57,702.19 crore. Of this, proposals involving net cash outgo aggregate to Rs 1,10,426.60 crore and gross additional expenditure, matched by savings of ministries/ departments or by enhanced receipts/recoveries aggregates to Rs 47,274.71 crore, as per the documents tabled in Parliament."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3c0175800068d3d092614d24",
+      "lane": "macro",
+      "headline": "Core sector growth hits 6-month low of 4.5% in Nov on broad-based slowdown",
+      "brief": "Business Standard reported that November core sector output grew 4.5%, a six-month low, as growth slowed across most core industries and cement output contracted.",
+      "mechanism": "Weaker growth in electricity, coal and iron ore can signal softer demand for industrial inputs.",
+      "watch": "Watch whether the next industrial production release shows similar weakness beyond the core sectors.",
+      "claims": [
+        {
+          "statement": "Business Standard reported that November core sector output grew 4.5%, a six-month low, as growth slowed across most core industries and cement output contracted.",
+          "evidence": [
+            "Core sector growth hits 6-month low of 4.5% in Nov on broad-based slowdown",
+            "Output growth slowed across eight of the nine core sectors in November, with electricity, coal and iron ore losing momentum and cement output contracting after strong growth"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5c42243a197f1786ef217911",
+      "lane": "macro",
+      "headline": "FM Sitharaman tables three GST amendment bills in Lok Sabha to simplify tax compliance",
+      "brief": "Nirmala Sitharaman tabled three GST amendment bills in the Lok Sabha on Monday. The proposed changes focus on easing compliance and reducing disputes without changing tax rates.",
+      "mechanism": "Simpler filing and dispute procedures could reduce administrative costs for businesses if the bills pass.",
+      "watch": "Watch whether Parliament passes the bills and which procedural changes survive.",
+      "claims": [
+        {
+          "statement": "Nirmala Sitharaman tabled three GST amendment bills in the Lok Sabha on Monday.",
+          "evidence": [
+            "Finance Minister Nirmala Sitharaman on Monday tabled three GST amendment Bills in the Lok Sabha, following recommendations made by the GST Council at its October meeting."
+          ]
+        },
+        {
+          "statement": "The proposed changes focus on easing compliance and reducing disputes without changing tax rates.",
+          "evidence": [
+            "The proposed changes focus on simplifying tax compliance, easing procedures and reducing disputes rather than changing tax rates."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4bc7b438a0f66894f824eb94",
+      "lane": "national",
+      "headline": "Foreigners barred from participating in protests against government as Centre tweaks immigration rules",
+      "brief": "Hindustan Times reported that the Centre's Monday order bars foreigners from participating in protests against the government. It separately bars Indians from knowingly employing or providing accommodation to people in the country illegally.",
+      "mechanism": "The order changes the compliance decisions employers and accommodation providers face when they know a person lacks lawful immigration status.",
+      "watch": "Watch how the authorities explain the restrictions to foreign nationals, employers and accommodation providers.",
+      "claims": [
+        {
+          "statement": "Hindustan Times reported that the Centre's Monday order bars foreigners from participating in protests against the government.",
+          "evidence": [
+            "Foreigners barred from participating in protests against government as Centre tweaks immigration rules",
+            "The Monday order"
+          ]
+        },
+        {
+          "statement": "It separately bars Indians from knowingly employing or providing accommodation to people in the country illegally.",
+          "evidence": [
+            "The Monday order also introduced a separate provision which bars Indians from knowingly employing or giving accommodation to illegal immigrants."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "36c454434f7448dcfdc55d7b",
+      "lane": "national",
+      "headline": "Telangana cancels registrations of 6 fertility centres over illegal oocyte collection racket",
+      "brief": "Telangana cancelled the registrations of six fertility centres following an inquiry into illegal egg collection. The statement reported that middlemen approached poor women who were allegedly lured with job opportunities.",
+      "mechanism": "Cancellations can interrupt treatment at the affected clinics and shift patients to other providers.",
+      "watch": "Watch whether the state publishes follow-up inspection findings or directs affected patients to other clinics.",
+      "claims": [
+        {
+          "statement": "Telangana cancelled the registrations of six fertility centres following an inquiry into illegal egg collection.",
+          "evidence": [
+            "Telangana cancels registrations of 6 fertility centres over illegal oocyte collection racket"
+          ]
+        },
+        {
+          "statement": "The statement reported that middlemen approached poor women who were allegedly lured with job opportunities.",
+          "evidence": [
+            "According to the statement, the inquiry established that poor women were approached through middlemen and allegedly lured with employment opportunities"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "198bc76a41d18a04446cf747",
+      "lane": "tech",
+      "headline": "BharatPe gets RBI nod for online, offline payment aggregation",
+      "brief": "BharatPe received RBI approval for online and offline payment aggregation. The approvals allow it to onboard partners, process transactions, manage settlements and handle reimbursements.",
+      "mechanism": "The approvals let BharatPe compete for merchants that want payment processing and settlement across sales channels.",
+      "watch": "Watch for BharatPe to announce merchant onboarding under the approvals.",
+      "claims": [
+        {
+          "statement": "BharatPe received RBI approval for online and offline payment aggregation.",
+          "evidence": [
+            "BharatPe gets RBI nod for online, offline payment aggregation"
+          ]
+        },
+        {
+          "statement": "The approvals allow it to onboard partners, process transactions, manage settlements and handle reimbursements.",
+          "evidence": [
+            "The approvals allow BharatPe to onboard new business partners, process transactions across payment methods, manage fund settlements and process reimbursements."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eebb46dce2101f10afff9479",
+      "lane": "tech",
+      "headline": "upGrad makes first venture investment with ₹38 crore bet on Lymph Labs",
+      "brief": "UpGrad said it invested ₹38 crore in Lymph Labs, its first venture investment. Lymph Labs is building a medical evidence platform for Indian doctors and plans a public launch in early 2027.",
+      "mechanism": "Funding for clinical and engineering teams gives Lymph Labs room to prepare its pilot service for wider use by doctors.",
+      "watch": "Watch whether the planned public launch goes ahead in early 2027.",
+      "claims": [
+        {
+          "statement": "UpGrad said it invested ₹38 crore in Lymph Labs, its first venture investment.",
+          "evidence": [
+            "upGrad makes first venture investment with ₹38 crore bet on Lymph Labs",
+            "Skilling and workforce development company upGrad on Monday said it has invested Rs 38 crore in Lymph Labs, a deep-tech AI startup building a medical evidence platform for Indian doctors, marking its first venture investment and its entry into healthcare."
+          ]
+        },
+        {
+          "statement": "Lymph Labs is building a medical evidence platform for Indian doctors and plans a public launch in early 2027.",
+          "evidence": [
+            "Skilling and workforce development company upGrad on Monday said it has invested Rs 38 crore in Lymph Labs, a deep-tech AI startup building a medical evidence platform for Indian doctors, marking its first venture investment and its entry into healthcare.",
+            "The public launch is planned for early 2027."
+          ]
+        }
+      ]
+    }
+  ],
+  "catalysts": [],
+  "catalyst_review": "The RSS did not establish a qualifying event for December 23. Lok Sabha’s grant debate and the Supreme Court swearing-in are on December 22. Carlsberg’s allotment is December 22, with listing and Sudarshan Chemical board consideration on December 24. Christmas Eve sittings and the December 25 student conference fall later, and the weekly data calendar does not pin a release to Wednesday. The Nifty tomorrow headline was published Monday and is a trading forecast."
+}

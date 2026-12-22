@@ -1,0 +1,62 @@
+{
+  "input_hashes": {
+    "capture.json": "cb2beb9b17fd2152f3d1e6f9debedaf1dfe1fe527dff92898803e50715c3be88",
+    "history.json": "7d79a0563aedb69c2f22d619ad393ec996cc7092ebc259619c5c72074c1b8f22",
+    "review.json": "2bd488064571032e23a601b5909e39ad02f38caf246ecccc5b02ea1a77705f80",
+    "edition.json": "6838b78bcbd2f2f9f41976aea886d98f52b002cbeff3d7baa8add6cad334984b",
+    "market.json": "90e963870b9938c53d6b3ecbbaffc4c802406b790f097a2a226ffe95c153b119"
+  },
+  "template_sha256": "6583433953ba592a9a58f0e662228da78073cc14a1f04204d3d2197e60688f27",
+  "schema_version": 2,
+  "run_id": "20261222T030257Z-93a0f778",
+  "verdict": "approved",
+  "reviewer": "Codex current session, separate evidence pass",
+  "checked_at": "2026-12-22T03:09:20.148926+00:00",
+  "candidate_coverage": "Read all 290 captured title and summary pairs across eight context pages through the null cursor and compared the 326-entry history. Reviewed 114 eligible alternatives, grouped 64 overlaps, rejected 105 records and selected six new events and one documented update. Alternatives included the reported power-demand record, traction systems order, Bank of Maharashtra fraud and Gwalior telecom project timeline.",
+  "hero": "The overview matches the two macro leads, the tabling update, the two national enforcement developments and the two technology cards. It preserves the distinction between requests, tabling and completed permissions or investment.",
+  "catalysts": "Checked Wednesday December 23 against the full pool. The grants agenda and oath are Tuesday, Carlsberg listing and Sudarshan board business are Thursday, the student conference starts Friday, and the weekly data preview has no exact Wednesday release. Render one closing absence module.",
+  "cards": [
+    {
+      "id": "b8ed0de5db814a2971e4b8a2",
+      "factual_support": "The tabled demands identify the minister and House and distinguish ₹1,10,426.60 crore of net cash from higher gross expenditure.",
+      "analysis": "Conditional budget authority and a Lok Sabha vote follow directly from the request; no payment or passage is asserted.",
+      "novelty": "The earlier supplementary budgets were state actions; this is the first Union batch for FY27."
+    },
+    {
+      "id": "3c0175800068d3d092614d24",
+      "factual_support": "The headline supports the November growth figure and six-month comparison, and the summary supports widespread slowing and cement contraction.",
+      "analysis": "Input weakness is an inference from named subsectors, with a later industrial production reading proposed as a check.",
+      "novelty": "September core output in the ledger measures a different month; this is the November release."
+    },
+    {
+      "id": "5c42243a197f1786ef217911",
+      "factual_support": "The summary confirms formal Lok Sabha tabling of three bills and sets compliance and disputes apart from tax-rate changes.",
+      "analysis": "Cost effects depend on passage and the watch asks what provisions survive, keeping legislative status intact.",
+      "novelty": "Issue 056 covered the agenda for introduction; the RSS now records completed tabling on Monday."
+    },
+    {
+      "id": "4bc7b438a0f66894f824eb94",
+      "factual_support": "The headline and summary establish separate protest and knowing employment or accommodation restrictions with the Monday order attribution.",
+      "analysis": "The note limits practical implications to employer and host compliance, with official explanation as the next signal.",
+      "novelty": "Earlier foreigner cases and border coverage in the ledger do not concern these new conditions of the immigration order."
+    },
+    {
+      "id": "36c454434f7448dcfdc55d7b",
+      "factual_support": "The RSS title confirms six cancellations and the summary attributes the allegation about employment lures to the inquiry statement.",
+      "analysis": "Service disruption is conditional and follow-up inspections or patient guidance are prospective, without claiming either has occurred.",
+      "novelty": "The NCW panel is a separate response to the same underlying case; the selected event is the Telangana regulator action."
+    },
+    {
+      "id": "198bc76a41d18a04446cf747",
+      "factual_support": "The chosen RSS title supports RBI approval for both channels and its summary describes the four permitted operations.",
+      "analysis": "The mechanism explains merchant competition and the watch asks for onboarding rather than implying rollout is already complete.",
+      "novelty": "Same authorisation is grouped with Inc42 coverage; earlier Razorpay and PhonePe entries concern separate activities and entities."
+    },
+    {
+      "id": "eebb46dce2101f10afff9479",
+      "factual_support": "The article summary attributes a completed first ₹38 crore venture investment to upGrad and keeps the early-2027 launch explicitly planned.",
+      "analysis": "Hiring and development uses connect financing to pilot expansion without implying treatment outcomes or proven clinical performance.",
+      "novelty": "The funding is distinct from other medtech coverage in history, with the three overlapping financing reports grouped here."
+    }
+  ]
+}
