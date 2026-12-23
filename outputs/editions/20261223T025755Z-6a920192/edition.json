@@ -1,0 +1,171 @@
+{
+  "schema_version": 2,
+  "run_id": "20261223T025755Z-6a920192",
+  "created_at": "2026-12-23T03:03:57.676210+00:00",
+  "date": "2026-12-23",
+  "issue": 58,
+  "cards": [
+    {
+      "id": "3a5a0b05a7efdb43d6cc6cae",
+      "lane": "macro",
+      "headline": "Banks face worst cash crunch since 2010 as liquidity deficit hits ₹3.4 trn",
+      "brief": "India’s banking liquidity deficit widened to ₹3.4 trillion on December 21, according to a Bloomberg Economics index that measures banks’ net borrowing from the Reserve Bank of India.",
+      "mechanism": "A deeper deficit increases banks’ reliance on central-bank funding and can put upward pressure on overnight rates.",
+      "watch": "Watch whether net borrowing falls and overnight call rates move closer to the policy rate.",
+      "claims": [
+        {
+          "statement": "India’s banking liquidity deficit widened to ₹3.4 trillion on December 21, according to a Bloomberg Economics index that measures banks’ net borrowing from the Reserve Bank of India.",
+          "evidence": [
+            "The liquidity deficit, measured by the net amount lenders borrowed from the Reserve Bank of India, widened to ₹3.4 trillion ($36.7 billion) as of Dec. 21, according to a Bloomberg Economics index"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b9db3496d85914ee8a923bb2",
+      "lane": "macro",
+      "headline": "SEBI resets SME IPO rules: ₹1 lakh minimum application, single-share trading, eligibility - What changes for investors?",
+      "brief": "SEBI lowered the minimum SME IPO application value from ₹2 lakh to ₹1 lakh and allowed trading in lots of one share. It also raised the minimum number of IPO allottees from 200 to 500.",
+      "mechanism": "Smaller ticket sizes can broaden participation, while the higher allottee floor requires issuers to spread allocations across more investors.",
+      "watch": "Watch the first SME offer documents and exchange notices that apply the new thresholds.",
+      "claims": [
+        {
+          "statement": "SEBI lowered the minimum SME IPO application value from ₹2 lakh to ₹1 lakh and allowed trading in lots of one share.",
+          "evidence": [
+            "Changes include lowering the minimum application value from ₹2 lakh to ₹1 lakh, allowing one-share trading lots"
+          ]
+        },
+        {
+          "statement": "It also raised the minimum number of IPO allottees from 200 to 500.",
+          "evidence": [
+            "increasing the minimum number of IPO allottees from 200 to 500."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a63bdf4969cede3ecb234cf1",
+      "lane": "macro",
+      "headline": "Great Nicobar Port project cost more than doubles to ₹1.06 trillion: Govt",
+      "brief": "The government reported that the estimated cost of Great Nicobar’s proposed transshipment port had more than doubled to ₹1.06 trillion. It plans to begin Phase I work by 2028 and expects the Galathea Bay terminal to be operational by June 2033.",
+      "mechanism": "A higher project estimate increases the importance of how funding and construction risk are allocated in Phase I.",
+      "watch": "Watch for a Phase I tender or financing disclosure that sets out the revised cost and milestones.",
+      "claims": [
+        {
+          "statement": "The government reported that the estimated cost of Great Nicobar’s proposed transshipment port had more than doubled to ₹1.06 trillion.",
+          "evidence": [
+            "Great Nicobar Port project cost more than doubles to ₹1.06 trillion: Govt"
+          ]
+        },
+        {
+          "statement": "It plans to begin Phase I work by 2028 and expects the Galathea Bay terminal to be operational by June 2033.",
+          "evidence": [
+            "The proposed container transhipment terminal in Galathea Bay is expected to be operational by June 2033, with the government planning to begin work on Phase I by 2028"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "875b6595589ce373b206baee",
+      "lane": "national",
+      "headline": "Over 6.8 million voters deleted in Telangana SIR; final list has 27 million",
+      "brief": "Telangana’s final roll has 27 million voters after verification removed more than 6.8 million names, Hindustan Times reported. Voters can appeal deletions.",
+      "mechanism": "The size of the reduction makes the appeals process consequential for eligible voters whose names were removed.",
+      "watch": "Watch for the number of appeals lodged and the number of names restored.",
+      "claims": [
+        {
+          "statement": "Telangana’s final roll has 27 million voters after verification removed more than 6.8 million names, Hindustan Times reported.",
+          "evidence": [
+            "Over 6.8 million voters deleted in Telangana SIR; final list has 27 million",
+            "The 6.8 million reduction followed verification."
+          ]
+        },
+        {
+          "statement": "Voters can appeal deletions.",
+          "evidence": [
+            "Voters may appeal deletions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "559a22388819d10427e32858",
+      "lane": "national",
+      "headline": "Only 188 special NDPS courts; 468 required for over 400,000 pending cases: Govt tells Supreme Court",
+      "brief": "The government told the Supreme Court that 468 special drug courts were needed for more than 400,000 pending cases, compared with 188 courts in place. The court directed the establishment of additional courts based on that assessment.",
+      "mechanism": "More special courts could ease the backlog if they receive enough judges and staff to hear cases.",
+      "watch": "Watch for government orders establishing the courts and assigning judges.",
+      "claims": [
+        {
+          "statement": "The government told the Supreme Court that 468 special drug courts were needed for more than 400,000 pending cases, compared with 188 courts in place.",
+          "evidence": [
+            "Only 188 special NDPS courts; 468 required for over 400,000 pending cases: Govt tells Supreme Court"
+          ]
+        },
+        {
+          "statement": "The court directed the establishment of additional courts based on that assessment.",
+          "evidence": [
+            "The Supreme Court directed the establishment of the additional courts based on the assessed requirement"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bbc245473c36efb7f442bfdd",
+      "lane": "tech",
+      "headline": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
+      "brief": "India’s competition watchdog will examine a nonprofit’s complaint alleging that Meta blocked rival AI assistants from WhatsApp, The Economic Times reported. The nonprofit seeks an interim order to restore access, citing WhatsApp’s reach among Indian startups.",
+      "mechanism": "Access to WhatsApp can determine whether independent AI assistants reach users through a familiar messaging channel.",
+      "watch": "Watch for a formal competition order addressing the request for interim access.",
+      "claims": [
+        {
+          "statement": "India’s competition watchdog will examine a nonprofit’s complaint alleging that Meta blocked rival AI assistants from WhatsApp, The Economic Times reported.",
+          "evidence": [
+            "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
+            "India's watchdog will examine the nonprofit complaint alleging Meta blocked rival AI agents from WhatsApp."
+          ]
+        },
+        {
+          "statement": "The nonprofit seeks an interim order to restore access, citing WhatsApp’s reach among Indian startups.",
+          "evidence": [
+            "The group seeks an interim order restoring rival access, citing WhatsApp's reach among Indian startups."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c29441f59d7716aea0fecf7a",
+      "lane": "tech",
+      "headline": "Solar financing platform Metafin raises Rs 150 Cr in funding round led by Lightrock",
+      "brief": "Solar financing platform Metafin raised ₹150 crore in a funding round led by Lightrock. It plans to expand in existing and new markets and strengthen its technology, credit and services as it pursues a goal of reaching one million solar users by 2030.",
+      "mechanism": "Expansion into more regions could give households and businesses more options to finance solar installations upfront.",
+      "watch": "Watch for new states served and the number of installations financed.",
+      "claims": [
+        {
+          "statement": "Solar financing platform Metafin raised ₹150 crore in a funding round led by Lightrock.",
+          "evidence": [
+            "Solar financing platform Metafin raises Rs 150 Cr in funding round led by Lightrock"
+          ]
+        },
+        {
+          "statement": "It plans to expand in existing and new markets and strengthen its technology, credit and services as it pursues a goal of reaching one million solar users by 2030.",
+          "evidence": [
+            "The company, which aims to power 1 million solar users by 2030, will use the money to deepen its presence in existing states, expand into new regions, and strengthen its team, technology, credit and services."
+          ]
+        }
+      ]
+    }
+  ],
+  "hero": "Bank funding is under strain as SEBI lowers the entry threshold for SME listings. A higher cost estimate resets the baseline for Great Nicobar’s port, while Telangana finalises its voter roll and the Supreme Court directs an expansion of special drug courts. WhatsApp’s AI distribution rules draw scrutiny and Metafin raises capital to extend solar financing.",
+  "hero_card_ids": [
+    "3a5a0b05a7efdb43d6cc6cae",
+    "b9db3496d85914ee8a923bb2",
+    "a63bdf4969cede3ecb234cf1",
+    "875b6595589ce373b206baee",
+    "559a22388819d10427e32858",
+    "bbc245473c36efb7f442bfdd",
+    "c29441f59d7716aea0fecf7a"
+  ],
+  "catalysts": [],
+  "catalyst_review": "No captured item establishes a material December 24 action in IST. The December 22 previews for Nifty and Rahul Gandhi’s Bengal visit refer to December 23, as does the Hapur rally. Red Balloon Aerospace specifies December 25, Vedanta Aluminium sets December 29, SpiceJet’s suspension runs through December 31, and the Pixel repricing begins January 1. The electoral-roll appeals, SEBI implementation dates, court expansion, and bank consultations have no supported December 24 deadline."
+}

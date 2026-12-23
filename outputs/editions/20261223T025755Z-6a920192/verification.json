@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "verdict": "approved",
+  "reviewer": "Codex editorial session, separate evidence check",
+  "checked_at": "2026-12-23T03:04:44.630580+00:00",
+  "input_hashes": {
+    "capture.json": "d7114fcb78b66c0c15b5f1dad04e904924086a49b0b931e106f9040f5e5efc63",
+    "history.json": "38fd02b1fba0d3f82b8f9ec7a7806644e897b41248df58d2b1b61390c668ebf5",
+    "review.json": "d0887b6a7cd61fbfc3c2903bc09ddc7e193e1e20f374c85ed91eade32c25bc59",
+    "edition.json": "13a43a207af957c4166867e0fe5a9679527934d7956930b426e2ed367c15f984",
+    "market.json": "59532e64d8607822c64bb47128efee6ae9964a3eb42a77899968b7577a564beb"
+  },
+  "template_sha256": "6583433953ba592a9a58f0e662228da78073cc14a1f04204d3d2197e60688f27",
+  "cards": [
+    {
+      "id": "3a5a0b05a7efdb43d6cc6cae",
+      "factual_support": "The Business Standard summary gives ₹3.4 trillion, the December 21 observation and the Bloomberg Economics net-borrowing definition. The brief leaves the headline’s historical superlative out of the factual copy.",
+      "analysis": "Pressure on overnight rates is framed as a possibility, and the call rate and net borrowing are observable follow-ups.",
+      "novelty": "The October repo injection was a separate policy operation. This is a new dated bank-funding measurement, distinct from the current FX reserve consultations."
+    },
+    {
+      "id": "b9db3496d85914ee8a923bb2",
+      "factual_support": "The Mint summary explicitly supplies both application values, one-share trading lots and the increase in required allottees from 200 to 500. No effective date is asserted.",
+      "analysis": "Participation and spread of allocations are consequences of the thresholds; exchange circulars and offer documents are implementation signals.",
+      "novelty": "The Inc42 short account is grouped with the same rule package. The previously covered SEBI meeting agenda and earlier disclosure disputes do not contain this SME rule decision."
+    },
+    {
+      "id": "a63bdf4969cede3ecb234cf1",
+      "factual_support": "The Business Standard headline attributes the ₹1.06 trillion estimate and more-than-doubling to government. The summary explicitly identifies the proposed Galathea Bay terminal, Phase I by 2028 and expected operations by June 2033.",
+      "analysis": "The mechanism discusses financing and construction risk; the watch calls for a future tender or disclosure and makes no claim of an awarded contract.",
+      "novelty": "History contains the national Sagarmala programme and an unrelated Nicobar prison regulation. Neither reports this Galathea Bay project re-estimate."
+    },
+    {
+      "id": "875b6595589ce373b206baee",
+      "factual_support": "The Hindustan Times title gives the final 27 million and the more-than-6.8-million reduction. Its summary establishes verification and appeal rights. NDTV’s 73.39 lakh figure is described in its summary for the draft stage and is excluded.",
+      "analysis": "The effect on eligible deleted voters is conditional, and appeal and restoration counts are concrete checks on the process.",
+      "novelty": "Past final Karnataka and Goa court items concern different state rolls. Andhra Pradesh’s same-day final roll is itself separate; the distinct Telangana final baseline is fresh."
+    },
+    {
+      "id": "559a22388819d10427e32858",
+      "factual_support": "The government’s figures are 188 in place, 468 required and more than 400,000 pending cases. The summary states a direction to establish additional courts based on the assessment. The brief makes no claim of completed openings.",
+      "analysis": "Disposal capacity is contingent on staffing, and orders establishing courts and assigning judges are observable milestones.",
+      "novelty": "Earlier court coverage addressed adjournments, preventive detention and undertrials. None carries this NDPS court-capacity assessment and expansion direction."
+    },
+    {
+      "id": "bbc245473c36efb7f442bfdd",
+      "factual_support": "The Economic Times describes prospective examination of a nonprofit complaint and a requested interim order. The allegation remains attributed and no competition finding or restored access is asserted.",
+      "analysis": "The analysis explains platform reach as a distribution mechanism. The next signal is a formal order on the interim request.",
+      "novelty": "This competition complaint is distinct from previous WhatsApp account verification rules and current MeitY post-takedown inquiries, and the Muse consent commentary concerns a separate issue."
+    },
+    {
+      "id": "c29441f59d7716aea0fecf7a",
+      "factual_support": "YourStory’s title identifies Metafin, ₹150 crore and Lightrock as lead. The summary gives intended geographic expansion, strengthening of technology, credit and services, and the one-million-user 2030 ambition.",
+      "analysis": "More solar financing options are conditional on expansion. New-state entry and financed installations are separate observable outputs.",
+      "novelty": "Inc42’s Series B headline is the same financing and is linked as an overlap. Prior climate taxonomy and climate funding stories did not report a Metafin round."
+    }
+  ],
+  "candidate_coverage": "All 306 titles and summaries were read at offsets 0 through 280, each cursor was followed to null, and all 333 history entries were considered before checking the final slate. Seven selections, 144 eligible alternatives, 106 rejections and 49 overlaps cover the pool. The Andhra Pradesh roll, RBI reserve consultations, FPI disclosure rollback, completed Sprng acquisition and MeitY summons were considered as distinct events. The Telangana draft number and the conflicting Acko excerpt were not carried into any brief.",
+  "hero": "The overview covers all seven selections and follows their evidence: the liquidity estimate signals funding pressure, the regulator changes SME entry thresholds, the port figure is an estimate, the roll is final, courts were directed, the complaint faces examination, and Metafin completed a financing round.",
+  "catalysts": "Checked relative dates in IST against publication times and scanned the entire pool for explicit next-day dates. The Nifty and Bengal visit previews concern December 23, the Hapur preview is also December 23 IST, the aerostat event is on December 25 and the December 29 buyback date comes later. The NHRC item reports an existing order reversal without a December 24 step. No supported item qualifies for December 24, so the edition has one absence module."
+}
