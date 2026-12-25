@@ -1,0 +1,160 @@
+{
+  "schema_version": 2,
+  "run_id": "20261225T025733Z-f42054c6",
+  "created_at": "2026-12-25T03:03:49.069992+00:00",
+  "date": "2026-12-25",
+  "issue": 59,
+  "hero": "The RBI’s October dollar sales show the scale of its intervention under rupee pressure. In Parliament, a proposal to lift the foreign ownership cap for state-owned banks moved to committee and three GST bills cleared the Lok Sabha. Five drought-hit states gained more guaranteed workdays, while the Supreme Court set a school sanitation deadline. The RDI Fund committed money to 23 deep-tech projects, and the Centre delayed the proposed UPI merchant charge.",
+  "hero_card_ids": [
+    "1f86ef42cbda48f6670698f6",
+    "d58dfe691258d93ad127f0c9",
+    "e7a30c49f31017280a3bd2b5",
+    "61d280e0613b7b061eac098e",
+    "23ebc9d0945cfdbc237f326c",
+    "38c3b07052dc93339ac1234c",
+    "5d45cdf9f0828b13284f7aab"
+  ],
+  "cards": [
+    {
+      "id": "1f86ef42cbda48f6670698f6",
+      "lane": "macro",
+      "headline": "RBI net sold record $48.79 bn in October as rupee faces pressure",
+      "brief": "Business Standard reported that the Reserve Bank of India sold a record net $48.79 billion in October as the rupee came under pressure.",
+      "claims": [
+        {
+          "statement": "Business Standard reported that the Reserve Bank of India sold a record net $48.79 billion in October as the rupee came under pressure.",
+          "evidence": [
+            "RBI net sold record $48.79 bn in October as rupee faces pressure",
+            "The RBI's record dollar sales in October came amid pressure on the rupee, highlighting its intervention to curb volatility in the foreign exchange market."
+          ]
+        }
+      ],
+      "mechanism": "Dollar sales supply foreign currency when buyers are pressing the rupee and can withdraw rupee liquidity unless offset elsewhere.",
+      "watch": "Watch the next monthly disclosure for whether net dollar sales eased."
+    },
+    {
+      "id": "d58dfe691258d93ad127f0c9",
+      "lane": "macro",
+      "headline": "Banking reforms bill sent to Parl standing committee",
+      "brief": "Finance Minister Nirmala Sitharaman introduced a Lok Sabha bill to raise the foreign investment cap in state-owned banks from 20% to 49%. Hindustan Times reported that the bill was sent to a parliamentary standing committee.",
+      "claims": [
+        {
+          "statement": "Finance Minister Nirmala Sitharaman introduced a Lok Sabha bill to raise the foreign investment cap in state-owned banks from 20% to 49%.",
+          "evidence": [
+            "Union finance minister Nirmala Sitharaman on Thursday introduced a bill in the Lok Sabha to raise the foreign investment cap in state-owned banks from 20% to 49%"
+          ]
+        },
+        {
+          "statement": "Hindustan Times reported that the bill was sent to a parliamentary standing committee.",
+          "evidence": [
+            "Banking reforms bill sent to Parl standing committee"
+          ]
+        }
+      ],
+      "mechanism": "A higher cap could widen the pool of investors able to buy equity in state-owned lenders.",
+      "watch": "Watch for the committee’s recommendation on the cap and any conditions attached to it."
+    },
+    {
+      "id": "e7a30c49f31017280a3bd2b5",
+      "lane": "macro",
+      "headline": "Panel to suggest ways to protect buyers' tax credit: Nirmala Sitharaman",
+      "brief": "The Lok Sabha cleared three bills to amend GST laws. Finance Minister Nirmala Sitharaman said a panel would suggest ways to protect buyers’ tax credit. Business Standard reported that the committee of officers would submit recommendations at the next GST Council meeting, expected in January 2027.",
+      "claims": [
+        {
+          "statement": "The Lok Sabha cleared three bills to amend GST laws.",
+          "evidence": [
+            "Lok Sabha clears three Bills to amend GST laws"
+          ]
+        },
+        {
+          "statement": "Finance Minister Nirmala Sitharaman said a panel would suggest ways to protect buyers’ tax credit.",
+          "evidence": [
+            "Panel to suggest ways to protect buyers' tax credit: Nirmala Sitharaman"
+          ]
+        },
+        {
+          "statement": "Business Standard reported that the committee of officers would submit recommendations at the next GST Council meeting, expected in January 2027.",
+          "evidence": [
+            "Committee of officers to submit recommendations at next GST Council meeting, likely in January 2027"
+          ]
+        }
+      ],
+      "mechanism": "The panel’s proposals could affect how much tax-credit risk buyers bear when a supplier fails to comply.",
+      "watch": "Watch for the officer panel’s recommendations at the next GST Council meeting."
+    },
+    {
+      "id": "61d280e0613b7b061eac098e",
+      "lane": "national",
+      "headline": "Drought-hit states get 50 extra days of work under VB G RAM G scheme",
+      "brief": "Business Standard reported that Karnataka, Andhra Pradesh, Rajasthan, Telangana and Maharashtra will get 175 days of guaranteed work under the rural employment scheme, up from the 125 days stipulated in the law.",
+      "claims": [
+        {
+          "statement": "Business Standard reported that Karnataka, Andhra Pradesh, Rajasthan, Telangana and Maharashtra will get 175 days of guaranteed work under the rural employment scheme, up from the 125 days stipulated in the law.",
+          "evidence": [
+            "Drought-hit states get 50 extra days of work under VB G RAM G scheme",
+            "Karnataka, Andhra Pradesh, Rajasthan, Telangana and Maharashtra will get 175 days of guaranteed work, against the 125 days stipulated under the new rural employment law"
+          ]
+        }
+      ],
+      "mechanism": "More guaranteed work can cushion rural earnings during drought if local administrations make jobs available.",
+      "watch": "Watch how many households in the five states receive work beyond the standard 125 days."
+    },
+    {
+      "id": "23ebc9d0945cfdbc237f326c",
+      "lane": "national",
+      "headline": "Provide toilets for special needs kids, SC tells schools; flags lack of menstrual hygiene facilities for girls",
+      "brief": "The Supreme Court told schools to provide toilets for children with special needs and flagged gaps in menstrual hygiene facilities for girls. It directed states and union territories to ensure compliance by March 31, 2027.",
+      "claims": [
+        {
+          "statement": "The Supreme Court told schools to provide toilets for children with special needs and flagged gaps in menstrual hygiene facilities for girls.",
+          "evidence": [
+            "Provide toilets for special needs kids, SC tells schools; flags lack of menstrual hygiene facilities for girls"
+          ]
+        },
+        {
+          "statement": "It directed states and union territories to ensure compliance by March 31, 2027.",
+          "evidence": [
+            "The Supreme Court directed all states and union territories to ensure compliance in this regard by March 31, 2027."
+          ]
+        }
+      ],
+      "mechanism": "Usable toilets and menstrual hygiene facilities can reduce practical barriers to attending school.",
+      "watch": "Watch for state compliance reports that identify which schools still lack usable facilities."
+    },
+    {
+      "id": "38c3b07052dc93339ac1234c",
+      "lane": "tech",
+      "headline": "India’s deep-tech push: RDI Fund backs 23 projects with Rs 1,214 crore",
+      "brief": "YourStory reported that India’s RDI Fund committed ₹1,214 crore to 23 deep-tech projects.",
+      "claims": [
+        {
+          "statement": "YourStory reported that India’s RDI Fund committed ₹1,214 crore to 23 deep-tech projects.",
+          "evidence": [
+            "India’s Rs 1 lakh crore RDI Fund commits Rs 1,214 crore to 23 deep-tech projects"
+          ]
+        }
+      ],
+      "mechanism": "Funding commitments can help teams finance prototypes and validation before product revenue is available.",
+      "watch": "Watch for a list of funded projects and the milestones tied to disbursement."
+    },
+    {
+      "id": "5d45cdf9f0828b13284f7aab",
+      "lane": "tech",
+      "headline": "Govt Defers UPI MDR Rollout, No Clarity On Fresh Timeline",
+      "brief": "Inc42 reported that the Centre postponed the rollout of the proposed UPI merchant discount rate and that the new timeline was unclear.",
+      "claims": [
+        {
+          "statement": "Inc42 reported that the Centre postponed the rollout of the proposed UPI merchant discount rate and that the new timeline was unclear.",
+          "evidence": [
+            "Govt Defers UPI MDR Rollout, No Clarity On Fresh Timeline",
+            "After much back and forth, the Centre has officially postponed the implementation of the proposed merchant discount rate (MDR)"
+          ]
+        }
+      ],
+      "mechanism": "The delay puts off a possible change to merchants’ payment acceptance costs and providers’ transaction revenue.",
+      "watch": "Watch for an official notice setting out which transactions would be covered and when any charge would start."
+    }
+  ],
+  "catalysts": [],
+  "catalyst_review": "No qualifying December 26 catalyst emerged from the captured RSS. The exchange closure described as tomorrow in the December 24 headline is explicitly Friday, December 25. Parliament and MeitY’s Meta meeting are dated December 28. The stock split record dates start December 29, and the proposed return of Sheikh Hasina is described only as later this week."
+}

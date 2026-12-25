@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "verdict": "approved",
+  "reviewer": "Codex editorial session, second evidence pass",
+  "checked_at": "2026-12-25T03:04:39.159173+00:00",
+  "input_hashes": {
+    "capture.json": "c00d013d409db14cc015fae910605cebe2e106655d8fdcaea6dced776ad8c705",
+    "history.json": "01f47dabcb72e814bbfd34685b38b38249330cc01397e199dc4ed36515b2ec08",
+    "review.json": "9ba21aa83d4aa55771e8ddec08e76d071ae0dae30f9b73736fef3bb2f3e631a4",
+    "edition.json": "fda7499973ff6e2c1576ef4e6a783ec5165ddd9c6b44690897ea9fb853f5135e",
+    "market.json": "d3c4a5ea758604191ac1b157c05b67c8286511d86a308132e44561ba01f7110d"
+  },
+  "template_sha256": "6583433953ba592a9a58f0e662228da78073cc14a1f04204d3d2197e60688f27",
+  "cards": [
+    {
+      "id": "1f86ef42cbda48f6670698f6",
+      "factual_support": "The Business Standard headline supplies record net sales of $48.79 billion and the month; the summary supplies the rupee pressure and intervention context.",
+      "analysis": "The liquidity clause is a conditional transmission channel. The next monthly data release is an observable comparison.",
+      "novelty": "This October net-sale figure is distinct from the previously covered offshore positioning reduction and from December banking liquidity."
+    },
+    {
+      "id": "d58dfe691258d93ad127f0c9",
+      "factual_support": "The summary supplies the minister, chamber and 20% to 49% proposal; the headline supplies referral to committee. The brief preserves both stages.",
+      "analysis": "Potential investor access is conditional on a higher ceiling, and the committee recommendation is the specific next check.",
+      "novelty": "The prior IDBI ownership case concerned a single bank. This source establishes a different proposal affecting the state-owned bank category."
+    },
+    {
+      "id": "e7a30c49f31017280a3bd2b5",
+      "factual_support": "Business Standard explicitly reports that Lok Sabha cleared the three bills. Its headline attributes the buyer-credit work to Sitharaman, and the summary dates recommendations tentatively.",
+      "analysis": "Supplier compliance is the stated analytical exposure, and the watch asks for the officer panel recommendations before drawing a policy conclusion.",
+      "novelty": "Issue 057 recorded formal tabling. Lok Sabha passage and a forthcoming officer-panel recommendation are separately stated new evidence, with passage coverage grouped."
+    },
+    {
+      "id": "61d280e0613b7b061eac098e",
+      "factual_support": "The source lists all five states and explicitly contrasts 175 guaranteed days with a 125-day baseline. The brief does not claim that the extra work has been delivered.",
+      "analysis": "Conditional earnings support follows from work provision. Work received above the baseline is the observable measure.",
+      "novelty": "Earlier scheme coverage concerned grievance procedures. The five-state workday expansion is separate from those administration rules and the earlier Maharashtra electricity waiver."
+    },
+    {
+      "id": "23ebc9d0945cfdbc237f326c",
+      "factual_support": "The title supports toilets for children with special needs and the concern over girls’ facilities. The summary establishes the compliance date and all-state-and-UT scope.",
+      "analysis": "School access is the analytical channel. State compliance reports would let readers test implementation without assuming work was completed.",
+      "novelty": "The earlier Karnataka rule addressed sanitary napkins in one state, while this is a Supreme Court direction on school facilities."
+    },
+    {
+      "id": "38c3b07052dc93339ac1234c",
+      "factual_support": "YourStory’s summary gives a ₹1,214 crore commitment to 23 projects. The same commitment has a different precision and describes companies in the duplicate; the card stays with YourStory’s terms.",
+      "analysis": "Prototype and validation funding is presented as a possible use of early-stage capital. Project lists and disbursement milestones are future evidence.",
+      "novelty": "October’s accepted story counted fund managers and a different commitment amount. This item reports 23 project commitments."
+    },
+    {
+      "id": "5d45cdf9f0828b13284f7aab",
+      "factual_support": "Inc42’s title identifies UPI, the fee deferral and uncertainty on the new timeline. The truncated summary independently supports official postponement and fee expansion.",
+      "analysis": "The analytical effect is only a postponed potential change in unit economics; the watch specifies a future scope and effective-date notice.",
+      "novelty": "The November ledger entry concerned a study about merchant cost cross-subsidies. The current delay is a newly reported government decision."
+    }
+  ],
+  "candidate_coverage": "Checked eight context pages from offset zero through the null cursor for all 288 items, then compared 340 accepted history entries. The review contains six selects, one GST passage update, 135 eligible alternatives, 110 rejections and 36 linked overlaps. Considered the AI law consultation, reported FDI procedure change, school accessibility order, ethanol allocation order, Vinci highway acquisition, Sarvam’s filings and the proposed patent changes. Overlap treatment retains contrary context, including the employee involvement reported for the OpenAI experiment and the rounded RDI commitment versus the more precise alternate report.",
+  "hero": "Cross-checked the seven clauses against the seven cards. October dollar sales are a reported intervention, the bank cap remains in bill form, GST passage is in Lok Sabha, drought workdays are an entitlement, school sanitation is a deadline, RDI is a commitment, and UPI MDR is deferred.",
+  "catalysts": "Checked December 26 IST against explicit and relative dates. The Christmas exchange closure is December 25, and Parliament and the Meta meeting are Monday December 28. No fixed December 26 trigger in the UN item about Hasina, the Kashmir weather item, or the Chinakuri dewatering item. The single closing module records the absence."
+}
